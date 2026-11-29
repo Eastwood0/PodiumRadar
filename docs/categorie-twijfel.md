@@ -1,6 +1,6 @@
 # Categorie: twijfelgevallen
 
-Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-11-28).
+Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-11-29).
 Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-correcties.yml`.
 
 ## ziggodome.nl (3)
@@ -9,7 +9,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Electric Callboy
 - Powerwolf
 
-## afaslive.nl (54)
+## afaslive.nl (53)
 
 - 20 JAAR 3JS
 - Angèle
@@ -34,7 +34,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Five Finger Death Punch
 - Hannah Mae
 - Hayley Williams
-- Het Grote Ademnood Discobal 2026
 - Ice Nine Kills
 - Ilse DeLange
 - Kool & The Gang
@@ -70,7 +69,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 
 - Oranje Fonds 25 jaar
 
-## 013.nl (111)
+## 013.nl (110)
 
 - 16 Horsepower
 - 40UP - Big Bang
@@ -155,7 +154,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Spirit Possession
 - Spite + Emmure
 - Stratovarius + Fabio Lione's Dawn of Victory
-- Subquake
 - TAXITAXI
 - The Australian Pink Floyd Show
 - The Black Dahlia Murder
@@ -191,7 +189,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - TRAITRS + Cold Union
 - Yves Berendse
 
-## uitagendautrecht.nl (21)
+## uitagendautrecht.nl (20)
 
 - 40UP Big Bang
 - 4AM.
@@ -200,7 +198,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Discozwemmen
 - Fiesta Macumba XL
 - Ghosttown
-- Housequake: History Of House
 - Hush
 - Joris Voorn, Nicky Elisabeth
 - MOTIV
@@ -215,7 +212,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Wasserette
 - Y2Kerst
 
-## iamsterdam.com (242)
+## iamsterdam.com (241)
 
 - 1984 Night at the Arcade
 - 80's Verantwoord
@@ -275,7 +272,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Elba Ramalho
 - Elder
 - Elmiene
-- Elmiene+ Jahson Paynter
 - Emei
 - Emeli Sandé
 - Emo Night Mainland
@@ -489,7 +485,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Ziggy Alberts
 - sor
 
-## paard.nl (118)
+## paard.nl (113)
 
 - 40UP
 - 80S VERANTWOORD
@@ -505,7 +501,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - BYWATER CALL
 - CAFÉ EUROPA EINDEJAARSSHOW
 - CALEB CAUDLE
-- CALL IT OFF
 - CESAR: HET VERHAAL VAN EEN DRUMMER
 - CHEF’SPECIAL
 - CITY OF THE SUN
@@ -521,7 +516,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - EXTINCE
 - FATOUMATA DIAWARA
 - FIESTA MACUMBA
-- FILM: SUMMER OF SOUL
 - GALLOWSTREET
 - GIRLS OF THE INTERNET
 - GRIMNER, WAYLANDER & VANSIND
@@ -548,7 +542,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - KOVACS
 - LA PEGATINA
 - MAITE HONTELÉ & LA NOVIA
-- MAMA AFRICA
 - MARK EITZEL
 - MENSEN ZEGGEN DINGEN
 - MICK FLANNERY
@@ -570,14 +563,12 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - PICASSO 5/12
 - PIETERNEL
 - POLITIEKE JONGEREN – VERZET! PROTEST!
-- Paardcafé: Bandsessies
 - Paardcafé: Club3voor12 Den Haag
 - Paardcafé: Een Fabelachtige kerst
 - Paardcafé: Electroclash
 - Paardcafé: HPW special met Popradar
 - Paardcafé: Haags Hiphop Centrum
 - Paardcafé: Haagse Popweek Metal Night
-- Paardcafé: L@HZ
 - Paardcafé: Lilith Left The Garden
 - Paardcafé: Magazines
 - Paardcafé: Mic Drop (kerst editie)
@@ -670,25 +661,22 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Hit The City
 - Motel a Miio pop-up
 
-## grenswerk.nl (4)
+## grenswerk.nl (3)
 
-- Karaoke Night
 - Q Living Room x NOVASTOF
 - WAT! for Dinner
 - Wim Naus en Lottie Boermans
 
-## doornroosje.nl (46)
+## doornroosje.nl (44)
 
 - 40UP
 - Ak’chamel
 - BeestFeest
 - Belle & Sebastian
 - Bertolf
-- Bram and Bass
 - CAKE
 - Chef’Special
 - Clan of Xymox
-- Classified
 - Clean Pete’s Kerstmatinee
 - Clean Pete’s Kerstshow
 - Davina Michelle
@@ -747,9 +735,8 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Thomas van Luyn
 - Vrije Keuze Abonnement
 
-## kattendans.nl (7)
+## kattendans.nl (6)
 
-- Accordeonvereniging De Lustige Klanken
 - Bands & Slagwerkgroep Echo der Kempen
 - De Grote Jaren 80 Show
 - Hartstocht
@@ -769,9 +756,8 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Zegevieren met Manieren: Jan Jaap van Weering
 - the Ray-Stabbing Singers: Draadloos
 
-## maaspoort.nl (11)
+## maaspoort.nl (10)
 
-- Kabaret Młodych Panów w Venlo: Polish Events
 - Kookworkshop – Kerst – Peel en Maas: Silverfood Universum
 - Kookworkshop – Kerst – Venlo: Silverfood Universum
 - Kunstbende Limburg Voorronde: Kunstbende Limburg
@@ -808,7 +794,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Rob Kemps: Laat me niet alleen
 - Ruben Terlou & Jelle Brandt Corstius: Op reis door een nieuwe wereld
 
-## stadsschouwburg-utrecht.nl (18)
+## stadsschouwburg-utrecht.nl (17)
 
 - Berit Companjen, Fimme Bakker, Bob Koomen e.a.: Lachen met Volle Mond #3
 - Editie Blauw: Wijn & Spijs – Geuren en kleuren
@@ -817,7 +803,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Editie Wit: Wijn & Spijs – Geuren en kleuren
 - Editie Zwart: Wijn & Spijs – Geuren en kleuren
 - Gershwin Bonevacia: BLAUWZWART
-- Klimaatlezing door Peter Kuipers Munneke
 - L3B.AGENCY: L3B.BOOST & BITES: LOCK IN SEASON
 - Lijf & Brein: De Leercurve
 - Maxime Vandommele & wisselende makers: De Werkplaats #3
@@ -829,7 +814,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Utrechts Sprookjestheater: De Gelaarsde Kat
 - Verkennen Mars: Voorproevers #3
 
-## schouwburgconcertzaaltilburg.nl (164)
+## schouwburgconcertzaaltilburg.nl (163)
 
 - 20 jaar 3JS
 - 40 jaar Rowwen Hèze: Rhobijn
@@ -961,7 +946,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Ricky Risolles 3: Niet zo Indiscreet…
 - Rob Kemps: Laat me niet alleen
 - Rob Scheepers: Scheepers op z’n scherpst
-- Robin Scherpen: Memory & Traces
 - Ronald Goedemondt: Mijn Lieve Achterdocht
 - Rundfunk: Wagyu
 - SCT-XL met Marieke Liem en Filomena: Femicide: Feiten en Fabels
@@ -1011,13 +995,12 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Amber Arcades, I am Oak & The T.S. Eliot Appreciation Society
 - Class of 2027
 
-## dynamo-eindhoven.nl (6)
+## dynamo-eindhoven.nl (5)
 
 - BIOTOOP
 - FREE YOUTH COLLECTIVE
 - HOME GROWN SESSIONS #32
 - Own The Spot: Indoor Edition
-- ZINLOOS GELUID
 - the noise of holland
 
 ## visitgroningen.nl (68)
