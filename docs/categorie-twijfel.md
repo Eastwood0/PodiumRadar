@@ -1,6 +1,6 @@
 # Categorie: twijfelgevallen
 
-Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-11-29).
+Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-11-30).
 Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-correcties.yml`.
 
 ## ziggodome.nl (3)
@@ -9,7 +9,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Electric Callboy
 - Powerwolf
 
-## afaslive.nl (53)
+## afaslive.nl (54)
 
 - 20 JAAR 3JS
 - Angèle
@@ -27,9 +27,9 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Chef'Special
 - Craig David
 - Dominic Fike
-- EsDeeKid
 - Ezra Collective
 - FLO
+- FRSH
 - Famke Louise
 - Five Finger Death Punch
 - Hannah Mae
@@ -39,6 +39,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Kool & The Gang
 - Leon Bridges
 - Lizzy McAlpine
+- Lucy Darling
 - Luna Sabella
 - Mahsun Kirmizigul
 - Malcolm Todd
@@ -65,11 +66,15 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Trivium & In Flames
 - Weezer
 
+## uitagendarotterdam.nl (1)
+
+- Christmas Leftovers Diner
+
 ## gelredome.nl (1)
 
 - Oranje Fonds 25 jaar
 
-## 013.nl (110)
+## 013.nl (109)
 
 - 16 Horsepower
 - 40UP - Big Bang
@@ -91,7 +96,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Chef'Special
 - Clean Pete's Kerstshow
 - Clouseau
-- Coilguns
 - Cul's Cult
 - DRAGONFORCE
 - Dark Oath
@@ -119,6 +123,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Imminence
 - Internationale vrouwendag
 - JOB Dutchtuber & Billy The Kit
+- Jett Rebel
 - KELLAR ALL NIGHT
 - Kim Wilde
 - Kraak & Smaak
@@ -147,7 +152,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - SONS
 - Saxon
 - Schrobben &  Slopen
-- Sevendust
 - Sivert Høyem
 - Sleeping With Sirens
 - Spanish Heat
@@ -212,7 +216,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Wasserette
 - Y2Kerst
 
-## iamsterdam.com (241)
+## iamsterdam.com (237)
 
 - 1984 Night at the Arcade
 - 80's Verantwoord
@@ -258,7 +262,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - De Grote Zeppos Kerstshow
 - Dea Matrona
 - Declan J Donovan
-- Def & brittneySGAT
 - Delta Goodrem
 - Deryck Whibley (Sum 41)
 - Die Spitz
@@ -271,7 +274,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Eihwar
 - Elba Ramalho
 - Elder
-- Elmiene
 - Emei
 - Emeli Sandé
 - Emo Night Mainland
@@ -413,7 +415,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Sofy
 - Sons of the Culture Clash
 - South Arcade
-- Spike Fuck
 - Spin Doctors
 - Stand Atlantic
 - Stand Atlantic / Scene Queen
@@ -435,7 +436,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - The Reytons
 - The Skints
 - The Toy Dolls
-- The Veils
 - Theory of a Deadman
 - Tia Gordon
 - Tonic Walter
@@ -456,7 +456,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - gladde paling presenteert: VISSA
 - schoolfeest ALASCA
 
-## gashouder.nl (26)
+## gashouder.nl (27)
 
 - 2hollis
 - Antoon
@@ -470,6 +470,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Jordan Rakei
 - Kingfishr
 - Klangphonics
+- Lola Young
 - Naïka
 - Nessa Barrett
 - Nia Archives (verplaatst)
@@ -516,7 +517,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - EXTINCE
 - FATOUMATA DIAWARA
 - FIESTA MACUMBA
-- GALLOWSTREET
 - GIRLS OF THE INTERNET
 - GRIMNER, WAYLANDER & VANSIND
 - HAAGS POPGALA
@@ -532,6 +532,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - JAN AKKERMAN 80
 - JASPER HØIBY’S 3ELEMENTS
 - JET VAN DER STEEN
+- JETT REBEL
 - JIM GARDNER
 - JOB DUTCHTUBER & BILLY THE KIT
 - JOHN ILLSLEY [CANCELLED]
@@ -618,7 +619,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - VROEGZAT
 - WORLD OF DANCE NETHERLANDS - REGIONAL QUALIFIER 2
 
-## patronaat.nl (31)
+## patronaat.nl (30)
 
 - Any Given Day
 - Artin Muziek & friends
@@ -646,7 +647,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Sivert Høyem + support
 - State Power + Ker Ker
 - StonerGrungeFest met 22AD, Baardvader, Sustain
-- Sugar Spine + Braces
 - Terror + Bane + Start Today + Peace of Mind
 - The Tool Experience (previously The Perfect Tool)
 - Turmion Kätilöt + STAM1NA
@@ -667,7 +667,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - WAT! for Dinner
 - Wim Naus en Lottie Boermans
 
-## doornroosje.nl (44)
+## doornroosje.nl (42)
 
 - 40UP
 - Ak’chamel
@@ -679,7 +679,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Clan of Xymox
 - Clean Pete’s Kerstmatinee
 - Clean Pete’s Kerstshow
-- Davina Michelle
 - De Jukebox
 - De Staat
 - Dotan
@@ -698,7 +697,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Kovacs
 - L.A. Sagne x FEMME FUGAZI
 - Matt Nash
-- Mental Cruelty
 - Neurosis
 - New Cool Collective
 - Parasol NYE
@@ -714,19 +712,19 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Zeitgeist 2026
 - ’t Hollandse Roosje
 
-## debosuil.nl (6)
+## debosuil.nl (5)
 
 - Keycult
 - Let’s Mingle & Dance
 - Oud & Nieuw 2026
 - Pumpelroze 2027
 - Steve 'n' Seagulls
-- Temple Of Wave
 
-## mezz.nl (4)
+## mezz.nl (5)
 
 - Bonte familiedag
 - Grôtste Mââuwert
+- Kielekabaal
 - Stuiterbal
 - The Dutch Queen
 
@@ -744,7 +742,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Toneelvereniging ’t Abele Spel
 - WensMuziek
 
-## munttheater.nl (9)
+## munttheater.nl (8)
 
 - Aldenborghlezing en boekpresentatie: 500 jaar Pieter Bruegel - Een verborgen geschiedenis
 - Dansschool Fresh: De Magische Kerstster
@@ -752,7 +750,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Rogstaekers Boonte Aovendj
 - Rogstaekers Boonte Femiliê Middig
 - Stichting Rogstad: Code Napoleon
-- WOKMUZIEKTHEATER: MARTHA
 - Zegevieren met Manieren: Jan Jaap van Weering
 - the Ray-Stabbing Singers: Draadloos
 
@@ -769,6 +766,19 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Travel Through Time: Moord in Maaspoort
 - Venlo.fit sportgala 2026: Gemeente Venlo
 
+## plt.nl (10)
+
+- Bachs Weihnachtsoratorium: Heerlense Oratoriumvereniging
+- De Sjatkis: Leedjes en leidjes oet os sjtad
+- Het Parkstad Limburg Sterreheim Buuttegala
+- Het Sittards KampsVanBaar Buuttegala
+- Het StreekTheater: Pension Siestermans
+- Internationale Vrouwendag Limburg 2027
+- Knipa meets Ploum
+- Studio Suus: Up in the Air
+- Vasteloavendskonzeët: Kerkraads Symfonie i.s.m. PLT & Kirchöatsjer Vasteloavends Verain
+- ‘n Uurtje Kerst met PMK2019
+
 ## theaterroermond.nl (8)
 
 - Johnny de Mol
@@ -780,7 +790,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Simsala Saartje & het cijferstrand
 - The Best of Sven & Matthijs!
 
-## delamar.nl (11)
+## delamar.nl (10)
 
 - An evening with April: Een spelshow met variété en prijzen
 - Dominique Schreinemachers: Return to Base
@@ -790,7 +800,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Joep van Deudekom en Rob Urgert: De Verbinders!
 - Lieven Scheire: Robots
 - Minder telefoon, meer leven: Hoe je afkickt van je smartphone
-- Raymond Mens: De Tussenstand in Amerika
 - Rob Kemps: Laat me niet alleen
 - Ruben Terlou & Jelle Brandt Corstius: Op reis door een nieuwe wereld
 
@@ -814,172 +823,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Utrechts Sprookjestheater: De Gelaarsde Kat
 - Verkennen Mars: Voorproevers #3
 
-## schouwburgconcertzaaltilburg.nl (163)
-
-- 20 jaar 3JS
-- 40 jaar Rowwen Hèze: Rhobijn
-- 75-jarig jubileum van de Efteling: Darkride
-- Alaa Shehada: The Bridge
-- Alex Agnew: No More Heroes
-- Amsterdam Sinfonietta & VOCES8: Birdsong
-- Amsterdam Sinfonietta: Kerst met John Holiday
-- Andries Tunru & Stefan Hendrikx: De nogal hyperbijzondere Tilburgse Oudejaars-improvisatie-extravaganza 2026
-- André Manuel: De Eenzame Ziel
-- Ara: Is Nothing Sacred Anymore?
-- Arie & Silvester: Breken de tent af!
-- Ashton Brothers: BROTHERS
-- Bas Erlings: Geef mij nu je angst
-- Beatrice de Graaf: Chaos in de Westerse wereld
-- Bee Gees by MainCourse: Fame, Family & Tragedy!
-- Bert Visscher & Martin van Waardenberg: The Sunshine Boys
-- Bertolf: Bluefinger Volume 2
-- Bureau Díptíc: Taalrondje in Tilburg
-- Buysse & Joosten: Guyland
-- Calefax & Joris Luyendijk: Joris Luyendijk in Calefaxland
-- Cappella Amsterdam & Lavinia Meijer: Philip Glass wordt 90!
-- Charly Luske: The Story of George Michael
-- Clean Pete: Klassieke Revue
-- Collectief BLAUWDRUK: LAATSTE KAARTEN
-- Comedytunes: Comedynight in de Studio
-- Conny Janssen Danst: BEHIND THE WALL
-- DE BESTORMING: Willem Voogd, Marisa van Eyle & Kharim Amier
-- Daan van der Hoeven: Mensenmens
-- Dana Winner: Hartstroom
-- Danny Vera: SINCE 1977
-- David van Rosmalen: Als ik jou was
-- Dawn Brothers & Friends: 50 Years The Last Waltz
-- De Niemanders: Cafe Habibi
-- De Règâhs: Groeten uit Den Haag
-- De Verbouwing: Naar het boek van Saskia Noort
-- De Verleiders: Zoek Dekking
-- De Warme Winkel: Hamlet: R2D2_or_not_2B2
-- De toestand in de wereld volgens Harm Edens
-- Deutsche Kammerakademie Neuss am Rhein & Isabelle van Keulen: Vivaldi Recomposed
-- Diamond Baritones: The Circle of Life
-- Doetertoe Fist (12 t/m 17): i.s.m. Carnavalsstichting Tilburg
-- Dry Land & Marquee Square Heroes: A Night of Marillion - Where Fish meets Hogarth
-- Faulty Towers: The Dining Experience
-- Fee Suzanne de Ruiter: Melancholia
-- Fimme Bakker: Zwaargewicht
-- Firma Frictie: I’ll be your daddy
-- Flip Noorman: Bonobo
-- Fuse & Kinan Azmeh: FREE
-- Gerard van Maasakkers: Solo
-- Guido Belcanto: Paviljoen der Menselijke Driften
-- Hadewych van Gent: Resonanties
-- Her Majesty: Neil Young & Crazy Horse
-- Het Groot Tilburgs Schrobbelèrontbijt: Een stevige bodem in Kruikenstad-stijl
-- Het Zuidelijk Toneel: Nothing But The Truth
-- Het Zuidelijk Toneel: Vondels Angels
-- Het uur van de waarheid: Stefan de Walle, Donny Ronny, Bilal El Aoumari e.a.
-- Hooverphonic & Noémie Wolfs: 30 Year Anniversary
-- Huib Modderkolk: In De Digitale Loopgraven
-- ISH Dance Collective: DJANGAN!
-- ITA: Wuthering Heights
-- Igone de Jongh: Masterclass
-- Introdans: KYLIAN
-- Introdans: Swan Lake
-- Jaco Benckhuijsen & ADAM Quartet: IJS
-- Jan-Willem Rozenboom, JW Roy & Guus Meeuwis: Rozenboom Invites
-- Jeanine de Bique & Maarten Engeltjes: Royals In Love
-- Jeroen Leenders: Heiden
-- Johnny de Mol: Goed dat jij bestaat!
-- Joosen en de Jager: Niks aan het handje
-- Joël Borelli: Joie de Vivre
-- Jules Keeris: Knegsel-Zuid
-- K.V. De Fènpruuvers: Leuterconcours 2027
-- Kamagurka: Op zekere dag
-- Kamerata Zuid & André Kuipers: Een muzikale ruimtereis
-- Kamerata Zuid & Francis van Broekhuizen: Grijs Gedraaid
-- Karin Bloemen: Renaissance 2.0
-- Karin Dirkx: Wa wilde dèk zeg?
-- Kasper van der Laan: Ruim
-- Klaas van der Eerden: Imperfect
-- Kommil Foo: Babel
-- Kouwvoetenfist: Feest in de Kruikenstudio
-- Krasse Kruiken Karnaval: i.s.m. KV De Flepsteppers
-- Krezip: Theatertour
-- Lang Leve Annie M.G.: Suzan Seegers, Nandi van Beurden & Job Bovelander
-- Lebbis: Satan is moe
-- Leon van der Zanden: Try-out Special
-- Lets Radiokoor: Kanon Pokajanen
-- Lisa Ostermann: De Baas
-- Lonne Gosling: Morgen Weer Een Dag
-- Luuk Ransijn: Uitkijk
-- MATZER: Broos
-- MICHAEL STARRING BEN: 30 jaar Blood on the Dance Floor
-- Makershuis Tilburg: PreJaVu
-- Marco Schuitmaker: Recht uit het hart
-- Marie Koet: Eindspel
-- Marsyas Baroque: Bach in the Dark
-- Martijn Crins: Kooiapen
-- Martin String Quartet: Quartet is a Circle
-- Merijn Scholten: LEMMING
-- Merijn van de Laar: De Slaapwetenschapper
-- Mnozil Brass: Strau$$
-- Myrte Siebinga: GELUKKIG MAAR
-- Nabil: Daar is hij weer!
-- Nederlands Blazers Ensemble: Rasa & Raga
-- Nederlandse Bachvereniging: Magnificat
-- New European Ensemble & Elaine Mitchener: Mavericks 3: Visions
-- Next to Normal: Willemijn Verkaik, Edwin Jonker e.a.
-- Nhung Dam: Legende van de witte slang
-- Niek Barendsen & Michiel Nooter: Vrienden van Dorothy
-- Nora: Waldemar Torenstra, Judith Noyons e.a.
-- OM en OM en OM (1,5+): Het Laagland
-- Ogham: St. Patricks Day
-- Opera Zuid: Frau Luna
-- Orkater: Een tijd van liefde
-- Ozark Henry: Theatertour
-- Panama Pictures: Don't despair
-- Patrick Laureij: Kintsugi.
-- PechaKucha Night Tilburg: #36
-- PechaKucha Night Tilburg: #37
-- Piaf: Suzan Seegers, Julia Berendse e.a.
-- Pip Utton: Trump
-- Pynarello: Romani!
-- RATATATATA!: Theo Maassen, Ilse Warringa, Plien & Bianca e.a.
-- Ralph van Raat, Rosanne Philippens & Laura Bohn: Adams, Reich & Glass
-- Raymi Sambo Maakt: Wachten op Marsha
-- Remy van Kesteren: THREADS
-- Richard Groenendijk: Gelukkig heb je mij nog
-- Ricky Risolles 3: Niet zo Indiscreet…
-- Rob Kemps: Laat me niet alleen
-- Rob Scheepers: Scheepers op z’n scherpst
-- Ronald Goedemondt: Mijn Lieve Achterdocht
-- Rundfunk: Wagyu
-- SCT-XL met Marieke Liem en Filomena: Femicide: Feiten en Fabels
-- Salvador Sobral: A Flor do Recomeço
-- Selma Visscher: Trekvogel
-- Sherlock Holmes: Mark Rietman, Ferdi Stofmeel e.a.
-- Smells Like Nirvana: MTV Sessions
-- Sophie Anna Veelenturf | BERLIN: Swiping Right
-- Speels Collectief: IK BEN KAMER 15
-- Spraakmakers: Georgina Verbaan & Jan Decleir
-- Stephanie Struijk: Altijd En Nooit
-- Stoornis of my Life: Alex Klaasen e.a.
-- Tafel van Vijf Muziektheater: Mata Hari Returns
-- The Bodyguard: Gaia Aikman, Dorian Bindels e.a.
-- The Gesualdo Six & Matilda Lloyd: Radiant Dawn
-- The Kik: Hertaalt The Beatles (1962-1966)
-- The Ruggeds: Adrenaline
-- Thomas van Luyn: Super Normaal
-- Tineke Schouten: Femme Vitaal
-- Tom America: Iemand met zo weinig talent
-- Tommy Wieringa & Jaap Scholten: Naar het front in Oekraïne
-- Van Vleuten en Van Muiswinkel: Alles Onder Controle
-- Van der Laan & Woe: Dinsdagmiddag
-- Via Rudolphi Producties | Collectief T&T: De Belangelozen
-- WArd/waRD | Ann Van den Broek: Facing Transitions
-- We Lusse Ze Gruun!: Frank van Pamelen e.a.
-- Wina Ricardo: Wina's Wereld
-- Wishful Singing: Metropolis
-- Yentl en de Boer: De Dagen
-- Young Classics: by Kamerata Zuid
-- ZIJ & Aron Elstak: MATCH
-- het zuid land: Lucky Blue
-- laGeste | Stereo48: Badke(remix)
-
 ## musisenstadstheater.nl (6)
 
 - Hommage aan Ramses Shaffy & Liesbeth List: Laat me
@@ -995,15 +838,14 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Amber Arcades, I am Oak & The T.S. Eliot Appreciation Society
 - Class of 2027
 
-## dynamo-eindhoven.nl (5)
+## dynamo-eindhoven.nl (4)
 
 - BIOTOOP
 - FREE YOUTH COLLECTIVE
 - HOME GROWN SESSIONS #32
 - Own The Spot: Indoor Edition
-- the noise of holland
 
-## visitgroningen.nl (68)
+## visitgroningen.nl (67)
 
 - 3JS – 20 jaar 3JS
 - ABBA The Music – From Waterloo to Dancing Queen
@@ -1066,7 +908,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - The Best of Simon & Garfunkel
 - The NextStreetboys
 - The Wanderer
-- The Witcher
 - Tineke Schouten – Femme Vitaal
 - Titanique
 - Titus & Fien De Revue - Vooruit, nog één keertje dan
@@ -1089,10 +930,9 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Mus & Kapitein Kwaadbaard en De 5 Slangen
 - The Current
 
-## ing.arena.brussels (3)
+## ing.arena.brussels (2)
 
 - DE MIA’S 2026
-- DEMON SLAYER 29.11
 - TAYC
 
 ## rheinenergiestadion.de (4)
@@ -1110,7 +950,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 
 - Olé auf Schalke 2027 - VELTINS-Arena
 
-## rudolf-weber-arena.de (30)
+## rudolf-weber-arena.de (31)
 
 - ABBAMANIA
 - Amr Diab
@@ -1142,6 +982,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - The Australian Pink Floyd Show
 - The World of Hans Zimmer
 - Till Lindemann
+- ZAH1DE
 
 ## grugahalle.de (9)
 

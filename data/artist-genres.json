@@ -2607,6 +2607,11 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "christmas leftovers diner": {
+  "genres": [],
+  "checked": "2026-11-30",
+  "itunes": "2026-11-30"
+ },
  "christmas sing a long": {
   "genres": [],
   "checked": "2026-11-26",
@@ -2615,6 +2620,16 @@
  "christmas sing a long 8": {
   "genres": [],
   "checked": "2026-11-26"
+ },
+ "christopher cross": {
+  "mbid": "883e4ba4-8ccc-47ed-81df-df51e41792a9",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "dance": [],
+  "checked": "2026-11-30",
+  "from": "musicbrainz"
  },
  "chuck prophet and the amsterdam string ensemble": {
   "genres": [],
@@ -3864,6 +3879,11 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "diep in de groef 3voor12 song van het jaar": {
+  "genres": [],
+  "checked": "2026-11-30",
+  "itunes": "2026-11-30"
  },
  "diep in de kroeg": {
   "genres": [],
@@ -5310,6 +5330,13 @@
   "genres": [],
   "checked": "2026-11-26"
  },
+ "frsh": {
+  "mbid": "98edd913-39fb-441a-be3d-f26eba4ddfb3",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-11-30",
+  "itunes": "2026-11-30"
+ },
  "fs green": {
   "mbid": "87777653-831f-4fea-ae48-ead81214ff33",
   "genres": [
@@ -6710,6 +6737,15 @@
   ],
   "dance": [],
   "checked": "2026-11-27",
+  "from": "musicbrainz"
+ },
+ "ist ist": {
+  "mbid": "5e93a77b-486e-4cb1-a2e9-9da26e6d0d3b",
+  "genres": [
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-11-30",
   "from": "musicbrainz"
  },
  "ita": {
@@ -8599,6 +8635,16 @@
   "from": "itunes",
   "itunes": "2026-11-27"
  },
+ "lola young": {
+  "mbid": "43b896c5-5652-4b04-bde1-2e4224bc99b3",
+  "genres": [
+   "Pop",
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-11-30",
+  "from": "musicbrainz"
+ },
  "london calling": {
   "mbid": "67c7964a-5d6c-42b5-a42c-5179f389f2df",
   "genres": [],
@@ -8724,6 +8770,11 @@
   "genres": [],
   "checked": "2026-11-26",
   "itunes": "2026-11-27"
+ },
+ "lucy darling": {
+  "genres": [],
+  "checked": "2026-11-30",
+  "itunes": "2026-11-30"
  },
  "luigi b2b albe": {
   "genres": [],
@@ -11728,6 +11779,13 @@
   "from": "itunes",
   "itunes": "2026-11-27"
  },
+ "radion": {
+  "mbid": "b478f7a2-afb5-4983-b3a2-aa91dcc726c0",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-11-30",
+  "itunes": "2026-11-30"
+ },
  "radion invites labyrinth": {
   "genres": [],
   "checked": "2026-11-27",
@@ -14122,6 +14180,18 @@
   "from": "itunes",
   "itunes": "2026-11-27"
  },
+ "the blessed madonna": {
+  "mbid": "3f351696-75a2-4167-86b1-c5cd37770600",
+  "genres": [
+   "Dance & DJ"
+  ],
+  "dance": [
+   "House",
+   "Techno"
+  ],
+  "checked": "2026-11-30",
+  "from": "musicbrainz"
+ },
  "the bluesbones": {
   "mbid": "fe54b163-8c3a-439d-a561-f0bb86a50044",
   "genres": [
@@ -16113,6 +16183,15 @@
   ],
   "dance": [],
   "checked": "2026-11-27",
+  "from": "musicbrainz"
+ },
+ "zah1de": {
+  "mbid": "53a8e226-7a1b-441b-ba27-7eeac725698d",
+  "genres": [
+   "Hiphop & R&B"
+  ],
+  "dance": [],
+  "checked": "2026-11-30",
   "from": "musicbrainz"
  },
  "zegevieren met manieren": {
