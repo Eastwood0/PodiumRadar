@@ -974,6 +974,11 @@
   "genres": [],
   "checked": "2026-11-26"
  },
+ "aphotik approach": {
+  "genres": [],
+  "checked": "2026-12-04",
+  "itunes": "2026-12-04"
+ },
  "apollo brown and skyzoo": {
   "genres": [],
   "checked": "2026-11-26",
@@ -1313,6 +1318,11 @@
   "checked": "2026-11-27",
   "from": "musicbrainz"
  },
+ "baile trama": {
+  "genres": [],
+  "checked": "2026-12-04",
+  "itunes": "2026-12-04"
+ },
  "band": {
   "genres": [],
   "checked": "2026-11-26",
@@ -1634,6 +1644,15 @@
   "from": "itunes",
   "itunes": "2026-12-03"
  },
+ "benny sings": {
+  "mbid": "cdaf7932-ab05-4f71-8721-104da6e6b8d0",
+  "genres": [
+   "Pop"
+  ],
+  "dance": [],
+  "checked": "2026-12-04",
+  "from": "musicbrainz"
+ },
  "benr": {
   "mbid": "c5617c30-0a9e-40bd-997e-ba51761bde1f",
   "genres": [
@@ -1867,6 +1886,13 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "birdcage": {
+  "mbid": "bd84a8c0-a97c-4894-a633-b4f4f6ece87d",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-04",
+  "itunes": "2026-12-04"
  },
  "bjorn van der doelen and de huursoldaten": {
   "genres": [],
@@ -2362,6 +2388,11 @@
   "checked": "2026-11-27",
   "from": "musicbrainz"
  },
+ "buzzzin": {
+  "genres": [],
+  "checked": "2026-12-04",
+  "itunes": "2026-12-04"
+ },
  "by day rotterdam rave kick off 2027 modular presents": {
   "genres": [],
   "checked": "2026-11-27",
@@ -2755,6 +2786,11 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "christmas a gogo": {
+  "genres": [],
+  "checked": "2026-12-04",
+  "itunes": "2026-12-04"
  },
  "christmas in perfect harmony": {
   "genres": [],
@@ -3304,6 +3340,13 @@
   ],
   "checked": "2026-11-27",
   "from": "musicbrainz"
+ },
+ "daisies": {
+  "mbid": "92de715a-dcab-49f8-8930-bd61ee9831dc",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-04",
+  "itunes": "2026-12-04"
  },
  "dakhabrakha": {
   "mbid": "208334a1-abf0-4791-9705-b45838244b29",
@@ -4180,6 +4223,11 @@
  "dj bone presents further nye 2026": {
   "genres": [],
   "checked": "2026-11-27"
+ },
+ "dj contest on the block": {
+  "genres": [],
+  "checked": "2026-12-04",
+  "itunes": "2026-12-04"
  },
  "dj francois presents": {
   "genres": [],
@@ -5329,6 +5377,15 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "finch": {
+  "mbid": "92653164-7cbd-468f-afa3-b0baa3e05986",
+  "genres": [
+   "Hiphop & R&B"
+  ],
+  "dance": [],
+  "checked": "2026-12-04",
+  "from": "musicbrainz"
+ },
  "firma frictie": {
   "genres": [],
   "checked": "2026-11-27",
@@ -6171,6 +6228,16 @@
   "genres": [],
   "checked": "2026-11-26",
   "itunes": "2026-11-27"
+ },
+ "harmonium": {
+  "mbid": "0310f78a-3395-46e9-9986-342480de490e",
+  "genres": [
+   "Folk & singer-songwriter",
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-12-04",
+  "from": "musicbrainz"
  },
  "hart verloren": {
   "genres": [],
@@ -7371,6 +7438,16 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "jennifer lopez": {
+  "mbid": "f0602f55-1770-483d-89bd-4bae0d0ac086",
+  "genres": [
+   "Pop",
+   "Wereld & latin"
+  ],
+  "dance": [],
+  "checked": "2026-12-04",
+  "from": "musicbrainz"
+ },
  "jennifer rostock": {
   "mbid": "8f4b34c0-0d2f-427e-8c45-91a078dbab7c",
   "genres": [
@@ -7840,6 +7917,11 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "joy": {
+  "genres": [],
+  "checked": "2026-12-04",
+  "itunes": "2026-12-04"
+ },
  "joy indoor festival": {
   "genres": [],
   "checked": "2026-11-26",
@@ -8166,6 +8248,15 @@
   "checked": "2026-11-26",
   "itunes": "2026-11-27"
  },
+ "kensington": {
+  "mbid": "ec99e03b-c9ee-4942-98c2-701fb35e4643",
+  "genres": [
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-12-04",
+  "from": "musicbrainz"
+ },
  "keo": {
   "mbid": "6984f569-8f76-4e1f-9e7c-ceeaf367c6fc",
   "genres": [
@@ -8252,6 +8343,16 @@
   "dance": [],
   "checked": "2026-11-27",
   "from": "musicbrainz"
+ },
+ "kiki schippers": {
+  "mbid": "bb2790e4-966b-4d13-842f-d9b642e70fcf",
+  "genres": [
+   "Folk & singer-songwriter"
+  ],
+  "dance": [],
+  "checked": "2026-12-04",
+  "from": "itunes",
+  "itunes": "2026-12-04"
  },
  "killa hakan": {
   "mbid": "814d8cd2-ec21-4e9a-9c8d-728f373a77b1",
@@ -9193,6 +9294,18 @@
   "from": "itunes",
   "itunes": "2026-11-27"
  },
+ "luuk van dijk": {
+  "mbid": "ad509d02-14ec-4a8e-8350-ff1dc4f163b6",
+  "genres": [
+   "Dance & DJ"
+  ],
+  "dance": [
+   "House"
+  ],
+  "checked": "2026-12-04",
+  "from": "itunes",
+  "itunes": "2026-12-04"
+ },
  "luun": {
   "mbid": "8d2b9e17-21ad-4d37-8d6e-c4f15d8121a9",
   "genres": [
@@ -9460,6 +9573,11 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "mario barth manner sind anstrengend sagen die frauen": {
+  "genres": [],
+  "checked": "2026-12-04",
+  "itunes": "2026-12-04"
  },
  "maris wat eten we vandaag mariska bauer": {
   "genres": [],
@@ -9913,6 +10031,11 @@
   "dance": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "michelle david and the true tones festival": {
+  "genres": [],
+  "checked": "2026-12-04",
+  "itunes": "2026-12-04"
  },
  "michelle van tongerloo": {
   "genres": [],
@@ -10477,6 +10600,16 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "ne yo": {
+  "mbid": "a4a01f5d-18e7-4571-8c3a-76ec0e24e2d7",
+  "genres": [
+   "Hiphop & R&B",
+   "Pop"
+  ],
+  "dance": [],
+  "checked": "2026-12-04",
+  "from": "musicbrainz"
+ },
  "nederlands blazers ensemble": {
   "mbid": "ff277a48-e10a-4e7e-89b0-e0e14493f322",
   "genres": [
@@ -10586,6 +10719,11 @@
   "dance": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "new wave city": {
+  "genres": [],
+  "checked": "2026-12-04",
+  "itunes": "2026-12-04"
  },
  "new year": {
   "genres": [
@@ -12267,6 +12405,11 @@
   "genres": [],
   "checked": "2026-11-27"
  },
+ "radion resident night": {
+  "genres": [],
+  "checked": "2026-12-04",
+  "itunes": "2026-12-04"
+ },
  "ralph van raat rosanne philippens and laura bohn": {
   "genres": [],
   "checked": "2026-11-27",
@@ -13597,6 +13740,11 @@
   "genres": [],
   "checked": "2026-11-27"
  },
+ "slapfunk": {
+  "genres": [],
+  "checked": "2026-12-04",
+  "itunes": "2026-12-04"
+ },
  "slash feat myles kennedy and the conspirators": {
   "genres": [],
   "checked": "2026-11-27",
@@ -14205,6 +14353,11 @@
   "checked": "2026-11-27",
   "from": "musicbrainz"
  },
+ "sun mi hong quartet": {
+  "genres": [],
+  "checked": "2026-12-04",
+  "itunes": "2026-12-04"
+ },
  "sunday by malugi": {
   "genres": [],
   "checked": "2026-11-27",
@@ -14498,6 +14651,13 @@
   "dance": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "tekno": {
+  "mbid": "69589622-f38a-442f-bd97-57d733b2b201",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-04",
+  "itunes": "2026-12-04"
  },
  "tekno hardcore": {
   "genres": [],

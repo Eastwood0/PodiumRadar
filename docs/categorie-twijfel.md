@@ -1,6 +1,6 @@
 # Categorie: twijfelgevallen
 
-Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-03).
+Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-04).
 Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-correcties.yml`.
 
 ## ziggodome.nl (3)
@@ -9,7 +9,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Electric Callboy
 - Powerwolf
 
-## afaslive.nl (56)
+## afaslive.nl (57)
 
 - 20 JAAR 3JS
 - Angèle
@@ -32,6 +32,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - FRSH
 - Famke Louise
 - Five Finger Death Punch
+- HAEVN
 - Hannah Mae
 - Hayley Williams
 - Holy Shit Show x FYM
@@ -76,7 +77,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 
 - Oranje Fonds 25 jaar
 
-## 013.nl (110)
+## 013.nl (111)
 
 - 16 Horsepower
 - 40UP - Big Bang
@@ -126,12 +127,13 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Imminence
 - Internationale vrouwendag
 - JOB Dutchtuber & Billy The Kit
+- JOY
 - Jett Rebel
 - KELLAR ALL NIGHT
+- Kensington
 - Kim Wilde
 - Kraak & Smaak
 - Kyle Gordon
-- Loïs Lane
 - Morrissey
 - Moving Pictures
 - Mula
@@ -220,7 +222,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Wasserette
 - Y2Kerst
 
-## iamsterdam.com (234)
+## iamsterdam.com (229)
 
 - 1984 Night at the Arcade
 - 80's Verantwoord
@@ -254,9 +256,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Charlotte Cardin
 - Chase Matthew
 - Cheeky Monday
-- Cheeky Monday: BADLOKK!
-- Cheeky Monday: CHEEKY x JUNGLISM!
-- Cheeky Monday: JESSEE!
+- Christmas a Gogo
 - Customs
 - DIKKE
 - DIP: Dark Music for Happy People
@@ -270,6 +270,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Deryck Whibley (Sum 41)
 - Die Spitz
 - Dirty Honey
+- Disco Arabesquo
 - Disco Snolly
 - Downtown Boys
 - Duman
@@ -295,7 +296,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Galafeest Montessori Lyceum
 - Gerson Main
 - Gimme! Gimme! Gimme!
-- Gotts Street Park
 - Gurriers
 - HENGE
 - Haiden Henderson
@@ -339,11 +339,11 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - La Roux
 - Lagos in NL
 - Lambrini Girls
+- Latin District
 - Lauren Sanderson
 - Lebanon Hanover
 - Lelo
 - Letz Zep / Aerochicks
-- Library Card
 - London Calling
 - Loreen
 - Loïs Lane
@@ -359,11 +359,8 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Mick Flannery
 - Midnight Generation
 - Milolaathetlukken
-- Miss Bashful
-- Miss Bashful Official After
 - Mortimer
 - Mothica
-- Mulaa Joans
 - Music Lab - Meervaart Studio x Melkweg
 - My Baby
 - NTO
@@ -457,7 +454,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - gladde paling presenteert: VISSA
 - schoolfeest ALASCA
 
-## gashouder.nl (26)
+## gashouder.nl (24)
 
 - 2hollis
 - Antoon
@@ -469,9 +466,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Jacob Banks
 - Jesse Welles
 - Jordan Rakei
-- Kingfishr
 - Klangphonics
-- Lola Young
 - Naïka
 - Nessa Barrett
 - Orbital
@@ -486,7 +481,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Ziggy Alberts
 - sor
 
-## paard.nl (112)
+## paard.nl (113)
 
 - 40UP
 - 80S VERANTWOORD
@@ -522,8 +517,8 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - HENGE
 - HET GOEDE DOEL®
 - HIGH FADE
+- HOUSEQUAKE
 - INDOROCK & MORE 2026 met MARLON PICHEL
-- JACK AND THE WEATHERMAN
 - JAKE XERXES FUSSELL
 - JAMES BROWN EXPERIENCE
 - JAN AKKERMAN 80
@@ -535,22 +530,24 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - JOHN ILLSLEY [CANCELLED]
 - JOSHUA RADIN
 - JUNGLE BY NIGHT
+- KENSINGTON
 - KIM CHURCHILL
 - KIM WILDE
 - KOVACS
 - LA PEGATINA
 - MAITE HONTELÉ & LA NOVIA
 - MARK EITZEL
-- MENSEN ZEGGEN DINGEN
 - MICK FLANNERY
 - MIDGE URE
 - MILES O’BRIEN
 - MORPHEUS
 - MULA
+- MULA: EXTRA SHOW
 - MUSIC THAT CHANGED THE WORLD #2 [CANCELLED]
 - MUSIC THAT CHANGED THE WORLD #4
 - MY BABY
 - NEW COOL COLLECTIVE
+- NEW WAVE CITY
 - NO BARRIER
 - NUBIYAN TWIST
 - NYE REFLECTIONS 31/12
@@ -568,7 +565,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Paardcafé: HPW special met Popradar
 - Paardcafé: Haags Hiphop Centrum
 - Paardcafé: Haagse Popweek Metal Night
-- Paardcafé: Lilith Left The Garden
 - Paardcafé: Magazines
 - Paardcafé: Mic Drop (kerst editie)
 - Paardcafé: Nobra
@@ -618,12 +614,13 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - VROEGZAT
 - WORLD OF DANCE NETHERLANDS - REGIONAL QUALIFIER 2
 
-## patronaat.nl (30)
+## patronaat.nl (31)
 
 - Any Given Day
 - Artin Muziek & friends
 - Back to the Disco
 - Born From Pain + Curselifter + Inherited
+- Buzzzin
 - Complexity Presents: Dragged Into Sunlight + Mizmor + This Gift is a Curse
 - Complexity Presents: Trhä
 - Disco Del Mundo
@@ -669,7 +666,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 ## doornroosje.nl (40)
 
 - 40UP
-- BeestFeest
 - Belle & Sebastian
 - Bertolf
 - CAKE
@@ -700,6 +696,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Primitive Ring
 - Pussy Riot: Riot Days
 - REZN
+- Smells Like 80s
 - Stippenlift
 - Striptopia
 - The Blend
@@ -717,8 +714,9 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Pumpelroze 2027
 - Steve 'n' Seagulls
 
-## mezz.nl (5)
+## mezz.nl (6)
 
+- Aphotik Approach
 - Bonte familiedag
 - Grôtste Mââuwert
 - Kielekabaal
@@ -752,17 +750,29 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Zegevieren met Manieren: Jan Jaap van Weering
 - the Ray-Stabbing Singers: Draadloos
 
-## maaspoort.nl (9)
+## maaspoort.nl (8)
 
 - Kookworkshop – Kerst – Peel en Maas: Silverfood Universum
 - Kookworkshop – Kerst – Venlo: Silverfood Universum
 - Kunstbende Limburg Voorronde: Kunstbende Limburg
 - Multi-ontmoeting ‘Zorg voor Elkaar’: Stichting Noemidia en Stichting Wachm
 - Open Repetitie | Hin und Her: Eva Custers
-- Tekstverslaafd: Open podium | Spoken word
 - The Living Room Workshops: By House of Vineyard + House of Confetti
 - Travel Through Time: Moord in Maaspoort
 - Venlo.fit sportgala 2026: Gemeente Venlo
+
+## plt.nl (10)
+
+- Bachs Weihnachtsoratorium: Heerlense Oratoriumvereniging
+- De Sjatkis: Leedjes en leidjes oet os sjtad
+- Het Parkstad Limburg Sterreheim Buuttegala
+- Het Sittards KampsVanBaar Buuttegala
+- Het StreekTheater: Pension Siestermans
+- Internationale Vrouwendag Limburg 2027
+- Knipa meets Ploum
+- Studio Suus: Up in the Air
+- Vasteloavendskonzeët: Kerkraads Symfonie i.s.m. PLT & Kirchöatsjer Vasteloavends Verain
+- ‘n Uurtje Kerst met PMK2019
 
 ## theaterroermond.nl (8)
 
@@ -808,7 +818,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Utrechts Sprookjestheater: De Gelaarsde Kat
 - Verkennen Mars: Voorproevers #3
 
-## schouwburgconcertzaaltilburg.nl (162)
+## schouwburgconcertzaaltilburg.nl (161)
 
 - 20 jaar 3JS
 - 40 jaar Rowwen Hèze: Rhobijn
@@ -941,7 +951,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Ronald Goedemondt: Mijn Lieve Achterdocht
 - Rundfunk: Wagyu
 - SCT-XL met Marieke Liem en Filomena: Femicide: Feiten en Fabels
-- Salvador Sobral: A Flor do Recomeço
 - Selma Visscher: Trekvogel
 - Sherlock Holmes: Mark Rietman, Ferdi Stofmeel e.a.
 - Smells Like Nirvana: MTV Sessions
@@ -982,22 +991,24 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Melancholia: Fee Suzanne de Ruiter
 - Mimetheatergroep Bambie: Bambie speelt Bambi
 
-## ekko.nl (4)
+## ekko.nl (5)
 
 - Altın Gün
 - Amber Arcades, I am Oak & The T.S. Eliot Appreciation Society
+- Birdcage x Diep In De Groef
 - Class of 2027
 - Omroep EKKO: YOSHI
 
-## dynamo-eindhoven.nl (5)
+## dynamo-eindhoven.nl (6)
 
 - BIOTOOP
 - FREE YOUTH COLLECTIVE
+- HARMONIUM
 - HOME GROWN SESSIONS #32
 - ON THE BLOCK
 - Own The Spot: Indoor Edition
 
-## visitgroningen.nl (67)
+## visitgroningen.nl (66)
 
 - 3JS – 20 jaar 3JS
 - ABBA The Music – From Waterloo to Dancing Queen
@@ -1032,7 +1043,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - FEM.Event 2027
 - Girls on Fire 3
 - Hollandse Toppers
-- Huub Stapel - Mannen komen van Mars, vrouwen van Venus
 - Ilse DeLange
 - Jay Francis - Tunnelvisie
 - Johnny de Mol - Goed dat jij bestaat!
@@ -1076,8 +1086,9 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Sherlock Holmes
 - The Diamond Baritones - Wonderland
 
-## explorebreda.com (Chassé) (4)
+## explorebreda.com (Chassé) (5)
 
+- Kiki Schippers: Praktische Bezwaren
 - LAKSHMI
 - Mus & Kapitein Kwaadbaard en De 5 Slangen
 - Ruth Jacott - De tijd van mijn leven
@@ -1138,23 +1149,25 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Till Lindemann
 - ZAH1DE
 
-## grugahalle.de (9)
+## grugahalle.de (10)
 
 - DDT
 - Das große Familien-Event – WEIHNACHTSSINGEN IN ESSEN
 - FEUERSCHWANZ - METFEST
 - Johann König - Heute ein König
+- Mario Barth - "Männer sind anstrengend, sagen die Frauen"
 - Max Raabe & Palast Orchester
 - Musikparade 2027
 - Palmenrausch 2027
 - The Music of Hans Zimmer & Others - A Celebration of Film Music
 - singOUT 2027
 
-## sparkassenpark.de (9)
+## sparkassenpark.de (10)
 
 - Bryan Adams
 - Die Fantastischen Vier
 - Fall Out Boy
+- Ne-Yo
 - PUR
 - Santana
 - Santiano
@@ -1162,7 +1175,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Take That
 - Tokio Hotel
 
-## koeln.de (Palladium) (21)
+## koeln.de (Palladium) (12)
 
 - Bury Tomorrow
 - Die neue Heinz Erhardt Revue
@@ -1170,18 +1183,9 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Game of Thrones & House of the Dragon + A Knight of the Seven Kingdoms
 - HU4L VIP Meet and Greet Package – Hollywood Undead – EU/UK 2027
 - Hollywood Undead – EU/UK 2027
-- ITCS – IT Career Summit
-- Meshuggah
-- Monet192 – Can You See Me
-- Only The Poets – One More Fright
 - PA69 – GOOD VIBES ONLY 2027
-- Pierce The Veil – Europe 2027
-- RY X
-- STAIND – Break The Cycle 25th Anniversary
 - TRETTMANN – Stadt aus Gold
-- The Teskey Brothers
 - The Wombats proudly presents…. 20 Years of a Guide to Love, Loss & Desperation
 - Thrown
 - Undead Army VIP Merch Package – Hollywood Undead – EU/UK 2027
-- Vocatium Köln
 - WEIBER 2.0 – Der Mädelsabend geht weiter!
