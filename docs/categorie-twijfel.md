@@ -1,6 +1,6 @@
 # Categorie: twijfelgevallen
 
-Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-05).
+Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-06).
 Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-correcties.yml`.
 
 ## ziggodome.nl (3)
@@ -79,7 +79,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 
 - Oranje Fonds 25 jaar
 
-## 013.nl (109)
+## 013.nl (108)
 
 - 16 Horsepower
 - 40UP - Big Bang
@@ -117,7 +117,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Fay & Koosje
 - Floor Jansen
 - Frank Turner & The Sleeping Souls
-- Froukje
 - Froukje - Extra show
 - Frozen Soul
 - Giles Corey
@@ -198,7 +197,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - TRAITRS + Cold Union
 - Yves Berendse
 
-## uitagendautrecht.nl (19)
+## uitagendautrecht.nl (16)
 
 - 40UP Big Bang
 - 4AM.
@@ -209,18 +208,15 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Ghosttown
 - Het Danspaleis!
 - Hush
-- MOTIV
 - Mama Africa: 9 Year Anniversary
 - One Direction Fanparty
 - Pop-O-Matic: Kerstspecial
 - Rookies Gambit
 - SUPERSTRINGS & FRIENDS
-- Vinylfeestje
 - VroegZat
-- Wasserette
 - Y2Kerst
 
-## iamsterdam.com (238)
+## iamsterdam.com (235)
 
 - 1984 Night at the Arcade
 - 90's NOW
@@ -310,7 +306,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Het Amsterdams Ballongezelschap
 - Highguest
 - Homohop
-- I Love Dolly
 - Ida
 - Infloyd
 - Isaiah Rashad
@@ -399,7 +394,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Robert Finley
 - Rolf Sanchez
 - STOMP Queer Line Dance
-- STOUT
 - Saam Sultan
 - Sam Quealy
 - SameZitting
@@ -414,7 +408,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Skerryvore
 - Smells Like Nirvana
 - Snayx
-- Societé
 - Sofia Camara
 - Sofy
 - Sons of the Culture Clash
@@ -487,7 +480,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Ziggy Alberts
 - sor
 
-## paard.nl (112)
+## paard.nl (109)
 
 - 40UP
 - 80S VERANTWOORD
@@ -540,7 +533,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - KIM WILDE
 - KOVACS
 - LA PEGATINA
-- MAITE HONTELÉ & LA NOVIA
 - MAMA AFRICA
 - MARK EITZEL
 - MICK FLANNERY
@@ -561,7 +553,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - PAARD VAN STAL
 - PAULA COLE
 - PERSONAL TRAINER
-- PICASSO 5/12
 - PIETERNEL
 - POLITIEKE JONGEREN – VERZET! PROTEST!
 - Paardcafé: Een Fabelachtige kerst
@@ -569,7 +560,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Paardcafé: Ginger ILL
 - Paardcafé: HPW special met Popradar
 - Paardcafé: Haags Hiphop Centrum
-- Paardcafé: Haagse Popweek Metal Night
 - Paardcafé: Magazines
 - Paardcafé: Mic Drop (kerst editie)
 - Paardcafé: Nobra
@@ -669,7 +659,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - WAT! for Dinner
 - Wim Naus en Lottie Boermans
 
-## doornroosje.nl (40)
+## doornroosje.nl (39)
 
 - 40UP
 - Belle & Sebastian
@@ -709,7 +699,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - VroegZat
 - Wende
 - X-Factor Hardcore Classics
-- Zeitgeist 2026
 - ’t Hollandse Roosje
 
 ## debosuil.nl (5)
@@ -1091,10 +1080,8 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Sherlock Holmes
 - The Diamond Baritones - Wonderland
 
-## explorebreda.com (Chassé) (5)
+## explorebreda.com (Chassé) (3)
 
-- Kiki Schippers: Praktische Bezwaren
-- LAKSHMI
 - Mus & Kapitein Kwaadbaard en De 5 Slangen
 - Ruth Jacott - De tijd van mijn leven
 - The Current
@@ -1154,9 +1141,8 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Till Lindemann
 - ZAH1DE
 
-## grugahalle.de (10)
+## grugahalle.de (9)
 
-- DDT
 - Das große Familien-Event – WEIHNACHTSSINGEN IN ESSEN
 - FEUERSCHWANZ - METFEST
 - Johann König - Heute ein König
@@ -1180,7 +1166,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Take That
 - Tokio Hotel
 
-## koeln.de (Palladium) (23)
+## koeln.de (Palladium) (22)
 
 - Angus & Julia Stone
 - Bury Tomorrow
@@ -1201,7 +1187,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - TRETTMANN – Stadt aus Gold
 - The Teskey Brothers
 - The Wombats proudly presents…. 20 Years of a Guide to Love, Loss & Desperation
-- Thrown
 - Undead Army VIP Merch Package – Hollywood Undead – EU/UK 2027
 - Vocatium Köln
 - WEIBER 2.0 – Der Mädelsabend geht weiter!
