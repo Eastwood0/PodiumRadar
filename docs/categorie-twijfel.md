@@ -1,6 +1,6 @@
 # Categorie: twijfelgevallen
 
-Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-06).
+Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-07).
 Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-correcties.yml`.
 
 ## ziggodome.nl (3)
@@ -9,7 +9,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Electric Callboy
 - Powerwolf
 
-## afaslive.nl (59)
+## afaslive.nl (60)
 
 - 20 JAAR 3JS
 - All Time Low
@@ -38,6 +38,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Hayley Williams
 - Holy Shit Show x FYM
 - Ice Nine Kills
+- Iliza Shlesinger
 - Ilse DeLange
 - Kool & The Gang
 - Leon Bridges
@@ -79,7 +80,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 
 - Oranje Fonds 25 jaar
 
-## 013.nl (108)
+## 013.nl (107)
 
 - 16 Horsepower
 - 40UP - Big Bang
@@ -117,7 +118,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Fay & Koosje
 - Floor Jansen
 - Frank Turner & The Sleeping Souls
-- Froukje - Extra show
 - Frozen Soul
 - Giles Corey
 - Gotu Jim
@@ -216,7 +216,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - VroegZat
 - Y2Kerst
 
-## iamsterdam.com (235)
+## iamsterdam.com (236)
 
 - 1984 Night at the Arcade
 - 90's NOW
@@ -245,7 +245,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Bilal
 - Blendsworld
 - Blind Channel
-- Blondshell
 - Boombox
 - Breathe.
 - Büyük Ev Ablukada
@@ -369,6 +368,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Nieve Ella
 - Night Lovell
 - Ninajirachi
+- No Barrier
 - Nusantara Beat
 - OP JE MANNIE
 - Odetari
@@ -377,7 +377,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Other Lives
 - PERCEVAL
 - Paco Versailles
-- Paul Smith (Maximo Park)
 - Paul Smith (Maxïmo Park)
 - Pennywise / Descendents / End It / DFL
 - Politie Warnsveld
@@ -415,6 +414,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Spin Doctors
 - Stand Atlantic
 - Stand Atlantic / Scene Queen
+- Standing on the Corner
 - Stella Lefty
 - Stephen Lynch
 - Stereo MC's
@@ -443,6 +443,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - VroegZat
 - Wage War
 - Wanda
+- We Love 00s
 - Will Linley
 - XXJULÍA / Jackie & The Facts
 - Yoke Lore
@@ -454,7 +455,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - gladde paling presenteert: VISSA
 - schoolfeest ALASCA
 
-## gashouder.nl (23)
+## gashouder.nl (24)
 
 - 2hollis
 - Antoon
@@ -462,6 +463,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - BONOBO
 - Berio's Sinfonia
 - Berio's Sinfonia Late Night
+- David Kushner
 - JPEGMAFIA (verplaatst)
 - Jacob Banks
 - Jesse Welles
@@ -480,7 +482,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Ziggy Alberts
 - sor
 
-## paard.nl (109)
+## paard.nl (111)
 
 - 40UP
 - 80S VERANTWOORD
@@ -573,6 +575,8 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - SLOMOSA
 - SON MIEUX IN AMARE
 - STATE POWER
+- STEEL PULSE
+- STONE FOUNDATION
 - SUPAFLY 2027
 - Sniester 2027
 - TESSA ROSE JACKSON
@@ -609,10 +613,11 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - VROEGZAT
 - WORLD OF DANCE NETHERLANDS - REGIONAL QUALIFIER 2
 
-## patronaat.nl (32)
+## patronaat.nl (33)
 
 - Any Given Day
 - Artin Muziek & friends
+- As Everything Unfolds
 - Back to the Disco
 - Born From Pain + Curselifter + Inherited
 - Buzzzin
@@ -709,12 +714,13 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Pumpelroze 2027
 - Steve 'n' Seagulls
 
-## mezz.nl (6)
+## mezz.nl (7)
 
 - Aphotik Approach
 - Bonte familiedag
 - Grôtste Mââuwert
 - Kielekabaal
+- Psynapse
 - Stuiterbal
 - The Dutch Queen
 
@@ -813,7 +819,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Utrechts Sprookjestheater: De Gelaarsde Kat
 - Verkennen Mars: Voorproevers #3
 
-## schouwburgconcertzaaltilburg.nl (160)
+## schouwburgconcertzaaltilburg.nl (159)
 
 - 20 jaar 3JS
 - 40 jaar Rowwen Hèze: Rhobijn
@@ -961,7 +967,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - The Ruggeds: Adrenaline
 - Thomas van Luyn: Super Normaal
 - Tineke Schouten: Femme Vitaal
-- Tom America: Iemand met zo weinig talent
 - Tommy Wieringa & Jaap Scholten: Naar het front in Oekraïne
 - Van Vleuten en Van Muiswinkel: Alles Onder Controle
 - Van der Laan & Woe: Dinsdagmiddag
@@ -976,7 +981,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - het zuid land: Lucky Blue
 - laGeste | Stereo48: Badke(remix)
 
-## musisenstadstheater.nl (6)
+## musisenstadstheater.nl (7)
 
 - Hommage aan Ramses Shaffy & Liesbeth List: Laat me
 - Johan Luijmes, orgel: Eusebius - Tweede Kerstdag 2026
@@ -984,12 +989,12 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Lente!: Pianoduo Scholtes & Janssens
 - Melancholia: Fee Suzanne de Ruiter
 - Mimetheatergroep Bambie: Bambie speelt Bambi
+- Music of the Mystics: Sufi Qawwali Night with Fanna-Fi-Allah
 
-## ekko.nl (5)
+## ekko.nl (4)
 
 - Altın Gün
 - Amber Arcades, I am Oak & The T.S. Eliot Appreciation Society
-- Birdcage x Diep In De Groef
 - Class of 2027
 - Omroep EKKO: YOSHI
 
@@ -1002,7 +1007,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - ON THE BLOCK
 - Own The Spot: Indoor Edition
 
-## visitgroningen.nl (66)
+## visitgroningen.nl (65)
 
 - 3JS – 20 jaar 3JS
 - ABBA The Music – From Waterloo to Dancing Queen
@@ -1063,7 +1068,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Take It To The Limit - A celebration of the Eagles
 - The Best of Simon & Garfunkel
 - The NextStreetboys
-- The Wanderer
 - Tineke Schouten – Femme Vitaal
 - Titanique
 - Titus & Fien De Revue - Vooruit, nog één keertje dan
@@ -1071,24 +1075,10 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Vlieg Met Me Mee
 - ‘Maris, Wat Eten We Vandaag’  - Mariska Bauer
 
-## visitmaastricht.com (6)
-
-- De Bevers Zijn Er Bijna!
-- Introdans - Swan Lake
-- Merijn Scholten - LEMMING
-- NDT 2 - Blast a universe
-- Sherlock Holmes
-- The Diamond Baritones - Wonderland
-
-## explorebreda.com (Chassé) (3)
-
-- Mus & Kapitein Kwaadbaard en De 5 Slangen
-- Ruth Jacott - De tijd van mijn leven
-- The Current
-
-## ing.arena.brussels (2)
+## ing.arena.brussels (3)
 
 - DE MIA’S 2026
+- MANIFEST
 - TAYC
 
 ## rheinenergiestadion.de (4)

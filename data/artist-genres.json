@@ -1445,6 +1445,13 @@
   "genres": [],
   "checked": "2026-11-27"
  },
+ "baron von trax": {
+  "mbid": "300328db-8a4e-4044-a79b-f13c6a45b5f6",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-07",
+  "itunes": "2026-12-07"
+ },
  "barry white": {
   "mbid": "b904d624-9e05-4398-8f4f-88fbcf022f79",
   "genres": [
@@ -2624,6 +2631,16 @@
   "checked": "2026-11-27",
   "from": "musicbrainz"
  },
+ "centre court": {
+  "mbid": "262d1e30-74f4-486b-bd5c-7ccdd123f24f",
+  "genres": [
+   "Dance & DJ"
+  ],
+  "dance": [],
+  "checked": "2026-12-07",
+  "from": "itunes",
+  "itunes": "2026-12-07"
+ },
  "cesar": {
   "genres": [],
   "checked": "2026-11-27",
@@ -3578,6 +3595,16 @@
   "checked": "2026-11-27",
   "from": "musicbrainz"
  },
+ "david kushner": {
+  "mbid": "684e2403-8dc3-468c-8d4f-c1ee01fb6cd6",
+  "genres": [
+   "Pop",
+   "Folk & singer-songwriter"
+  ],
+  "dance": [],
+  "checked": "2026-12-07",
+  "from": "musicbrainz"
+ },
  "david van rosmalen": {
   "genres": [
    "Dance & DJ"
@@ -4466,6 +4493,11 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "dondernach 5": {
+  "genres": [],
+  "checked": "2026-12-07",
+  "itunes": "2026-12-07"
+ },
  "donna s hot stuff": {
   "mbid": "ac1561d7-e403-4b5a-be7c-1ecedb00f5fd",
   "genres": [],
@@ -4639,6 +4671,16 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "eaves wilder": {
+  "mbid": "abd4a4cc-6cc2-430f-a4f8-0c5b8afe4273",
+  "genres": [
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-12-07",
+  "from": "itunes",
+  "itunes": "2026-12-07"
  },
  "ebbb": {
   "mbid": "efaf62b6-0f94-4a1b-a82a-dc386a7fd947",
@@ -4845,6 +4887,16 @@
   "checked": "2026-11-26",
   "from": "itunes",
   "itunes": "2026-11-27"
+ },
+ "elis floreen": {
+  "mbid": "2782b199-1a58-4bfe-99b8-0b6851d6c644",
+  "genres": [
+   "Pop"
+  ],
+  "dance": [],
+  "checked": "2026-12-07",
+  "from": "itunes",
+  "itunes": "2026-12-07"
  },
  "ellen ten damme": {
   "mbid": "e79b39ff-0d94-4faf-8b44-3d4dab2b8db0",
@@ -6950,6 +7002,13 @@
   "checked": "2026-11-28",
   "from": "musicbrainz"
  },
+ "iliza shlesinger": {
+  "mbid": "b1f2957e-9019-4b6c-9e3f-989e3e366fc7",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-07",
+  "itunes": "2026-12-07"
+ },
  "ilse delange": {
   "mbid": "3864b9cc-05f3-4478-a02e-18504b3dfa33",
   "genres": [
@@ -7846,6 +7905,15 @@
   "checked": "2026-11-27",
   "from": "itunes",
   "itunes": "2026-11-27"
+ },
+ "john west": {
+  "mbid": "c16b2bb1-055c-41ef-a5ad-f8c430ed7260",
+  "genres": [
+   "Metal & punk"
+  ],
+  "dance": [],
+  "checked": "2026-12-07",
+  "from": "musicbrainz"
  },
  "johnny cash": {
   "mbid": "d43d12a1-2dc9-4257-a2fd-0a3bb1081b86",
@@ -9140,6 +9208,15 @@
   "from": "itunes",
   "itunes": "2026-11-27"
  },
+ "liquicity": {
+  "genres": [
+   "Dance & DJ"
+  ],
+  "checked": "2026-12-07",
+  "from": "itunes",
+  "dance": [],
+  "itunes": "2026-12-07"
+ },
  "liquicity winterfestival": {
   "genres": [],
   "checked": "2026-11-26",
@@ -9623,6 +9700,17 @@
   "dance": [],
   "checked": "2026-11-27",
   "from": "musicbrainz"
+ },
+ "manifest": {
+  "mbid": "2a0c2547-8c61-45e8-895e-5c2e4936b2a1",
+  "genres": [
+   "Pop",
+   "Dance & DJ"
+  ],
+  "dance": [],
+  "checked": "2026-12-07",
+  "from": "musicbrainz",
+  "itunes": "2026-12-07"
  },
  "manifest girls": {
   "genres": [],
@@ -10443,6 +10531,18 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "moody mehran": {
+  "mbid": "f04d84cf-a0ca-423d-b716-8b277b9cee18",
+  "genres": [
+   "Dance & DJ"
+  ],
+  "dance": [
+   "House"
+  ],
+  "checked": "2026-12-07",
+  "from": "itunes",
+  "itunes": "2026-12-07"
+ },
  "moonspell": {
   "mbid": "386b19c6-a3d2-414a-bef2-c178572b1cbe",
   "genres": [
@@ -10631,6 +10731,11 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "music of the mystics sufi qawwali night with fanna fi allah": {
+  "genres": [],
+  "checked": "2026-12-07",
+  "itunes": "2026-12-07"
+ },
  "music that changed the world 2 cancelled": {
   "genres": [],
   "checked": "2026-11-27",
@@ -10678,6 +10783,11 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "n l": {
+  "genres": [],
+  "checked": "2026-12-07",
+  "itunes": "2026-12-07"
  },
  "n uurtje kerst met pmk2019": {
   "genres": [],
@@ -12207,6 +12317,16 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "pink project presents": {
+  "genres": [],
+  "checked": "2026-12-07",
+  "itunes": "2026-12-07"
+ },
+ "pink project presents pink floyd live": {
+  "genres": [],
+  "checked": "2026-12-07",
+  "itunes": "2026-12-07"
+ },
  "pip utton": {
   "genres": [],
   "checked": "2026-11-27",
@@ -12237,6 +12357,11 @@
   "genres": [],
   "checked": "2026-11-26",
   "itunes": "2026-11-27"
+ },
+ "poing and the planet": {
+  "genres": [],
+  "checked": "2026-12-07",
+  "itunes": "2026-12-07"
  },
  "politie warnsveld": {
   "mbid": "33ac2e31-f809-4e35-8ff4-4ebe9b301e6f",
@@ -12351,6 +12476,15 @@
   "dance": [],
   "checked": "2026-11-28",
   "from": "musicbrainz"
+ },
+ "psynapse": {
+  "genres": [
+   "Dance & DJ"
+  ],
+  "checked": "2026-12-07",
+  "from": "itunes",
+  "dance": [],
+  "itunes": "2026-12-07"
  },
  "pubquiz": {
   "genres": [],
@@ -13105,6 +13239,11 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "rouge 909": {
+  "genres": [],
+  "checked": "2026-12-07",
+  "itunes": "2026-12-07"
+ },
  "route du soleil": {
   "genres": [],
   "checked": "2026-11-27",
@@ -13644,6 +13783,16 @@
   "from": "itunes",
   "itunes": "2026-11-27"
  },
+ "shaan": {
+  "mbid": "4586db61-284f-42dd-9b19-69111ea08149",
+  "genres": [
+   "Pop",
+   "Folk & singer-songwriter"
+  ],
+  "dance": [],
+  "checked": "2026-12-07",
+  "from": "musicbrainz"
+ },
  "shaggy": {
   "mbid": "fc63d806-ca89-4ea3-a404-ee6de695743f",
   "genres": [
@@ -13954,6 +14103,18 @@
   "dance": [],
   "checked": "2026-11-27",
   "from": "musicbrainz"
+ },
+ "slvl": {
+  "mbid": "778d499c-f94c-449a-bde7-d4ba5b0b5516",
+  "genres": [
+   "Dance & DJ"
+  ],
+  "dance": [
+   "Techno"
+  ],
+  "checked": "2026-12-07",
+  "from": "itunes",
+  "itunes": "2026-12-07"
  },
  "smells like nirvana": {
   "mbid": "a87d0eb9-10e7-4193-abf2-8deed16e709b",
@@ -14309,6 +14470,16 @@
   "checked": "2026-11-27",
   "from": "musicbrainz"
  },
+ "standing on the corner": {
+  "mbid": "502ddccf-c606-48c4-9cc8-2eb0a7d8d8e2",
+  "genres": [
+   "Hiphop & R&B"
+  ],
+  "dance": [],
+  "checked": "2026-12-07",
+  "from": "itunes",
+  "itunes": "2026-12-07"
+ },
  "stanley burleson en anderen": {
   "genres": [],
   "checked": "2026-11-27",
@@ -14333,6 +14504,15 @@
   "checked": "2026-11-26",
   "from": "itunes",
   "itunes": "2026-11-27"
+ },
+ "steel pulse": {
+  "mbid": "37367b2f-69e4-4df2-9e64-75ca6204764b",
+  "genres": [
+   "Wereld & latin"
+  ],
+  "dance": [],
+  "checked": "2026-12-07",
+  "from": "musicbrainz"
  },
  "stef bos": {
   "mbid": "01807344-be40-44c1-a7f2-f4e04f18d2b2",
@@ -14427,6 +14607,16 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "stone foundation": {
+  "mbid": "ef95df8c-bfda-4ca7-88b2-a8b75f66fd02",
+  "genres": [
+   "Hiphop & R&B"
+  ],
+  "dance": [],
+  "checked": "2026-12-07",
+  "from": "itunes",
+  "itunes": "2026-12-07"
  },
  "stones sessions": {
   "mbid": "21a6e127-4612-4137-953e-0b34b9aeb74e",
@@ -16385,6 +16575,13 @@
   "checked": "2026-11-27",
   "from": "itunes",
   "itunes": "2026-11-27"
+ },
+ "ush": {
+  "mbid": "4468fb08-e551-4b9f-bee2-c1d9d3ea290e",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-07",
+  "itunes": "2026-12-07"
  },
  "utrecht4globalgoals en stadsschouwburg utrecht": {
   "genres": [],
