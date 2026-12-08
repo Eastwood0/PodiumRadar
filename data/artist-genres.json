@@ -18,6 +18,17 @@
   "from": "itunes",
   "itunes": "2026-11-27"
  },
+ "999999999": {
+  "mbid": "fee18f64-e35c-4ca6-be78-605d73d0cefa",
+  "genres": [
+   "Dance & DJ"
+  ],
+  "dance": [
+   "Techno"
+  ],
+  "checked": "2026-12-08",
+  "from": "musicbrainz"
+ },
  "013 backstage tour": {
   "genres": [],
   "checked": "2026-12-05",
@@ -675,6 +686,13 @@
   "checked": "2026-11-27",
   "from": "musicbrainz"
  },
+ "ammara": {
+  "mbid": "01538136-d7bd-4f6a-a980-17211df682a1",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-08",
+  "itunes": "2026-12-08"
+ },
  "amme": {
   "genres": [
    "Pop"
@@ -881,6 +899,11 @@
   "dance": [],
   "itunes": "2026-11-27"
  },
+ "annasnel": {
+  "genres": [],
+  "checked": "2026-12-08",
+  "itunes": "2026-12-08"
+ },
  "anne clark": {
   "mbid": "a019a8cf-2601-4a81-b3c3-7b279a873713",
   "genres": [
@@ -914,6 +937,16 @@
  "annie presents millennial optimism": {
   "genres": [],
   "checked": "2026-11-26"
+ },
+ "annisokay": {
+  "mbid": "2a64bd71-6d43-4b62-8b6b-835b083cd1f4",
+  "genres": [
+   "Metal & punk",
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-12-08",
+  "from": "musicbrainz"
  },
  "another taste": {
   "mbid": "3e67e305-af38-434c-919a-3a678731f77b",
@@ -2616,6 +2649,11 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "celebrating meat loaf": {
+  "genres": [],
+  "checked": "2026-12-08",
+  "itunes": "2026-12-08"
  },
  "cello octet amsterdam and claron mcfadden": {
   "genres": [],
@@ -4505,6 +4543,11 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "donnie s party comite": {
+  "genres": [],
+  "checked": "2026-12-08",
+  "itunes": "2026-12-08"
+ },
  "dope purple": {
   "mbid": "6a0ff427-65d7-4145-a4f1-e5642ecb0d7b",
   "genres": [
@@ -4527,6 +4570,16 @@
   ],
   "dance": [],
   "checked": "2026-11-26"
+ },
+ "dr feelgood": {
+  "mbid": "fcc0e623-435b-4a46-b9b3-73823e22e1ec",
+  "genres": [
+   "Rock",
+   "Jazz, soul & blues"
+  ],
+  "dance": [],
+  "checked": "2026-12-08",
+  "from": "musicbrainz"
  },
  "drabes": {
   "genres": [],
@@ -4967,6 +5020,16 @@
   "dance": [],
   "checked": "2026-11-27",
   "from": "musicbrainz"
+ },
+ "emilija": {
+  "mbid": "7cfa2cd1-9e77-4207-98a7-be547d5bef46",
+  "genres": [
+   "Pop"
+  ],
+  "dance": [],
+  "checked": "2026-12-08",
+  "from": "itunes",
+  "itunes": "2026-12-08"
  },
  "emma": {
   "mbid": "ec6eaf55-d743-46ce-89b6-014943a2773c",
@@ -6482,6 +6545,15 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "hellripper": {
+  "mbid": "1db52a3c-7739-4c90-935c-3458e733955e",
+  "genres": [
+   "Metal & punk"
+  ],
+  "dance": [],
+  "checked": "2026-12-08",
+  "from": "musicbrainz"
+ },
  "help": {
   "mbid": "700cab52-4a39-4ab5-baae-a96bb654777d",
   "genres": [],
@@ -6795,6 +6867,17 @@
   "checked": "2026-12-03",
   "itunes": "2026-12-03"
  },
+ "holybrune": {
+  "mbid": "8a2535ff-e33d-4f93-a11b-360d96f1b24a",
+  "genres": [
+   "Dance & DJ",
+   "Pop"
+  ],
+  "dance": [],
+  "checked": "2026-12-08",
+  "from": "musicbrainz",
+  "itunes": "2026-12-08"
+ },
  "home grown sessions 32": {
   "genres": [],
   "checked": "2026-11-27",
@@ -7018,6 +7101,17 @@
   "dance": [],
   "checked": "2026-11-27",
   "from": "musicbrainz"
+ },
+ "imarly": {
+  "genres": [
+   "Dance & DJ"
+  ],
+  "checked": "2026-12-08",
+  "from": "itunes",
+  "dance": [
+   "Trance"
+  ],
+  "itunes": "2026-12-08"
  },
  "imha tarikat": {
   "mbid": "08d4493a-4c58-4467-97cf-6e6b36223b6f",
@@ -9027,6 +9121,13 @@
   "checked": "2026-11-26",
   "itunes": "2026-11-27"
  },
+ "latifah": {
+  "mbid": "61e5b9b1-3b37-4d0a-8794-032e916fc37b",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-08",
+  "itunes": "2026-12-08"
+ },
  "laure de greef": {
   "genres": [],
   "checked": "2026-11-27",
@@ -9151,6 +9252,16 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "level 42": {
+  "mbid": "d69ee229-2f36-494c-b104-9ae0d8be506b",
+  "genres": [
+   "Pop",
+   "Jazz, soul & blues"
+  ],
+  "dance": [],
+  "checked": "2026-12-08",
+  "from": "musicbrainz"
  },
  "lex uiting": {
   "mbid": "7c52e05a-fe24-4d14-8bd2-57455c75edc6",
@@ -10436,6 +10547,15 @@
   "checked": "2026-11-27",
   "from": "itunes",
   "itunes": "2026-11-27"
+ },
+ "misfit": {
+  "mbid": "1e429282-94cc-44f3-b7fd-a2012b69e2fb",
+  "genres": [
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-12-08",
+  "from": "musicbrainz"
  },
  "miss bashful": {
   "mbid": "6f9d3cd9-cdb2-4782-8d1b-590fbc9fde5f",
@@ -12187,6 +12307,13 @@
   "from": "itunes",
   "itunes": "2026-11-27"
  },
+ "philine": {
+  "mbid": "1e2884a1-cf44-4bd3-8e26-4d0510fdbace",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-08",
+  "itunes": "2026-12-08"
+ },
  "philou louzolo": {
   "mbid": "dad0bf5d-8435-4c00-92e0-3da2610f0a77",
   "genres": [
@@ -13756,6 +13883,11 @@
   "checked": "2026-11-27",
   "from": "itunes",
   "itunes": "2026-11-27"
+ },
+ "septicflesh old man s child": {
+  "genres": [],
+  "checked": "2026-12-08",
+  "itunes": "2026-12-08"
  },
  "serious black": {
   "mbid": "63014302-c9fe-47df-b08b-a1db83c141de",
@@ -16247,6 +16379,11 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "toppop yeah": {
+  "genres": [],
+  "checked": "2026-12-08",
+  "itunes": "2026-12-08"
  },
  "tori kelly": {
   "mbid": "e4b87494-a5eb-439d-b3bf-5f1b46d4dc6b",

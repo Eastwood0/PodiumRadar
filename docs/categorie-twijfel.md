@@ -1,6 +1,6 @@
 # Categorie: twijfelgevallen
 
-Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-07).
+Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-08).
 Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-correcties.yml`.
 
 ## ziggodome.nl (3)
@@ -80,7 +80,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 
 - Oranje Fonds 25 jaar
 
-## 013.nl (107)
+## 013.nl (108)
 
 - 16 Horsepower
 - 40UP - Big Bang
@@ -134,6 +134,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Kim Wilde
 - Kraak & Smaak
 - Kyle Gordon
+- Level 42
 - Morrissey
 - Moving Pictures
 - Mula
@@ -146,7 +147,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - PeelingFlesh
 - Pierce The Veil
 - Plan de Champagne
-- Queensrÿche
 - REACTiVATE 2027
 - RESET 2027
 - Rhapsody of Fire + Serious Black
@@ -176,6 +176,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Thijs Boontjes
 - This Is Lenny Jay's Michael
 - Tommy Tilburg
+- TopPop Yeah!
 - Turnover
 - Uncle Acid And the Deadbeats
 - Up Close with D-Block & S-te-Fan
@@ -216,11 +217,13 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - VroegZat
 - Y2Kerst
 
-## iamsterdam.com (236)
+## iamsterdam.com (240)
 
 - 1984 Night at the Arcade
+- 80's verantwoord
 - 90's NOW
 - ALTÉGO
+- ANNISOKAY
 - Afterhours
 - Alex Sampson
 - Alexandra Kay
@@ -338,10 +341,10 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Lagos in NL
 - Lambrini Girls
 - Lancey Foux
+- Latifah
 - Latin District
 - Lauren Sanderson
 - Lebanon Hanover
-- Lelo
 - Letz Zep / Aerochicks
 - London Calling
 - Loreen
@@ -401,6 +404,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Sasha Keable
 - Satin Jackets
 - Sekou
+- Seksendört
 - Shing02
 - Show Dem Camp
 - Siggy & D1ns
@@ -415,6 +419,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Stand Atlantic
 - Stand Atlantic / Scene Queen
 - Standing on the Corner
+- Steel Pulse
 - Stella Lefty
 - Stephen Lynch
 - Stereo MC's
@@ -455,7 +460,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - gladde paling presenteert: VISSA
 - schoolfeest ALASCA
 
-## gashouder.nl (24)
+## gashouder.nl (25)
 
 - 2hollis
 - Antoon
@@ -469,6 +474,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Jesse Welles
 - Jordan Rakei
 - Klangphonics
+- Level 42
 - Naïka
 - Nessa Barrett
 - Orbital
@@ -519,7 +525,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - HIGH FADE
 - HOUSEQUAKE
 - INDOROCK & MORE 2026 met MARLON PICHEL
-- JAKE XERXES FUSSELL
 - JAMES BROWN EXPERIENCE
 - JAN AKKERMAN 80
 - JASPER HØIBY’S 3ELEMENTS
@@ -555,6 +560,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - PAARD VAN STAL
 - PAULA COLE
 - PERSONAL TRAINER
+- PHILINE
 - PIETERNEL
 - POLITIEKE JONGEREN – VERZET! PROTEST!
 - Paardcafé: Een Fabelachtige kerst
@@ -664,7 +670,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - WAT! for Dinner
 - Wim Naus en Lottie Boermans
 
-## doornroosje.nl (39)
+## doornroosje.nl (40)
 
 - 40UP
 - Belle & Sebastian
@@ -697,6 +703,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Primitive Ring
 - Pussy Riot: Riot Days
 - REZN
+- Septicflesh + Old Man's Child
 - Smells Like 80s
 - Stippenlift
 - Striptopia
@@ -714,10 +721,11 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Pumpelroze 2027
 - Steve 'n' Seagulls
 
-## mezz.nl (7)
+## mezz.nl (8)
 
 - Aphotik Approach
 - Bonte familiedag
+- D’ort’s Vernissage – Her Story
 - Grôtste Mââuwert
 - Kielekabaal
 - Psynapse
@@ -751,7 +759,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Zegevieren met Manieren: Jan Jaap van Weering
 - the Ray-Stabbing Singers: Draadloos
 
-## maaspoort.nl (8)
+## maaspoort.nl (7)
 
 - Kookworkshop – Kerst – Peel en Maas: Silverfood Universum
 - Kookworkshop – Kerst – Venlo: Silverfood Universum
@@ -760,7 +768,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Open Repetitie | Hin und Her: Eva Custers
 - The Living Room Workshops: By House of Vineyard + House of Confetti
 - Travel Through Time: Moord in Maaspoort
-- Venlo.fit sportgala 2026: Gemeente Venlo
 
 ## plt.nl (10)
 
@@ -798,26 +805,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Minder telefoon, meer leven: Hoe je afkickt van je smartphone
 - Rob Kemps: Laat me niet alleen
 - Ruben Terlou & Jelle Brandt Corstius: Op reis door een nieuwe wereld
-
-## stadsschouwburg-utrecht.nl (17)
-
-- Berit Companjen, Fimme Bakker, Bob Koomen e.a.: Lachen met Volle Mond #3
-- Editie Blauw: Wijn & Spijs – Geuren en kleuren
-- Editie Geel: Wijn & Spijs – Geuren en kleuren
-- Editie Groen: Wijn & Spijs – Geuren en kleuren
-- Editie Wit: Wijn & Spijs – Geuren en kleuren
-- Editie Zwart: Wijn & Spijs – Geuren en kleuren
-- Gershwin Bonevacia: BLAUWZWART
-- L3B.AGENCY: L3B.BOOST & BITES: LOCK IN SEASON
-- Lijf & Brein: De Leercurve
-- Maxime Vandommele & wisselende makers: De Werkplaats #3
-- Maxime Vandommele & wisselende makers: De Werkplaats #4
-- Talent van het moment: The Future is Now #27
-- Talent van het moment: The Future is Now #28
-- Terug naar de toekomst: Voorproevers #2
-- Utrecht4GlobalGoals en Stadsschouwburg Utrecht: U-café #3: Woning gezocht
-- Utrechts Sprookjestheater: De Gelaarsde Kat
-- Verkennen Mars: Voorproevers #3
 
 ## schouwburgconcertzaaltilburg.nl (159)
 
@@ -981,7 +968,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - het zuid land: Lucky Blue
 - laGeste | Stereo48: Badke(remix)
 
-## musisenstadstheater.nl (7)
+## musisenstadstheater.nl (6)
 
 - Hommage aan Ramses Shaffy & Liesbeth List: Laat me
 - Johan Luijmes, orgel: Eusebius - Tweede Kerstdag 2026
@@ -989,7 +976,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Lente!: Pianoduo Scholtes & Janssens
 - Melancholia: Fee Suzanne de Ruiter
 - Mimetheatergroep Bambie: Bambie speelt Bambi
-- Music of the Mystics: Sufi Qawwali Night with Fanna-Fi-Allah
 
 ## ekko.nl (4)
 
@@ -1074,6 +1060,21 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Van der Laan & Woe – Dinsdagmiddag
 - Vlieg Met Me Mee
 - ‘Maris, Wat Eten We Vandaag’  - Mariska Bauer
+
+## visitmaastricht.com (6)
+
+- De Bevers Zijn Er Bijna!
+- Introdans - Swan Lake
+- Merijn Scholten - LEMMING
+- NDT 2 - Blast a universe
+- Sherlock Holmes
+- The Diamond Baritones - Wonderland
+
+## explorebreda.com (Chassé) (3)
+
+- Mus & Kapitein Kwaadbaard en De 5 Slangen
+- Ruth Jacott - De tijd van mijn leven
+- The Current
 
 ## ing.arena.brussels (3)
 
