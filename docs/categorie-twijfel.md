@@ -1,15 +1,9 @@
 # Categorie: twijfelgevallen
 
-Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-08).
+Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-09).
 Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-correcties.yml`.
 
-## ziggodome.nl (3)
-
-- Editors
-- Electric Callboy
-- Powerwolf
-
-## afaslive.nl (60)
+## afaslive.nl (61)
 
 - 20 JAAR 3JS
 - All Time Low
@@ -32,6 +26,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - FRSH
 - Famke Louise
 - Five Finger Death Punch
+- Frieren - Beyond Journey's End
 - Gipsy Kings by André Reyes
 - HAEVN
 - Hannah Mae
@@ -80,7 +75,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 
 - Oranje Fonds 25 jaar
 
-## 013.nl (108)
+## 013.nl (107)
 
 - 16 Horsepower
 - 40UP - Big Bang
@@ -94,6 +89,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Archive
 - Avi
 - Avralize
+- BLØF
 - Bee Gees by MainCourse
 - Bente
 - Bettie Serveert
@@ -152,7 +148,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Rhapsody of Fire + Serious Black
 - Roadburn 2027
 - Ruben Hillen
-- SO Indie Lair
 - SONS
 - Saxon
 - Schrobben &  Slopen
@@ -189,7 +184,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Yves Berendse
 - Zoë Livay
 - Zumme Zinge?!
-- thrown + Counterparts
 
 ## effenaar.nl (4)
 
@@ -217,9 +211,10 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - VroegZat
 - Y2Kerst
 
-## iamsterdam.com (240)
+## iamsterdam.com (244)
 
 - 1984 Night at the Arcade
+- 3OH!3
 - 80's verantwoord
 - 90's NOW
 - ALTÉGO
@@ -245,7 +240,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Bente
 - BexBlu & Paul Stephan
 - Biga*Ranx
-- Bilal
 - Blendsworld
 - Blind Channel
 - Boombox
@@ -253,8 +247,12 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Büyük Ev Ablukada
 - Charlotte Cardin
 - Chase Matthew
+- Chasing Abbey
 - Cheeky Monday
 - Christmas a Gogo
+- Cloē Hubbard
+- Cunninlynguists
+- Curated by Ivy Lab
 - Customs
 - Cybersex presents:
 - DIKKE
@@ -269,7 +267,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Dekker
 - Delta Goodrem
 - Deryck Whibley (Sum 41)
-- DiP: Ephemeral Interval
 - Die Spitz
 - Dirty Honey
 - Disco Arabesquo
@@ -307,6 +304,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Hermanos Gutiérrez
 - Het Amsterdams Ballongezelschap
 - Highguest
+- HolyBrune
 - Homohop
 - Ida
 - Infloyd
@@ -488,7 +486,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Ziggy Alberts
 - sor
 
-## paard.nl (111)
+## paard.nl (114)
 
 - 40UP
 - 80S VERANTWOORD
@@ -563,11 +561,13 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - PHILINE
 - PIETERNEL
 - POLITIEKE JONGEREN – VERZET! PROTEST!
+- Paardcafé X Popradar Academy
 - Paardcafé: Een Fabelachtige kerst
 - Paardcafé: Electroclash
 - Paardcafé: Ginger ILL
 - Paardcafé: HPW special met Popradar
 - Paardcafé: Haags Hiphop Centrum
+- Paardcafé: Hard & Heavy
 - Paardcafé: Magazines
 - Paardcafé: Mic Drop (kerst editie)
 - Paardcafé: Nobra
@@ -600,9 +600,10 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - WENDE
 - WINONA RIDERS
 - WODAN BOYS IN AMARE
+- WRITERS UNLIMITED X MENSEN ZEGGEN DINGEN
 - YVES BERENDSE
 
-## hedon-zwolle.nl (14)
+## hedon-zwolle.nl (15)
 
 - 40UP
 - CHEF'SPECIAL
@@ -614,46 +615,11 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - HEDON ACADEMY: VAN VOLGERS NAAR FANS: BOUW JE EIGEN COMMUNITY
 - HEDON ACADEMY: WERKEN ALS SESSIEMUZIKANT
 - HEDON ACADEMY:SUBSIDIES, FONDSEN EN VERDIENMODELLEN
+- JP DEN TEX & TINEKE SCHOEMAKER
 - KIIŌTŌ
 - THE FORTUNATE SONS
 - VROEGZAT
 - WORLD OF DANCE NETHERLANDS - REGIONAL QUALIFIER 2
-
-## patronaat.nl (33)
-
-- Any Given Day
-- Artin Muziek & friends
-- As Everything Unfolds
-- Back to the Disco
-- Born From Pain + Curselifter + Inherited
-- Buzzzin
-- Complexity Presents: Dragged Into Sunlight + Mizmor + This Gift is a Curse
-- Complexity Presents: Trhä
-- De Grote Kerst Sing-a-Long Show
-- Disco Del Mundo
-- Dream State
-- Geannuleerd: KMFDM
-- Genesis Project – Philled with Collins
-- Hagane
-- Housequake
-- King Buffalo + Spirit Mother
-- Luicidal + Grindpad
-- Miki & Matt Hill All Night
-- Moonspell + Iotunn + TodoMal
-- Nieuwjaarsgala
-- Nordjevel + Svarttjern + Malphas + Unviar
-- Orden Ogan + Ensiferum + Angus McSix
-- Patronaatje tot t’ Gaatje
-- REZN + Coltaine
-- Rob Lamberti presents A Celebration of George Michael • PHIL
-- Show Me The Body
-- SiM + The Haunt
-- Sivert Høyem + support
-- State Power + Ker Ker
-- StonerGrungeFest met 22AD, Baardvader, Sustain
-- The Tool Experience (previously The Perfect Tool)
-- Turmion Kätilöt + STAM1NA
-- YUNA XL
 
 ## klokgebouw.nl (6)
 
@@ -664,16 +630,16 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Hit The City
 - Motel a Miio pop-up
 
-## grenswerk.nl (3)
+## grenswerk.nl (4)
 
 - Q Living Room x NOVASTOF
+- Voorleesroute
 - WAT! for Dinner
 - Wim Naus en Lottie Boermans
 
 ## doornroosje.nl (40)
 
 - 40UP
-- Belle & Sebastian
 - Bertolf
 - CAKE
 - Chef’Special
@@ -704,6 +670,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Pussy Riot: Riot Days
 - REZN
 - Septicflesh + Old Man's Child
+- Sex Mask
 - Smells Like 80s
 - Stippenlift
 - Striptopia
@@ -737,15 +704,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Thomas van Luyn
 - Vrije Keuze Abonnement
 
-## kattendans.nl (6)
-
-- Bands & Slagwerkgroep Echo der Kempen
-- De Grote Jaren 80 Show
-- Hartstocht
-- Meester Mark
-- Toneelvereniging ’t Abele Spel
-- WensMuziek
-
 ## munttheater.nl (10)
 
 - Achter de schermen van het Munttheater: Theatrale Familierondleiding
@@ -768,19 +726,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Open Repetitie | Hin und Her: Eva Custers
 - The Living Room Workshops: By House of Vineyard + House of Confetti
 - Travel Through Time: Moord in Maaspoort
-
-## plt.nl (10)
-
-- Bachs Weihnachtsoratorium: Heerlense Oratoriumvereniging
-- De Sjatkis: Leedjes en leidjes oet os sjtad
-- Het Parkstad Limburg Sterreheim Buuttegala
-- Het Sittards KampsVanBaar Buuttegala
-- Het StreekTheater: Pension Siestermans
-- Internationale Vrouwendag Limburg 2027
-- Knipa meets Ploum
-- Studio Suus: Up in the Air
-- Vasteloavendskonzeët: Kerkraads Symfonie i.s.m. PLT & Kirchöatsjer Vasteloavends Verain
-- ‘n Uurtje Kerst met PMK2019
 
 ## theaterroermond.nl (8)
 
@@ -806,7 +751,28 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Rob Kemps: Laat me niet alleen
 - Ruben Terlou & Jelle Brandt Corstius: Op reis door een nieuwe wereld
 
-## schouwburgconcertzaaltilburg.nl (159)
+## stadsschouwburg-utrecht.nl (18)
+
+- Berit Companjen, Fimme Bakker, Bob Koomen e.a.: Lachen met Volle Mond #3
+- Editie Blauw: Wijn & Spijs – Geuren en kleuren
+- Editie Geel: Wijn & Spijs – Geuren en kleuren
+- Editie Groen: Wijn & Spijs – Geuren en kleuren
+- Editie Wit: Wijn & Spijs – Geuren en kleuren
+- Editie Zwart: Wijn & Spijs – Geuren en kleuren
+- Gershwin Bonevacia: BLAUWZWART
+- Innovation:Lab e.a.: CTRL ALT PLAY
+- Innovation:Lab e.a.: CTRL ALT PLAY - PROgram
+- L3B.AGENCY: L3B.BOOST & BITES: LOCK IN SEASON
+- Maxime Vandommele & wisselende makers: De Werkplaats #3
+- Maxime Vandommele & wisselende makers: De Werkplaats #4
+- Talent van het moment: The Future is Now #27
+- Talent van het moment: The Future is Now #28
+- Terug naar de toekomst: Voorproevers #2
+- Utrecht4GlobalGoals en Stadsschouwburg Utrecht: U-café #3: Woning gezocht
+- Utrechts Sprookjestheater: De Gelaarsde Kat
+- Verkennen Mars: Voorproevers #3
+
+## schouwburgconcertzaaltilburg.nl (158)
 
 - 20 jaar 3JS
 - 40 jaar Rowwen Hèze: Rhobijn
@@ -820,7 +786,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Ara: Is Nothing Sacred Anymore?
 - Arie & Silvester: Breken de tent af!
 - Ashton Brothers: BROTHERS
-- Bas Erlings: Geef mij nu je angst
 - Beatrice de Graaf: Chaos in de Westerse wereld
 - Bee Gees by MainCourse: Fame, Family & Tragedy!
 - Bert Visscher & Martin van Waardenberg: The Sunshine Boys
@@ -984,16 +949,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Class of 2027
 - Omroep EKKO: YOSHI
 
-## dynamo-eindhoven.nl (6)
-
-- BIOTOOP
-- FREE YOUTH COLLECTIVE
-- HARMONIUM
-- HOME GROWN SESSIONS #32
-- ON THE BLOCK
-- Own The Spot: Indoor Edition
-
-## visitgroningen.nl (65)
+## visitgroningen.nl (64)
 
 - 3JS – 20 jaar 3JS
 - ABBA The Music – From Waterloo to Dancing Queen
@@ -1017,7 +973,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Donar Groningen – HKK Zrinjski 1992 2027
 - Donar Groningen – Heroes Den Bosch 2026
 - Donar Groningen – House of Talents Spurs Kortrijk 2027
-- Donar Groningen – Landstede Hammers 2026
 - Donar Groningen – Spartak Pleven 2027
 - Donar Groningen – Windrose Giants Antwerp 2027
 - Donna's Hot Stuff
@@ -1075,12 +1030,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Mus & Kapitein Kwaadbaard en De 5 Slangen
 - Ruth Jacott - De tijd van mijn leven
 - The Current
-
-## ing.arena.brussels (3)
-
-- DE MIA’S 2026
-- MANIFEST
-- TAYC
 
 ## rheinenergiestadion.de (4)
 
@@ -1144,8 +1093,9 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - The Music of Hans Zimmer & Others - A Celebration of Film Music
 - singOUT 2027
 
-## sparkassenpark.de (10)
+## sparkassenpark.de (12)
 
+- Billy Idol
 - Bryan Adams
 - Die Fantastischen Vier
 - Fall Out Boy
@@ -1155,6 +1105,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Santiano
 - Simply Red
 - Take That
+- The Chemical Brothers
 - Tokio Hotel
 
 ## koeln.de (Palladium) (22)

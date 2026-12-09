@@ -1291,6 +1291,13 @@
   "genres": [],
   "checked": "2026-11-26"
  },
+ "azzurro": {
+  "mbid": "1e7651af-6be2-4a01-b855-2c96cbd7868f",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-09",
+  "itunes": "2026-12-09"
+ },
  "b brave": {
   "mbid": "4d49fd06-9912-4e24-9b1e-ea084fabae67",
   "genres": [
@@ -1926,6 +1933,15 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "billy idol": {
+  "mbid": "47c8f88b-987a-4b64-9175-2b1b57809727",
+  "genres": [
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-12-09",
+  "from": "musicbrainz"
  },
  "billy ocean": {
   "mbid": "0e422e91-a42a-4b4d-8413-9baff67350f2",
@@ -2581,6 +2597,16 @@
   "checked": "2026-12-03",
   "itunes": "2026-12-03"
  },
+ "camel power club": {
+  "mbid": "50ff982e-6da3-4116-b648-166a87c302bd",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "dance": [],
+  "checked": "2026-12-09",
+  "from": "musicbrainz"
+ },
  "cap b2b e lina": {
   "genres": [],
   "checked": "2026-11-27",
@@ -2799,6 +2825,16 @@
   "dance": [],
   "checked": "2026-11-27",
   "from": "musicbrainz"
+ },
+ "chasing abbey": {
+  "mbid": "00c37ba2-20e6-41d6-9432-441bf5ecea74",
+  "genres": [
+   "Dance & DJ"
+  ],
+  "dance": [],
+  "checked": "2026-12-09",
+  "from": "itunes",
+  "itunes": "2026-12-09"
  },
  "cheeky monday": {
   "genres": [],
@@ -4710,6 +4746,15 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "dweezil zappa": {
+  "mbid": "7f83b479-2030-47c5-937e-d4a8f142f1b1",
+  "genres": [
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-12-09",
+  "from": "musicbrainz"
+ },
  "dylan": {
   "mbid": "72c536dc-7137-4477-a521-567eeb840fa8",
   "genres": [
@@ -5786,6 +5831,22 @@
   "dance": [],
   "checked": "2026-11-26"
  },
+ "frieren": {
+  "genres": [
+   "Dance & DJ"
+  ],
+  "checked": "2026-12-09",
+  "from": "itunes",
+  "dance": [
+   "Drum & bass"
+  ],
+  "itunes": "2026-12-09"
+ },
+ "frieren beyond journey s end": {
+  "genres": [],
+  "checked": "2026-12-09",
+  "itunes": "2026-12-09"
+ },
  "froukje": {
   "mbid": "64f014d1-9bfe-4093-ae58-1cd2ff5e355e",
   "genres": [
@@ -5927,6 +5988,16 @@
   "genres": [],
   "checked": "2026-11-26",
   "itunes": "2026-11-27"
+ },
+ "gegen": {
+  "mbid": "ac6ee694-5f12-44d4-82c7-b8088f7b6661",
+  "genres": [
+   "Metal & punk",
+   "Hiphop & R&B"
+  ],
+  "dance": [],
+  "checked": "2026-12-09",
+  "from": "musicbrainz"
  },
  "genesis project philled with collins": {
   "genres": [],
@@ -7225,6 +7296,11 @@
   "genres": [],
   "checked": "2026-11-26"
  },
+ "innovation lab e a": {
+  "genres": [],
+  "checked": "2026-12-09",
+  "itunes": "2026-12-09"
+ },
  "inselfieber": {
   "genres": [],
   "checked": "2026-11-27",
@@ -7755,6 +7831,11 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "jesper lindell and the brunnsvik sounds": {
+  "genres": [],
+  "checked": "2026-12-09",
+  "itunes": "2026-12-09"
+ },
  "jesse maas": {
   "mbid": "e421d178-97c0-46ad-a55b-90f91620a8d0",
   "genres": [
@@ -8210,6 +8291,11 @@
   "from": "itunes",
   "itunes": "2026-11-27"
  },
+ "jp den tex and tineke schoemaker": {
+  "genres": [],
+  "checked": "2026-12-09",
+  "itunes": "2026-12-09"
+ },
  "jpegmafia": {
   "mbid": "c42e60f4-4520-4954-b6e4-82bbdf532c11",
   "genres": [
@@ -8601,6 +8687,13 @@
   "from": "itunes",
   "itunes": "2026-11-27"
  },
+ "keykey": {
+  "mbid": "87ff0f6a-0bbe-4c16-9882-037f4e1e2dd8",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-09",
+  "itunes": "2026-12-09"
+ },
  "khayto": {
   "genres": [
    "Dance & DJ"
@@ -8618,6 +8711,15 @@
   ],
   "dance": [],
   "checked": "2026-11-26"
+ },
+ "kiefer": {
+  "mbid": "a2252be6-2f4f-40d2-a54d-da93c9dfb649",
+  "genres": [
+   "Hiphop & R&B"
+  ],
+  "dance": [],
+  "checked": "2026-12-09",
+  "from": "musicbrainz"
  },
  "kiioto": {
   "mbid": "60fc0672-77c3-4423-a53d-8c7efb1a088a",
@@ -9515,6 +9617,16 @@
   "genres": [],
   "checked": "2026-11-26"
  },
+ "luca vd hombergh": {
+  "mbid": "eaefb430-03ec-460b-91ee-e13bf786c0e9",
+  "genres": [
+   "Dance & DJ"
+  ],
+  "dance": [],
+  "checked": "2026-12-09",
+  "from": "itunes",
+  "itunes": "2026-12-09"
+ },
  "lucky done gone": {
   "genres": [
    "Dance & DJ"
@@ -9569,6 +9681,15 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "luna kills": {
+  "mbid": "d23be4aa-fa67-4f1a-bafd-cc8f9c094980",
+  "genres": [
+   "Metal & punk"
+  ],
+  "dance": [],
+  "checked": "2026-12-09",
+  "from": "musicbrainz"
  },
  "luna ludmila live": {
   "genres": [],
@@ -10680,6 +10801,16 @@
  "moose bar xxl 2027": {
   "genres": [],
   "checked": "2026-11-26"
+ },
+ "morad": {
+  "mbid": "ebca1d88-3991-48e4-bd79-2f219f9c2342",
+  "genres": [
+   "Hiphop & R&B",
+   "Wereld & latin"
+  ],
+  "dance": [],
+  "checked": "2026-12-09",
+  "from": "musicbrainz"
  },
  "more": {
   "genres": [],
@@ -12514,6 +12645,11 @@
   "dance": [],
   "checked": "2026-11-27",
   "from": "musicbrainz"
+ },
+ "popradar academy": {
+  "genres": [],
+  "checked": "2026-12-09",
+  "itunes": "2026-12-09"
  },
  "poptalk louis cole": {
   "genres": [],
@@ -15415,6 +15551,18 @@
   "dance": [],
   "checked": "2026-11-26"
  },
+ "the chemical brothers": {
+  "mbid": "1946a82a-f927-40c2-8235-38d64f50d043",
+  "genres": [
+   "Dance & DJ"
+  ],
+  "dance": [
+   "House",
+   "Techno"
+  ],
+  "checked": "2026-12-09",
+  "from": "musicbrainz"
+ },
  "the clarks ft rinus gerritsen and cesar zuiderwijk": {
   "genres": [],
   "checked": "2026-11-27",
@@ -16513,6 +16661,16 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "trockener kecks": {
+  "mbid": "dcf7e8d8-d3c0-4004-84bb-554895062604",
+  "genres": [
+   "Pop"
+  ],
+  "dance": [],
+  "checked": "2026-12-09",
+  "from": "itunes",
+  "itunes": "2026-12-09"
+ },
  "trouwambtenaar jeroen smits van straat naar toga": {
   "genres": [],
   "checked": "2026-11-27",
@@ -16970,6 +17128,11 @@
   "genres": [],
   "checked": "2026-11-27"
  },
+ "voorleesroute": {
+  "genres": [],
+  "checked": "2026-12-09",
+  "itunes": "2026-12-09"
+ },
  "vrienden voor het leven": {
   "genres": [
    "Pop"
@@ -17303,6 +17466,11 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "writers unlimited": {
+  "genres": [],
+  "checked": "2026-12-09",
+  "itunes": "2026-12-09"
  },
  "xamuel": {
   "mbid": "2e3fd041-4a7f-4f62-b943-a141e6cdd896",
