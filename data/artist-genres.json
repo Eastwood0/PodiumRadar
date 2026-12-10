@@ -3122,6 +3122,17 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "club calimari": {
+  "genres": [
+   "Dance & DJ"
+  ],
+  "checked": "2026-12-10",
+  "from": "itunes",
+  "dance": [
+   "House"
+  ],
+  "itunes": "2026-12-10"
+ },
  "club commit": {
   "genres": [],
   "checked": "2026-11-27",
@@ -4189,6 +4200,16 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "dick brave": {
+  "mbid": "45584b8a-7613-465d-bd93-c10cc66d3d24",
+  "genres": [
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-12-10",
+  "from": "itunes",
+  "itunes": "2026-12-10"
+ },
  "die 80er live": {
   "genres": [],
   "checked": "2026-11-27",
@@ -4245,6 +4266,11 @@
   "dance": [],
   "checked": "2026-11-27",
   "from": "musicbrainz"
+ },
+ "die stars der 80er": {
+  "genres": [],
+  "checked": "2026-12-10",
+  "itunes": "2026-12-10"
  },
  "die toten hosen": {
   "mbid": "c3bc80a6-1f4a-4e17-8cf0-6b1efe8302f1",
@@ -4765,6 +4791,18 @@
   "checked": "2026-11-27",
   "from": "musicbrainz"
  },
+ "e a": {
+  "mbid": "15b66c02-aeaf-48e5-a12c-5d2ce8e7c16c",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-10",
+  "itunes": "2026-12-10"
+ },
+ "e troit": {
+  "genres": [],
+  "checked": "2026-12-10",
+  "itunes": "2026-12-10"
+ },
  "east end dubs extended": {
   "genres": [],
   "checked": "2026-11-27",
@@ -4907,6 +4945,11 @@
   "dance": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "eine weihnachtsgeschichte": {
+  "genres": [],
+  "checked": "2026-12-10",
+  "itunes": "2026-12-10"
  },
  "eisbrecher": {
   "mbid": "36e348fe-0cbc-4343-8fa5-b91e727ce94f",
@@ -5626,6 +5669,11 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "first 2027 edition": {
+  "genres": [],
+  "checked": "2026-12-10",
+  "itunes": "2026-12-10"
  },
  "five finger death punch": {
   "mbid": "7e8571b1-7c5a-4739-bc51-73d422ee9d74",
@@ -6954,6 +7002,11 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "home grown sessions 33": {
+  "genres": [],
+  "checked": "2026-12-10",
+  "itunes": "2026-12-10"
+ },
  "hommage aan ramses shaffy and liesbeth list": {
   "genres": [],
   "checked": "2026-11-27",
@@ -7045,6 +7098,11 @@
   "checked": "2026-11-27",
   "from": "itunes",
   "itunes": "2026-11-27"
+ },
+ "hunee b2b ryan elliot": {
+  "genres": [],
+  "checked": "2026-12-10",
+  "itunes": "2026-12-10"
  },
  "hush": {
   "mbid": "5a43f7dc-8ed0-4bcf-89bd-17d3d98f90d7",
@@ -7241,6 +7299,15 @@
  "incult presents the siege": {
   "genres": [],
   "checked": "2026-11-26"
+ },
+ "indicator": {
+  "mbid": "63b7efbd-3a5e-4f20-b9df-8239fc39d356",
+  "genres": [
+   "Metal & punk"
+  ],
+  "dance": [],
+  "checked": "2026-12-10",
+  "from": "musicbrainz"
  },
  "indorock and more 2026 met marlon pichel": {
   "genres": [],
@@ -7573,6 +7640,11 @@
   "from": "musicbrainz",
   "itunes": "2026-12-05"
  },
+ "jaedi": {
+  "genres": [],
+  "checked": "2026-12-10",
+  "itunes": "2026-12-10"
+ },
  "jagged edge live": {
   "genres": [],
   "checked": "2026-11-26",
@@ -7779,6 +7851,13 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "jengi": {
+  "mbid": "fdcd9dec-2d99-4d58-879f-ea99286006a8",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-10",
+  "itunes": "2026-12-10"
+ },
  "jennifer lopez": {
   "mbid": "f0602f55-1770-483d-89bd-4bae0d0ac086",
   "genres": [
@@ -7889,6 +7968,18 @@
   "dance": [],
   "checked": "2026-11-27",
   "from": "musicbrainz"
+ },
+ "jim jonathan": {
+  "mbid": "987c94b0-6f8c-4329-bdd0-3f4bd86fc1fb",
+  "genres": [
+   "Dance & DJ"
+  ],
+  "dance": [
+   "Trance"
+  ],
+  "checked": "2026-12-10",
+  "from": "itunes",
+  "itunes": "2026-12-10"
  },
  "jimmy nelson": {
   "mbid": "f8e1ae73-95d4-41d9-8e11-56b8243979ad",
@@ -8617,6 +8708,16 @@
   "checked": "2026-12-04",
   "from": "musicbrainz"
  },
+ "kensington extra show": {
+  "genres": [],
+  "checked": "2026-12-10",
+  "itunes": "2026-12-10"
+ },
+ "kensington succesoptie": {
+  "genres": [],
+  "checked": "2026-12-10",
+  "itunes": "2026-12-10"
+ },
  "keo": {
   "mbid": "6984f569-8f76-4e1f-9e7c-ceeaf367c6fc",
   "genres": [
@@ -8909,6 +9010,16 @@
   "checked": "2026-11-26",
   "itunes": "2026-11-27"
  },
+ "kollektiv 01 intimate affairs": {
+  "genres": [],
+  "checked": "2026-12-10",
+  "itunes": "2026-12-10"
+ },
+ "kollektiv 03 high fidelity": {
+  "genres": [],
+  "checked": "2026-12-10",
+  "itunes": "2026-12-10"
+ },
  "komm schon alter": {
   "genres": [],
   "checked": "2026-11-27",
@@ -9119,6 +9230,11 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "la epoca asalto navideno": {
+  "genres": [],
+  "checked": "2026-12-10",
+  "itunes": "2026-12-10"
  },
  "la pegatina": {
   "mbid": "be21bd32-0edc-4075-8872-1ca274a14893",
@@ -10421,6 +10537,15 @@
   "from": "itunes",
   "itunes": "2026-11-27"
  },
+ "miamor": {
+  "genres": [
+   "Hiphop & R&B"
+  ],
+  "checked": "2026-12-10",
+  "from": "itunes",
+  "dance": [],
+  "itunes": "2026-12-10"
+ },
  "miaw": {
   "mbid": "b42aac05-7a8e-4353-9192-5136a5f8de9e",
   "genres": [
@@ -11110,6 +11235,13 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "natalia": {
+  "mbid": "125a6657-1ec2-48c8-a980-e9e42f3de06f",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-10",
+  "itunes": "2026-12-10"
+ },
  "native tone presents kolsch": {
   "genres": [],
   "checked": "2026-11-27",
@@ -11673,6 +11805,11 @@
   "genres": [],
   "checked": "2026-11-26",
   "itunes": "2026-11-27"
+ },
+ "nye philou louzolo and david funk": {
+  "genres": [],
+  "checked": "2026-12-10",
+  "itunes": "2026-12-10"
  },
  "nye philou louzolo and more": {
   "genres": [],
@@ -12703,6 +12840,13 @@
   "checked": "2026-11-26",
   "itunes": "2026-11-27"
  },
+ "primal instinct": {
+  "mbid": "09c5f474-e851-4533-a84d-ae2658027a80",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-10",
+  "itunes": "2026-12-10"
+ },
  "primitive ring": {
   "mbid": "f3fd8639-01bb-498e-b4bb-0a66d895dbb4",
   "genres": [],
@@ -12887,6 +13031,26 @@
   "genres": [],
   "checked": "2026-11-26",
   "itunes": "2026-11-27"
+ },
+ "raa finale": {
+  "genres": [],
+  "checked": "2026-12-10",
+  "itunes": "2026-12-10"
+ },
+ "raa night": {
+  "genres": [],
+  "checked": "2026-12-10",
+  "itunes": "2026-12-10"
+ },
+ "raa voorronde 2": {
+  "genres": [],
+  "checked": "2026-12-10",
+  "itunes": "2026-12-10"
+ },
+ "raa voorronde 3": {
+  "genres": [],
+  "checked": "2026-12-10",
+  "itunes": "2026-12-10"
  },
  "rabo open stage": {
   "genres": [],
@@ -13890,6 +14054,15 @@
   "checked": "2026-11-27",
   "from": "musicbrainz"
  },
+ "sauce kids gang": {
+  "genres": [
+   "Pop"
+  ],
+  "checked": "2026-12-10",
+  "from": "itunes",
+  "dance": [],
+  "itunes": "2026-12-10"
+ },
  "saxon": {
   "mbid": "bbd80354-597e-4d53-94e4-92b3a7cb8f2c",
   "genres": [
@@ -14050,6 +14223,15 @@
   "checked": "2026-11-27",
   "from": "itunes",
   "itunes": "2026-11-27"
+ },
+ "sex mask": {
+  "mbid": "ce890917-f15b-4158-bce2-8b061451d43a",
+  "genres": [
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-12-10",
+  "from": "musicbrainz"
  },
  "shaan": {
   "mbid": "4586db61-284f-42dd-9b19-69111ea08149",
@@ -16710,6 +16892,11 @@
   "genres": [],
   "checked": "2026-11-28",
   "itunes": "2026-11-28"
+ },
+ "turkish masquerade night": {
+  "genres": [],
+  "checked": "2026-12-10",
+  "itunes": "2026-12-10"
  },
  "turkish pop night by dj denden": {
   "genres": [],
