@@ -165,6 +165,11 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "87ste vlaams nationaal zangfeest": {
+  "genres": [],
+  "checked": "2026-12-11",
+  "itunes": "2026-12-11"
+ },
  "90 s now": {
   "genres": [],
   "checked": "2026-11-27",
@@ -1895,6 +1900,15 @@
   "checked": "2026-12-01",
   "from": "musicbrainz"
  },
+ "big time rush": {
+  "mbid": "94785e0f-81be-4360-a9e1-a00df5dc8bc6",
+  "genres": [
+   "Pop"
+  ],
+  "dance": [],
+  "checked": "2026-12-11",
+  "from": "musicbrainz"
+ },
  "biga ranx": {
   "mbid": "1515c76e-333d-43c1-bade-deebcc2028ef",
   "genres": [
@@ -2607,6 +2621,15 @@
   "checked": "2026-12-09",
   "from": "musicbrainz"
  },
+ "cannibal corpse": {
+  "mbid": "af8e4cc5-ef54-458d-a194-7b210acf638f",
+  "genres": [
+   "Metal & punk"
+  ],
+  "dance": [],
+  "checked": "2026-12-11",
+  "from": "musicbrainz"
+ },
  "cap b2b e lina": {
   "genres": [],
   "checked": "2026-11-27",
@@ -2630,6 +2653,11 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "carista all night long": {
+  "genres": [],
+  "checked": "2026-12-11",
+  "itunes": "2026-12-11"
  },
  "carla schmitt": {
   "mbid": "3c307442-c9d8-4a8b-82ac-2200c1a2ebf2",
@@ -4282,6 +4310,11 @@
   "checked": "2026-11-27",
   "from": "musicbrainz"
  },
+ "die winterreisse": {
+  "genres": [],
+  "checked": "2026-12-11",
+  "itunes": "2026-12-11"
+ },
  "diederik nomden": {
   "mbid": "ba39914a-fa2b-4bf7-8f29-49088abec951",
   "genres": [],
@@ -4507,6 +4540,11 @@
   "genres": [],
   "dance": [],
   "checked": "2026-11-26"
+ },
+ "dollyfesto": {
+  "genres": [],
+  "checked": "2026-12-11",
+  "itunes": "2026-12-11"
  },
  "dominic fike": {
   "mbid": "e337c918-098f-418e-97a2-81dc224b1bf9",
@@ -6408,6 +6446,16 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "guy davis": {
+  "mbid": "25a0dfe9-aca0-4089-81ec-d981e22fec71",
+  "genres": [
+   "Folk & singer-songwriter",
+   "Jazz, soul & blues"
+  ],
+  "dance": [],
+  "checked": "2026-12-11",
+  "from": "musicbrainz"
+ },
  "guy j all day long": {
   "genres": [],
   "checked": "2026-11-27",
@@ -6614,6 +6662,11 @@
  "heartbeat christmas naughty or nice": {
   "genres": [],
   "checked": "2026-11-26"
+ },
+ "heartbeat presents moonlight flashbacks": {
+  "genres": [],
+  "checked": "2026-12-11",
+  "itunes": "2026-12-11"
  },
  "heavy tunes": {
   "genres": [],
@@ -7104,6 +7157,11 @@
   "checked": "2026-12-10",
   "itunes": "2026-12-10"
  },
+ "hunee b2b ryan elliott": {
+  "genres": [],
+  "checked": "2026-12-11",
+  "itunes": "2026-12-11"
+ },
  "hush": {
   "mbid": "5a43f7dc-8ed0-4bcf-89bd-17d3d98f90d7",
   "genres": [
@@ -7469,6 +7527,15 @@
   ],
   "dance": [],
   "checked": "2026-11-27",
+  "from": "musicbrainz"
+ },
+ "iseo and dodosound": {
+  "mbid": "ff72c795-b37b-4cf5-a04d-f4768b4af7a1",
+  "genres": [
+   "Wereld & latin"
+  ],
+  "dance": [],
+  "checked": "2026-12-11",
   "from": "musicbrainz"
  },
  "ish dance collective": {
@@ -9015,10 +9082,20 @@
   "checked": "2026-12-10",
   "itunes": "2026-12-10"
  },
+ "kollektiv 02 maschine": {
+  "genres": [],
+  "checked": "2026-12-11",
+  "itunes": "2026-12-11"
+ },
  "kollektiv 03 high fidelity": {
   "genres": [],
   "checked": "2026-12-10",
   "itunes": "2026-12-10"
+ },
+ "kollektiv 04 sleepless kollective": {
+  "genres": [],
+  "checked": "2026-12-11",
+  "itunes": "2026-12-11"
  },
  "komm schon alter": {
   "genres": [],
@@ -9391,6 +9468,11 @@
   "dance": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "legend tour": {
+  "genres": [],
+  "checked": "2026-12-11",
+  "itunes": "2026-12-11"
  },
  "legendary albums live presenteert": {
   "genres": [],
@@ -12712,6 +12794,13 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "pink project": {
+  "mbid": "4a89c257-8a8a-43e6-b664-36110be1ed2a",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-11",
+  "itunes": "2026-12-11"
+ },
  "pink project presents": {
   "genres": [],
   "checked": "2026-12-07",
@@ -14272,6 +14361,15 @@
   "checked": "2026-11-27",
   "from": "musicbrainz"
  },
+ "shovel dance collective": {
+  "mbid": "5123289f-26d3-456c-b5ce-505bd7b427bb",
+  "genres": [
+   "Folk & singer-songwriter"
+  ],
+  "dance": [],
+  "checked": "2026-12-11",
+  "from": "musicbrainz"
+ },
  "show pony": {
   "mbid": "5a02e6c5-c3e9-433d-9d31-7041e2732bf5",
   "genres": [],
@@ -15445,6 +15543,17 @@
   "from": "itunes",
   "itunes": "2026-11-27"
  },
+ "tdj": {
+  "mbid": "55c3f15a-8e17-434c-a442-b923a2906b34",
+  "genres": [
+   "Dance & DJ"
+  ],
+  "dance": [
+   "Trance"
+  ],
+  "checked": "2026-12-11",
+  "from": "musicbrainz"
+ },
  "team rush hour xl": {
   "genres": [],
   "checked": "2026-11-27",
@@ -16463,6 +16572,11 @@
   "dance": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "thompson": {
+  "genres": [],
+  "checked": "2026-12-11",
+  "itunes": "2026-12-11"
  },
  "thor kissing": {
   "mbid": "66f5bdfe-5310-4b26-b0c6-ed4448c6aab8",

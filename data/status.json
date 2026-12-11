@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-10T19:47:58.251Z",
+  "generatedAt": "2026-12-11T20:59:04.766Z",
   "sources": {
     "afaslive.nl": {
       "ok": true,
-      "count": 115,
-      "previousCount": 113,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "count": 114,
+      "previousCount": 115,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "afas-live"
       ],
@@ -15,7 +15,7 @@
       "ok": true,
       "count": 18,
       "previousCount": 18,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "johan-cruijff-arena"
       ],
@@ -23,9 +23,9 @@
     },
     "effenaar.nl": {
       "ok": true,
-      "count": 109,
-      "previousCount": 103,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "count": 108,
+      "previousCount": 109,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "effenaar"
       ],
@@ -33,9 +33,9 @@
     },
     "lanxess-arena.de": {
       "ok": true,
-      "count": 166,
-      "previousCount": 167,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "count": 165,
+      "previousCount": 166,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "lanxess-arena"
       ],
@@ -45,7 +45,7 @@
       "ok": true,
       "count": 1,
       "previousCount": 1,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "veltins-arena"
       ],
@@ -55,7 +55,7 @@
       "ok": true,
       "count": 15,
       "previousCount": 15,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "rheinenergiestadion"
       ],
@@ -65,7 +65,7 @@
       "ok": true,
       "count": 50,
       "previousCount": 50,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "sportpaleis"
       ],
@@ -73,9 +73,9 @@
     },
     "lotto-arena.be": {
       "ok": true,
-      "count": 53,
-      "previousCount": 50,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "count": 54,
+      "previousCount": 53,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "lotto-arena"
       ],
@@ -84,8 +84,8 @@
     "vorst-nationaal.be": {
       "ok": true,
       "count": 60,
-      "previousCount": 59,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "previousCount": 60,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "vorst-nationaal"
       ],
@@ -95,7 +95,7 @@
       "ok": true,
       "count": 7,
       "previousCount": 7,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "arena-hasselt"
       ],
@@ -104,8 +104,8 @@
     "ing.arena.brussels": {
       "ok": true,
       "count": 37,
-      "previousCount": 35,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "previousCount": 37,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "palais-12"
       ],
@@ -114,8 +114,8 @@
     "psd-bank-dome.de": {
       "ok": true,
       "count": 85,
-      "previousCount": 84,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "previousCount": 85,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "psd-bank-dome"
       ],
@@ -125,7 +125,7 @@
       "ok": true,
       "count": 18,
       "previousCount": 18,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "merkur-spiel-arena"
       ],
@@ -134,8 +134,8 @@
     "mitsubishi-electric-halle.de": {
       "ok": true,
       "count": 87,
-      "previousCount": 88,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "previousCount": 87,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "mitsubishi-electric-halle"
       ],
@@ -143,9 +143,9 @@
     },
     "westfalenhalle.de": {
       "ok": true,
-      "count": 92,
-      "previousCount": 91,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "count": 93,
+      "previousCount": 92,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "westfalenhalle"
       ],
@@ -153,9 +153,9 @@
     },
     "rudolf-weber-arena.de": {
       "ok": true,
-      "count": 58,
+      "count": 59,
       "previousCount": 58,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "arena-oberhausen"
       ],
@@ -165,7 +165,7 @@
       "ok": true,
       "count": 27,
       "previousCount": 27,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "grugahalle"
       ],
@@ -174,8 +174,8 @@
     "ziggodome.nl": {
       "ok": true,
       "count": 127,
-      "previousCount": 126,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "previousCount": 127,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "ziggo-dome"
       ],
@@ -183,9 +183,9 @@
     },
     "uitagendarotterdam.nl": {
       "ok": true,
-      "count": 285,
-      "previousCount": 287,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "count": 281,
+      "previousCount": 285,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "rotterdam-ahoy",
         "maassilo",
@@ -198,7 +198,7 @@
       "ok": true,
       "count": 24,
       "previousCount": 24,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "gelredome"
       ],
@@ -206,9 +206,9 @@
     },
     "013.nl": {
       "ok": true,
-      "count": 135,
-      "previousCount": 136,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "count": 137,
+      "previousCount": 135,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "013"
       ],
@@ -216,9 +216,9 @@
     },
     "uitagendautrecht.nl": {
       "ok": true,
-      "count": 144,
-      "previousCount": 147,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "count": 142,
+      "previousCount": 144,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "tivolivredenburg"
       ],
@@ -226,9 +226,9 @@
     },
     "sparkassenpark.de": {
       "ok": true,
-      "count": 12,
+      "count": 13,
       "previousCount": 12,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "sparkassenpark"
       ],
@@ -248,9 +248,9 @@
     },
     "muziekgieterij.nl": {
       "ok": true,
-      "count": 102,
-      "previousCount": 104,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "count": 101,
+      "previousCount": 102,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "muziekgieterij"
       ],
@@ -259,8 +259,8 @@
     "gashouder.nl": {
       "ok": true,
       "count": 31,
-      "previousCount": 30,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "previousCount": 31,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "gashouder"
       ],
@@ -268,9 +268,9 @@
     },
     "paard.nl": {
       "ok": true,
-      "count": 128,
-      "previousCount": 131,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "count": 132,
+      "previousCount": 128,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "paard"
       ],
@@ -278,9 +278,9 @@
     },
     "hedon-zwolle.nl": {
       "ok": true,
-      "count": 106,
-      "previousCount": 105,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "count": 110,
+      "previousCount": 106,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "hedon"
       ],
@@ -289,8 +289,8 @@
     "patronaat.nl": {
       "ok": true,
       "count": 151,
-      "previousCount": 143,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "previousCount": 151,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "patronaat"
       ],
@@ -300,7 +300,7 @@
       "ok": true,
       "count": 53,
       "previousCount": 53,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "klokgebouw"
       ],
@@ -310,7 +310,7 @@
       "ok": true,
       "count": 76,
       "previousCount": 76,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "grenswerk"
       ],
@@ -320,7 +320,7 @@
       "ok": true,
       "count": 3,
       "previousCount": 3,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "megaland"
       ],
@@ -328,9 +328,9 @@
     },
     "koeln.de (Palladium)": {
       "ok": true,
-      "count": 84,
+      "count": 83,
       "previousCount": 84,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "palladium-koeln"
       ],
@@ -338,9 +338,9 @@
     },
     "doornroosje.nl": {
       "ok": true,
-      "count": 175,
+      "count": 172,
       "previousCount": 175,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "doornroosje"
       ],
@@ -350,7 +350,7 @@
       "ok": true,
       "count": 62,
       "previousCount": 62,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "de-bosuil"
       ],
@@ -358,9 +358,9 @@
     },
     "mezz.nl": {
       "ok": true,
-      "count": 131,
-      "previousCount": 133,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "count": 129,
+      "previousCount": 131,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "mezz"
       ],
@@ -370,7 +370,7 @@
       "ok": true,
       "count": 12,
       "previousCount": 12,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "vrijthof"
       ],
@@ -379,8 +379,8 @@
     "spotgroningen.nl": {
       "ok": true,
       "count": 388,
-      "previousCount": 390,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "previousCount": 388,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "oosterpoort",
         "stadsschouwburg-groningen"
@@ -390,8 +390,8 @@
     "kattendans.nl": {
       "ok": true,
       "count": 98,
-      "previousCount": 99,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "previousCount": 98,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "kattendans"
       ],
@@ -399,9 +399,9 @@
     },
     "iamsterdam.com": {
       "ok": true,
-      "count": 285,
-      "previousCount": 287,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "count": 281,
+      "previousCount": 285,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "melkweg",
         "paradiso"
@@ -410,9 +410,9 @@
     },
     "munttheater.nl": {
       "ok": true,
-      "count": 125,
-      "previousCount": 126,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "count": 124,
+      "previousCount": 125,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "munttheater"
       ],
@@ -420,9 +420,9 @@
     },
     "maaspoort.nl": {
       "ok": true,
-      "count": 204,
-      "previousCount": 207,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "count": 203,
+      "previousCount": 204,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "maaspoort"
       ],
@@ -430,9 +430,9 @@
     },
     "plt.nl": {
       "ok": true,
-      "count": 539,
-      "previousCount": 546,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "count": 534,
+      "previousCount": 539,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "plt-heerlen",
         "plt-kerkrade",
@@ -442,9 +442,9 @@
     },
     "theaterroermond.nl": {
       "ok": true,
-      "count": 98,
-      "previousCount": 99,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "count": 97,
+      "previousCount": 98,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "oranjerie-roermond"
       ],
@@ -453,8 +453,8 @@
     "carre.nl": {
       "ok": true,
       "count": 213,
-      "previousCount": 212,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "previousCount": 213,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "carre"
       ],
@@ -462,9 +462,9 @@
     },
     "delamar.nl": {
       "ok": true,
-      "count": 312,
-      "previousCount": 313,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "count": 311,
+      "previousCount": 312,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "delamar"
       ],
@@ -472,31 +472,29 @@
     },
     "stadsschouwburg-utrecht.nl": {
       "ok": true,
-      "count": 375,
-      "previousCount": 373,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "count": 374,
+      "previousCount": 375,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "stadsschouwburg-utrecht"
       ],
       "dropped": 0
     },
     "schouwburgconcertzaaltilburg.nl": {
-      "ok": false,
-      "count": 337,
-      "previousCount": 341,
-      "lastSuccess": "2026-12-09T17:58:49.112Z",
+      "ok": true,
+      "count": 334,
+      "previousCount": 337,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "theaters-tilburg"
       ],
-      "dropped": 0,
-      "outage": false,
-      "error": "robots.txt staat https://www.schouwburgconcertzaaltilburg.nl/sitemap.xml niet toe"
+      "dropped": 0
     },
     "musisenstadstheater.nl": {
       "ok": true,
-      "count": 250,
-      "previousCount": 252,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "count": 251,
+      "previousCount": 250,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "musis-arnhem"
       ],
@@ -505,8 +503,8 @@
     "complexmaastricht.nl": {
       "ok": true,
       "count": 23,
-      "previousCount": 22,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "previousCount": 23,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "complex-maastricht"
       ],
@@ -515,8 +513,8 @@
     "lofi.amsterdam": {
       "ok": true,
       "count": 24,
-      "previousCount": 22,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "previousCount": 24,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "lofi"
       ],
@@ -526,7 +524,7 @@
       "ok": true,
       "count": 9,
       "previousCount": 9,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "garage-noord"
       ],
@@ -535,8 +533,8 @@
     "clubbasis.nl": {
       "ok": true,
       "count": 26,
-      "previousCount": 24,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "previousCount": 26,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "basis-utrecht"
       ],
@@ -546,7 +544,7 @@
       "ok": true,
       "count": 18,
       "previousCount": 18,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "radion"
       ],
@@ -556,7 +554,7 @@
       "ok": true,
       "count": 20,
       "previousCount": 20,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "shelter"
       ],
@@ -565,8 +563,8 @@
     "thuishaven.nl": {
       "ok": true,
       "count": 20,
-      "previousCount": 19,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "previousCount": 20,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "thuishaven"
       ],
@@ -574,9 +572,9 @@
     },
     "ekko.nl": {
       "ok": true,
-      "count": 57,
-      "previousCount": 58,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "count": 55,
+      "previousCount": 57,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "ekko"
       ],
@@ -584,9 +582,9 @@
     },
     "dynamo-eindhoven.nl": {
       "ok": true,
-      "count": 37,
-      "previousCount": 35,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "count": 36,
+      "previousCount": 37,
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "dynamo-eindhoven"
       ],
@@ -594,9 +592,9 @@
     },
     "annabel.nu": {
       "ok": true,
-      "count": 24,
+      "count": 25,
       "previousCount": 24,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "annabel"
       ],
@@ -606,27 +604,29 @@
       "ok": true,
       "count": 8,
       "previousCount": 8,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "toffler"
       ],
       "dropped": 0
     },
     "visitgroningen.nl": {
-      "ok": true,
+      "ok": false,
       "count": 174,
       "previousCount": 174,
       "lastSuccess": "2026-12-10T19:47:58.251Z",
       "venues": [
         "martiniplaza"
       ],
-      "dropped": 0
+      "dropped": 0,
+      "outage": false,
+      "error": "https://www.visitgroningen.nl/nl/ontdekken/stad/culturele-agenda?page=2: TimeoutError: The operation was aborted due to timeout"
     },
     "visitmaastricht.com": {
       "ok": true,
-      "count": 15,
+      "count": 14,
       "previousCount": 15,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "theater-aan-het-vrijthof"
       ],
@@ -634,9 +634,9 @@
     },
     "explorebreda.com (Chassé)": {
       "ok": true,
-      "count": 30,
+      "count": 34,
       "previousCount": 30,
-      "lastSuccess": "2026-12-10T19:47:58.251Z",
+      "lastSuccess": "2026-12-11T20:59:04.766Z",
       "venues": [
         "chasse"
       ],
