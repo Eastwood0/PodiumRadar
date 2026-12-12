@@ -1,6 +1,6 @@
 # Categorie: twijfelgevallen
 
-Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-11).
+Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-12).
 Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-correcties.yml`.
 
 ## ziggodome.nl (3)
@@ -82,7 +82,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 
 - Oranje Fonds 25 jaar
 
-## 013.nl (108)
+## 013.nl (106)
 
 - 16 Horsepower
 - 40UP - Big Bang
@@ -125,7 +125,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Frank Turner & The Sleeping Souls
 - Frozen Soul
 - Giles Corey
-- Gotu Jim
 - Green Lung
 - Hollywood Undead
 - Ilse DeLange
@@ -161,7 +160,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Schrobben &  Slopen
 - Sivert Høyem
 - Sleeping With Sirens
-- Spanish Heat
 - Spirit Possession
 - Spite + Emmure
 - Stratovarius + Fabio Lione's Dawn of Victory
@@ -200,7 +198,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - TRAITRS + Cold Union
 - Yves Berendse
 
-## uitagendautrecht.nl (16)
+## uitagendautrecht.nl (15)
 
 - 40UP Big Bang
 - 4AM.
@@ -211,7 +209,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Ghosttown
 - Het Danspaleis!
 - Hush
-- Mama Africa: 9 Year Anniversary
 - One Direction Fanparty
 - Pop-O-Matic: Kerstspecial
 - Rookies Gambit
@@ -219,8 +216,9 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - VroegZat
 - Y2Kerst
 
-## iamsterdam.com (240)
+## iamsterdam.com (412)
 
+- 10! WIE NIET WEG IS, IS GEZIEN! 10 jaar Smartlappen Karaoke in Paradiso!
 - 1984 Night at the Arcade
 - 3OH!3
 - 80's verantwoord
@@ -228,46 +226,79 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - ALTÉGO
 - ANNISOKAY
 - Afterhours
+- Aili & Orson
 - Alex Sampson
 - Alexandra Kay
+- Alice Mae
 - Alizade
 - Alkinoos Ioannidis
 - Allah-Las
 - Allie Sherlock
 - Amble
+- Amsterdam BeatClub Stardust NYE
 - Amsterdam Calling 2027
 - Amsterdamse Kerst
+- Angus & Julia Stone
 - Anna Tsuchiya
+- Anton de Bruin
 - Ax and the Hatchetmen
 - Ayra Starr
+- B-MOVIE: Lust & Sound in West-Berlin
+- BALTHVS
+- BINA.
+- BLUAI
+- BLØF
+- BRONKA RUINING PARADISO
 - Babette Labeij
+- Backstage & Blik Vooruit
 - Backstage Pass
+- Banji
 - Basement
+- Bawler + Rover Onslow + Katie Bitchcoin + Glitz
 - Beartooth
 - Bee Gees by MainCourse
 - Bente
+- Bettie Serveert
 - BexBlu & Paul Stephan
 - Biga*Ranx
+- BirdPen
+- Bleech 9:3
 - Blendsworld
 - Blind Channel
+- Bloom & Huda – Pulsor: Phase One – A Deep Listening Session
 - Boombox
+- Brainstory
 - Breathe.
+- Brooke Combe
+- Bökkers
 - Büyük Ev Ablukada
+- Café 't Mandje - 100 Jaar Queer Amsterdam
+- Camille
+- Cardinal Black
+- Charlotte Adigéry & Bolis Pupul - Mainland Madinina
 - Charlotte Cardin
 - Chase Matthew
 - Chasing Abbey
+- Chat Pile
 - Cheeky Monday
+- Chris Watson
 - Christmas a Gogo
 - Chuwi
 - Cloē Hubbard
+- Community Awards
+- Confess
+- Cowboy Hunters
+- Cucamaras
 - Cunninlynguists
 - Curated by Ivy Lab
 - Cybersex presents:
 - DIKKE
 - DIP: Dark Music for Happy People
+- DJ_DAVE
 - DRAMA
 - Dagny
 - Daine
+- Damani
 - Daughtry
 - Dayseeker
 - De Grote Zeppos Kerstshow
@@ -278,9 +309,13 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Deryck Whibley (Sum 41)
 - Die Spitz
 - Dirty Honey
+- Dirty Three
 - Disco Arabesquo
 - Disco Snolly
+- Distant
 - Dollyfesto
+- Dotan
+- Dubioza Kolektiv
 - Duman
 - Dusky
 - Dylan
@@ -288,35 +323,66 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Eihwar
 - Elba Ramalho
 - Elder
+- Elmer
+- Ely Oaks
 - Emei
 - Emeli Sandé
 - Emo Night Mainland
 - Encore New Years Eve 2026
+- Eosine
 - Ethan Regan
 - Eve
+- Everlast - Europe 2027
 - Extince
+- FLUX
+- FPQXL Valentine Special
 - Fat Dog
+- Fata Morgana
 - Fiesta Macumba
 - Fimiguerrero
+- Florence Road
+- Florrie
 - Frankie Stew & Harvey Gunn
-- Froukje
+- Freddi invites x No Entry
+- French 79
+- Fright Years
 - Funkshun Nightmarket
 - Gail Ann Dorsey
 - Galafeest Montessori Lyceum
 - Gerson Main
+- Getdown Services
 - Gimme! Gimme! Gimme!
+- Girl In The Year Above
+- Girls of The Internet
+- Glen Matlock - Opening 50 Jaar Punk in Paradiso
+- Gotu Jim + IGOR
 - HENGE
 - Haiden Henderson
 - Hang Massive
 - Hang Youth - Hardkoor Nachtmis
+- Harry Femer
 - Hart Verloren
+- Hazlett
+- Heather Nova
 - Hermanos Gutiérrez
 - Het Amsterdams Ballongezelschap
 - Highguest
+- Hiphop Forever 2027
+- Holly Humberstone
 - HolyBrune
 - Homohop
+- Hot Chip
+- House Dance Forever 2027
+- House of LIV
+- ILA
+- Ibibio Sound Machine
 - Ida
+- Imarhan
+- In Color
+- Indiestad Nieuwjaarsborrel - Elephant, Eskalatie, The Bird Experience, Insane Revenue Service e.a.
 - Infloyd
+- Isaac Roux
+- Isabèl Usher
 - Isaiah Rashad
 - Isak Danielson
 - Iseo & Dodosound
@@ -332,46 +398,83 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Job Dutchtuber & Billy The Kit
 - John Illsley (of Dire Straits)
 - John Vincent III
+- Johnny & The Dinosaurs
 - Joker Out
 - Jonah Kagen
+- Jonah Yano
+- Joost Oomen & Kruidkoek
+- Joshua Milo
+- Josua Peter
+- Joy Oladokun
+- Julia Jacklin
+- KAGAMI
 - KNOX
 - Kakkmaddafakka
+- Kalandra
+- Karate Boogaloo
+- Karel
+- Kaya + Maartje
+- Kaya Imani
 - Kaylee Rose
 - Kensington
 - Keo
 - Kerstgala College Zuyd
-- Kiss All Hipsters
+- Keshavara
+- Kula Shaker
 - Kyle Alessandro
 - KÖFN
+- LUNA
 - La Roux
 - La Época - Asalto Navideño
+- Lael Neale
 - Lagos in NL
 - Lambrini Girls
 - Lancey Foux
 - Latifah
 - Latin District
+- Laura Veirs
 - Lauren Sanderson
 - Lebanon Hanover
+- Lee Fields
+- Leo Middea
 - London Calling
+- Longo Longo
 - Loreen
 - Loïs Lane
+- LudoWic
+- Luke Winslow-King
 - Luminosity 19 Year Anniversary
+- Luminosity 20 Years Anniversary
 - MC4D
 - MICHA
 - MICO
-- Mammoth
+- Madra Salach
 - Mannarino
+- Maria Iskariot, Kaat van Stralen en Grote Geelstaart
 - Maria Iskariot, Kaat van Stralen en anderen
+- Marianne Beaulieu
+- Marlon Pichel’s Grand Soul Revue
+- Mass Of The Fermenting Dregs
 - Mich
 - Mick Flannery
 - Midnight Generation
+- Midnight Star
 - Milolaathetlukken
+- Mo & The Habibs
+- Modeselektor
+- Mood Bored
 - Mortimer
 - Mothica
-- Music Lab - Meervaart Studio x Melkweg
+- Moyka
+- Mr Cutts
+- Mula
 - My Baby
 - NTO
+- Nao Yoshioka
+- Nederlands Blazers Ensemble- Raga & Rasa - van guru tot shishya
+- New Cool Collective
 - New Model Army
+- NewTone All Night Long
 - Newton Faulkner
 - Nickless
 - Nieve Ella
@@ -379,54 +482,90 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Ninajirachi
 - No Barrier
 - Nusantara Beat
-- OP JE MANNIE
+- Ocie Elliott
 - Odetari
+- Omasta
 - Only Fire
+- Oscar Lindsey
+- Osees
+- Oskar Med K
 - Other Lives
+- Ouwe Stijl is Botergeil
+- PAX-ROMANA × PRNCPTL: RITVS CORPORIS II
 - PERCEVAL
 - Paco Versailles
+- Paradiso Korendagen 2027 – Zaterdag
+- Paradiso Korendagen 2027 – Zondag
+- Paradiso's Studentendisco
+- Paul Heaton
 - Paul Smith (Maxïmo Park)
 - Pennywise / Descendents / End It / DFL
+- Piepend & krakend
 - Politie Warnsveld
 - Pomme
+- Pond
+- Protomartyr
 - Punch Brothers
+- Qlas
 - Quadeca
 - Quicksand
+- Quinn Oulton
+- Rachel Chinouriri
+- Radie Peat
 - Raving Charlie
 - Raymond van het Groenewoud
 - Revocation
 - Richard Thompson
 - Rinzen
 - Rita Antonopoulou & Revans
+- Rnb Singalong
 - Robert Finley
+- Rodrigo y Gabriela
 - Rolf Sanchez
+- Rosie Stuart
+- SDF presents Super-Sonic Jam
+- SOAK
 - STOMP Queer Line Dance
+- Saint Etienne
 - Sam Quealy
 - SameZitting
+- Samuel Welten
 - Samya presents: Filmhits Sing-Along
 - Sanguijuelas del Guadiana
 - Sasha Keable
 - Satin Jackets
 - Seksendört
+- Shallow Alcove
+- She Keeps Bees
+- Sheherazaad
 - Shing02
 - Show Dem Camp
 - Siggy & D1ns
 - Skerryvore
+- Slow Fiction
 - Smells Like Nirvana
 - Snayx
 - Sofia Camara
 - Sofy
+- Solemn Brigham
+- Sophie Straat's Protestfest 5
+- Soundworks Eindpresentatie
 - South Arcade
 - Spin Doctors
+- Squeeze
 - Stand Atlantic
 - Stand Atlantic / Scene Queen
 - Steel Pulse
+- Steinza
 - Stella Lefty
 - Stephen Lynch
 - Stereo MC's
 - Storm Seeker
 - Studentenfeest Media College
 - Suzane
+- Sven Cilliers
+- Sven Ross
+- Sylvan Esso
 - T & Sugah
 - TDJ
 - TEAM RUSH HOUR XL
@@ -434,15 +573,30 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - TX2
 - Talco
 - TeddyBear
+- The Buoys
+- The Chats
+- The Horse Company
 - The Klittens - Klitfest
 - The Last Internationale
+- The Lilacs
+- The Mary Wallopers
+- The Meffs
+- The Mission
 - The Reytons
 - The Skints
 - The Toy Dolls
+- The Velveteers
+- Thee Marloes
 - Theory of a Deadman
+- Thijs Boontjes
+- Thomas Azier
 - Tia Gordon
-- Tonic Walter
+- Tiny Habits
+- Tmaro
+- Tomo Katsurada x Jonny Nash
 - Tonique & Man
+- Tramhaus
+- Trentemøller
 - Tyler Braden
 - Valley
 - Vessbroz presents: NOWRUZ – A New Beginning
@@ -450,17 +604,32 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Vive La Fête
 - Wage War
 - Wanda
-- We Love 00s
+- WaveCave
+- Wende
+- Westside Cowboy
+- Whethan
 - Will Linley
+- Wishy
+- WizTheMc
+- Wolf Parade
 - XXJULÍA / Jackie & The Facts
+- Xana
 - Yoke Lore
+- Young Eman
+- Yves Berendse
+- ZERØBPM
+- Zeno
 - Zer00's Heroes
 - Zuco 103
 - almost monday
+- billy woods + Kenny Segal
 - brakence
 - cleopatrick
 - gladde paling presenteert: VISSA
+- paris jackson
+- plonki
 - schoolfeest ALASCA
+- uwase
 
 ## gashouder.nl (25)
 
@@ -490,7 +659,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Ziggy Alberts
 - sor
 
-## paard.nl (112)
+## paard.nl (107)
 
 - 40UP
 - 80S VERANTWOORD
@@ -529,7 +698,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - INDOROCK & MORE 2026 met MARLON PICHEL
 - JAMES BROWN EXPERIENCE
 - JAN AKKERMAN 80
-- JASPER HØIBY’S 3ELEMENTS
 - JET VAN DER STEEN
 - JETT REBEL
 - JIM GARDNER
@@ -565,18 +733,14 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - PERSONAL TRAINER
 - PHILINE
 - PIETERNEL
-- Paardcafé X Popradar Academy
 - Paardcafé: Een Fabelachtige kerst
 - Paardcafé: Electroclash
 - Paardcafé: Fabel
-- Paardcafé: Ginger ILL
-- Paardcafé: Haags Hiphop Centrum
 - Paardcafé: Hard & Heavy
 - Paardcafé: Magazines
 - Paardcafé: Mic Drop (kerst editie)
 - Paardcafé: Nobra
 - Paardcafé: Old Man’s Riot & Bayline
-- READY2PLAY
 - ROBIN SCHERPEN
 - ROCKODONTS
 - ROO PANES
@@ -625,14 +789,13 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - VROEGZAT
 - WORLD OF DANCE NETHERLANDS - REGIONAL QUALIFIER 2
 
-## patronaat.nl (39)
+## patronaat.nl (38)
 
 - Any Given Day
 - Artin Muziek & friends
 - As Everything Unfolds
 - Back to the Disco
 - Born From Pain + Curselifter + Inherited
-- Buzzzin
 - Complexity Presents: Dragged Into Sunlight + Mizmor + This Gift is a Curse
 - Complexity Presents: Trhä
 - De Grote Kerst Sing-a-Long Show
@@ -676,14 +839,13 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Hit The City
 - Motel a Miio pop-up
 
-## grenswerk.nl (4)
+## grenswerk.nl (3)
 
-- Q Living Room x NOVASTOF
 - Voorleesroute
 - WAT! for Dinner
 - Wim Naus en Lottie Boermans
 
-## doornroosje.nl (39)
+## doornroosje.nl (38)
 
 - 40UP
 - Bertolf
@@ -705,7 +867,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Heideroosjes
 - Het Nest 10 jaar
 - Isabèl Usher
-- J. Bernardt
 - Kiss Kiss
 - Kovacs
 - Neurosis
@@ -780,7 +941,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - The Living Room Workshops: By House of Vineyard + House of Confetti
 - Travel Through Time: Moord in Maaspoort
 
-## plt.nl (10)
+## plt.nl (8)
 
 - Bachs Weihnachtsoratorium: Heerlense Oratoriumvereniging
 - De Sjatkis: Leedjes en leidjes oet os sjtad
@@ -789,9 +950,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Het StreekTheater: Pension Siestermans
 - Internationale Vrouwendag Limburg 2027
 - Knipa meets Ploum
-- Studio Suus: Up in the Air
 - Vasteloavendskonzeët: Kerkraads Symfonie i.s.m. PLT & Kirchöatsjer Vasteloavends Verain
-- ‘n Uurtje Kerst met PMK2019
 
 ## theaterroermond.nl (7)
 
@@ -816,7 +975,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Rob Kemps: Laat me niet alleen
 - Ruben Terlou & Jelle Brandt Corstius: Op reis door een nieuwe wereld
 
-## stadsschouwburg-utrecht.nl (18)
+## stadsschouwburg-utrecht.nl (17)
 
 - Berit Companjen, Fimme Bakker, Bob Koomen e.a.: Lachen met Volle Mond #3
 - Editie Blauw: Wijn & Spijs – Geuren en kleuren
@@ -828,7 +987,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Innovation:Lab e.a.: CTRL ALT PLAY
 - Innovation:Lab e.a.: CTRL ALT PLAY - PROgram
 - L3B.AGENCY: L3B.BOOST & BITES: LOCK IN SEASON
-- Maxime Vandommele & wisselende makers: De Werkplaats #3
 - Maxime Vandommele & wisselende makers: De Werkplaats #4
 - Talent van het moment: The Future is Now #27
 - Talent van het moment: The Future is Now #28
@@ -1019,6 +1177,76 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - ON THE BLOCK
 - Own The Spot: Indoor Edition
 
+## visitgroningen.nl (67)
+
+- 3JS – 20 jaar 3JS
+- ABBA The Music – From Waterloo to Dancing Queen
+- ArtOranje 2027
+- Autosalon van het Noorden 2027
+- Carmina Burana
+- Charly Luske - The Story of George Michael
+- Christel de Laat - Kende da!? (UITVERKOCHT)
+- Cliff & The Shadows Tributeband
+- Country Time!
+- Daddy Cool turns 50
+- Darkride - 75-jarig jubileum van de Efteling
+- De Bevers – De Bevers zijn er bijna!
+- De Circusbroers
+- De Groninger Ondernemersavond
+- De Grote Dino Show
+- De Kleine Prins
+- Dirk Scheele - Winterpret
+- Donar Groningen –  Okapi Aalst 2027
+- Donar Groningen – CB Liege 2027
+- Donar Groningen – Coretec Oostende 2027
+- Donar Groningen – HKK Zrinjski 1992 2027
+- Donar Groningen – Heroes Den Bosch 2026
+- Donar Groningen – House of Talents Spurs Kortrijk 2027
+- Donar Groningen – Spartak Pleven 2027
+- Donar Groningen – Windrose Giants Antwerp 2027
+- Donna's Hot Stuff
+- EVITA
+- Efteling vertelt... Baron 1898
+- Esther van der Voort - Mama is Boos
+- Eye of Melian - Forest of Forgetting
+- FEM.Event 2027
+- Girls on Fire 3
+- Hollandse Toppers
+- Ilse DeLange
+- Indicator 2027
+- Jay Francis - Tunnelvisie
+- Johnny de Mol - Goed dat jij bestaat!
+- Judas Priest
+- Juf Roos gaat op vakantie
+- Laat me
+- Marco Schuitmaker - Recht uit het hart
+- Martiniplaza Connect
+- Master of film music - Ennio Morricone
+- Matthijn Buwalda - De rest mag je hebben
+- Mees Kees - De Husselrace
+- Motel Westcoast 20 Years!
+- Nienke Plas – Appeltje Eitje
+- Oliver en het avontuur van de straatkinderen
+- Paraview 2027
+- Pink Floyd Project - 50 years of Animals & In The Flesh 1977
+- Rock Sympho Show – Time Machine 2027
+- Route du Soleil
+- SDM EINDSHOWS 2026
+- Sportgala Groningen 2026
+- Stoffenspektakel 2027
+- Symposium Sportgala 2026
+- TAFKAL - MOST WANTED (2027)
+- TROUWAMBTENAAR JEROEN SMITS - VAN STRAAT NAAR TOGA
+- Take It To The Limit - A celebration of the Eagles
+- The Best of Simon & Garfunkel
+- The NextStreetboys
+- Tineke Schouten – Femme Vitaal
+- Titanique
+- Titus & Fien De Revue - Vooruit, nog één keertje dan
+- Van der Laan & Woe – Dinsdagmiddag
+- Vlieg Met Me Mee
+- ‘Maris, Wat Eten We Vandaag’  - Mariska Bauer
+
 ## visitmaastricht.com (5)
 
 - De Bevers Zijn Er Bijna!
@@ -1027,11 +1255,10 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Sherlock Holmes
 - The Diamond Baritones - Wonderland
 
-## explorebreda.com (Chassé) (3)
+## explorebreda.com (Chassé) (2)
 
 - Mus & Kapitein Kwaadbaard en De 5 Slangen
 - Ruth Jacott - De tijd van mijn leven
-- The Current
 
 ## lotto-arena.be (1)
 
@@ -1058,7 +1285,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 
 - Olé auf Schalke 2027 - VELTINS-Arena
 
-## rudolf-weber-arena.de (33)
+## rudolf-weber-arena.de (32)
 
 - ABBAMANIA
 - Amr Diab
@@ -1075,7 +1302,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Inselfieber
 - Joe Bonamassa
 - Jörg Bausch
-- Killa Hakan
 - Kontra K
 - Maffay + Oerding
 - Manowar

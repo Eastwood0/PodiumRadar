@@ -725,6 +725,11 @@
   "from": "itunes",
   "itunes": "2026-11-27"
  },
+ "amsterdam beatclub stardust nye": {
+  "genres": [],
+  "checked": "2026-12-12",
+  "itunes": "2026-12-12"
+ },
  "amsterdam calling": {
   "genres": [],
   "checked": "2026-11-27",
@@ -797,6 +802,11 @@
   "checked": "2026-11-28",
   "from": "musicbrainz"
  },
+ "anatolia at dark": {
+  "genres": [],
+  "checked": "2026-12-12",
+  "itunes": "2026-12-12"
+ },
  "and": {
   "mbid": "5d02f264-e225-41ff-83f7-d9b1f0b1874a",
   "genres": [
@@ -806,6 +816,11 @@
   "dance": [],
   "checked": "2026-11-27",
   "from": "musicbrainz"
+ },
+ "anderdox a n d b2b angello morello edson cesar b2b lozo g no b2b rejacket melissa eliza b2b youz": {
+  "genres": [],
+  "checked": "2026-12-12",
+  "itunes": "2026-12-12"
  },
  "andre manuel": {
   "mbid": "3514a95a-d901-4e11-a98f-0e0531044e87",
@@ -1374,6 +1389,11 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "backstage and blik vooruit": {
+  "genres": [],
+  "checked": "2026-12-12",
+  "itunes": "2026-12-12"
+ },
  "backstage pass": {
   "mbid": "f0dae1ad-ea22-4c71-b6b3-0a4fb97c4075",
   "genres": [
@@ -1393,6 +1413,11 @@
   "checked": "2026-11-27",
   "from": "musicbrainz"
  },
+ "bad habits 5th anniversary": {
+  "genres": [],
+  "checked": "2026-12-12",
+  "itunes": "2026-12-12"
+ },
  "bad nerves": {
   "mbid": "e3855311-3405-44e7-b942-2e50f64bfbca",
   "genres": [
@@ -1407,6 +1432,16 @@
   "genres": [],
   "checked": "2026-12-04",
   "itunes": "2026-12-04"
+ },
+ "balthvs": {
+  "mbid": "947536b9-1e0a-4e93-bb07-4edc9c2c9ce4",
+  "genres": [
+   "Jazz, soul & blues",
+   "Wereld & latin"
+  ],
+  "dance": [],
+  "checked": "2026-12-12",
+  "from": "musicbrainz"
  },
  "band": {
   "genres": [],
@@ -1589,6 +1624,13 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "bawler": {
+  "mbid": "4a2269b3-f2ff-4f47-b26c-34b1ac6b806b",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-12",
+  "itunes": "2026-12-12"
  },
  "bazart": {
   "mbid": "187d77b6-58b0-4576-83de-4d32ef776004",
@@ -2115,6 +2157,11 @@
   ],
   "dance": [],
   "checked": "2026-11-26"
+ },
+ "bloom and huda pulsor": {
+  "genres": [],
+  "checked": "2026-12-12",
+  "itunes": "2026-12-12"
  },
  "bltnm": {
   "genres": [],
@@ -3302,6 +3349,11 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "community awards": {
+  "genres": [],
+  "checked": "2026-12-12",
+  "itunes": "2026-12-12"
  },
  "complex festival day 1": {
   "genres": [],
@@ -5038,6 +5090,11 @@
   "dance": [],
   "itunes": "2026-11-27"
  },
+ "elephant eskalatie the bird": {
+  "genres": [],
+  "checked": "2026-12-12",
+  "itunes": "2026-12-12"
+ },
  "elias mazian": {
   "mbid": "e048b303-093b-4dd0-9a9c-c10c8e553771",
   "genres": [
@@ -6286,6 +6343,13 @@
   "dance": [],
   "checked": "2026-11-26"
  },
+ "glitz": {
+  "mbid": "d337da0f-ac3a-4782-b61a-103abafd03a8",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-12",
+  "itunes": "2026-12-12"
+ },
  "goksel": {
   "mbid": "f7893c8c-f4f9-452b-b566-27eab5c7855c",
   "genres": [
@@ -6668,6 +6732,16 @@
   "checked": "2026-12-11",
   "itunes": "2026-12-11"
  },
+ "heather nova": {
+  "mbid": "d048022b-8e7a-48b4-be28-638922556639",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "dance": [],
+  "checked": "2026-12-12",
+  "from": "musicbrainz"
+ },
  "heavy tunes": {
   "genres": [],
   "checked": "2026-11-26",
@@ -7019,6 +7093,16 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "holly humberstone": {
+  "mbid": "736c8ea9-b5c3-4c5f-8782-28e633f0c084",
+  "genres": [
+   "Pop",
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-12-12",
+  "from": "musicbrainz"
  },
  "hollywood undead": {
   "mbid": "321fdfbb-426b-43f7-8295-fa9aca6348d9",
@@ -8248,6 +8332,16 @@
   "checked": "2026-12-07",
   "from": "musicbrainz"
  },
+ "johnny and the dinosaurs": {
+  "mbid": "b9424eb3-9fba-4195-8068-351b486b3106",
+  "genres": [
+   "Folk & singer-songwriter"
+  ],
+  "dance": [],
+  "checked": "2026-12-12",
+  "from": "itunes",
+  "itunes": "2026-12-12"
+ },
  "johnny cash": {
   "mbid": "d43d12a1-2dc9-4257-a2fd-0a3bb1081b86",
   "genres": [
@@ -8300,6 +8394,16 @@
   "checked": "2026-11-27",
   "from": "musicbrainz"
  },
+ "jonny nash": {
+  "mbid": "e25f212f-2214-4649-a882-d81efa1c4a2b",
+  "genres": [
+   "Dance & DJ"
+  ],
+  "dance": [],
+  "checked": "2026-12-12",
+  "from": "itunes",
+  "itunes": "2026-12-12"
+ },
  "jools holland": {
   "mbid": "29a6f210-8c16-404a-9c0f-c26e26ecb29c",
   "genres": [
@@ -8330,6 +8434,11 @@
   "checked": "2026-11-26",
   "from": "itunes",
   "itunes": "2026-11-27"
+ },
+ "joost oomen and kruidkoek": {
+  "genres": [],
+  "checked": "2026-12-12",
+  "itunes": "2026-12-12"
  },
  "jordan rakei": {
   "mbid": "812c46e5-3d65-4e80-ada8-269450c5621b",
@@ -8706,6 +8815,16 @@
   "dance": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "katie bitchcoin": {
+  "mbid": "780f24cf-eafa-4b55-aa3f-1a5bd4853b63",
+  "genres": [
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-12-12",
+  "from": "itunes",
+  "itunes": "2026-12-12"
  },
  "katie gregson macleod": {
   "mbid": "3b5c0127-27de-449a-9d08-c308361fde82",
@@ -9856,6 +9975,13 @@
   "checked": "2026-12-05",
   "itunes": "2026-12-05"
  },
+ "ludowic": {
+  "mbid": "c75c1423-bd6b-4844-9f30-60a6962074a4",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-12",
+  "itunes": "2026-12-12"
+ },
  "luigi b2b albe": {
   "genres": [],
   "checked": "2026-11-27",
@@ -10210,6 +10336,11 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "maria iskariot kaat van stralen en grote geelstaart": {
+  "genres": [],
+  "checked": "2026-12-12",
+  "itunes": "2026-12-12"
  },
  "mariachi el bronx": {
   "mbid": "ccecffbf-6631-46a3-8e32-ece2669ace37",
@@ -10920,6 +11051,11 @@
   "dance": [],
   "checked": "2026-11-27",
   "from": "musicbrainz"
+ },
+ "mo and the habibs": {
+  "genres": [],
+  "checked": "2026-12-12",
+  "itunes": "2026-12-12"
  },
  "mobilhome": {
   "mbid": "185ba191-de51-4c10-8406-f3fcc619216e",
@@ -12415,6 +12551,16 @@
   "checked": "2026-11-28",
   "from": "musicbrainz"
  },
+ "paradiso korendagen 2027 zondag": {
+  "genres": [],
+  "checked": "2026-12-12",
+  "itunes": "2026-12-12"
+ },
+ "paradiso s studentendisco": {
+  "genres": [],
+  "checked": "2026-12-12",
+  "itunes": "2026-12-12"
+ },
  "parasol nye": {
   "genres": [],
   "checked": "2026-11-26",
@@ -12533,6 +12679,11 @@
   "dance": [],
   "checked": "2026-11-27",
   "from": "musicbrainz"
+ },
+ "pax romana prncptl": {
+  "genres": [],
+  "checked": "2026-12-12",
+  "itunes": "2026-12-12"
  },
  "pax romana saturnalia iii": {
   "genres": [],
@@ -12717,6 +12868,11 @@
   "genres": [],
   "checked": "2026-11-26",
   "itunes": "2026-11-27"
+ },
+ "piepend and krakend": {
+  "genres": [],
+  "checked": "2026-12-12",
+  "itunes": "2026-12-12"
  },
  "pierce the veil": {
   "mbid": "8ed919fb-eaee-45a1-ba99-b3ede9ca5f1d",
@@ -13163,6 +13319,15 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "radie peat": {
+  "mbid": "6962228f-b6b4-4635-a3b2-d6df75c5e490",
+  "genres": [
+   "Folk & singer-songwriter"
+  ],
+  "dance": [],
+  "checked": "2026-12-12",
+  "from": "musicbrainz"
  },
  "radio grenswerk": {
   "genres": [],
@@ -13749,6 +13914,16 @@
   "checked": "2026-11-26",
   "from": "itunes",
   "itunes": "2026-11-27"
+ },
+ "rosie stuart": {
+  "mbid": "3baeb837-d53f-4b0a-bb7b-e2460b4a68f7",
+  "genres": [
+   "Pop"
+  ],
+  "dance": [],
+  "checked": "2026-12-12",
+  "from": "itunes",
+  "itunes": "2026-12-12"
  },
  "rotterdam half": {
   "genres": [],
@@ -14344,6 +14519,15 @@
  "shantel and bucovina club soundsystem": {
   "genres": [],
   "checked": "2026-11-26"
+ },
+ "sheherazaad": {
+  "mbid": "5319cfda-266f-42d0-9127-7c1521dcca8e",
+  "genres": [
+   "Folk & singer-songwriter"
+  ],
+  "dance": [],
+  "checked": "2026-12-12",
+  "from": "musicbrainz"
  },
  "sherlock holmes": {
   "mbid": "e23d1a5a-42bd-4e82-bb62-703ed74899d8",
@@ -15325,6 +15509,16 @@
   "checked": "2026-11-26",
   "itunes": "2026-11-27"
  },
+ "sven cilliers": {
+  "mbid": "4b3405fa-7a5a-49d2-9284-b9fb3e0014ed",
+  "genres": [
+   "Pop"
+  ],
+  "dance": [],
+  "checked": "2026-12-12",
+  "from": "itunes",
+  "itunes": "2026-12-12"
+ },
  "sven figee": {
   "mbid": "ef28c087-2d7e-41e9-8489-a61020b9b029",
   "genres": [],
@@ -15365,6 +15559,17 @@
   "checked": "2026-11-27",
   "from": "itunes",
   "itunes": "2026-11-27"
+ },
+ "sylvan esso": {
+  "mbid": "c4593b34-2a94-4e44-ae10-4a0f4c0b4da8",
+  "genres": [
+   "Pop",
+   "Dance & DJ"
+  ],
+  "dance": [],
+  "checked": "2026-12-12",
+  "from": "musicbrainz",
+  "itunes": "2026-12-12"
  },
  "sylvesterconcert s w ing when you re winning": {
   "genres": [],
@@ -15813,6 +16018,16 @@
   ],
   "dance": [],
   "checked": "2026-11-26"
+ },
+ "the buoys": {
+  "mbid": "dd1d5e59-5ea9-4e48-a49a-1823fa19906b",
+  "genres": [
+   "Pop",
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-12-12",
+  "from": "musicbrainz"
  },
  "the cat empire": {
   "mbid": "a530492f-8806-4bd7-9c14-80c237eb92fe",
@@ -16510,6 +16725,15 @@
   "dance": [],
   "checked": "2026-11-27",
   "from": "musicbrainz"
+ },
+ "these go to eleven": {
+  "genres": [
+   "Rock"
+  ],
+  "checked": "2026-12-12",
+  "from": "itunes",
+  "dance": [],
+  "itunes": "2026-12-12"
  },
  "thijs boontjes": {
   "mbid": "57fcb610-4873-4e56-9010-7c18fa2e6e3b",
@@ -17528,6 +17752,11 @@
   "genres": [],
   "checked": "2026-11-26",
   "itunes": "2026-11-27"
+ },
+ "wavecave": {
+  "genres": [],
+  "checked": "2026-12-12",
+  "itunes": "2026-12-12"
  },
  "waylon s american roadtrip": {
   "genres": [],
