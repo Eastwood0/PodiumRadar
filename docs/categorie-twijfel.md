@@ -1,6 +1,6 @@
 # Categorie: twijfelgevallen
 
-Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-12).
+Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-13).
 Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-correcties.yml`.
 
 ## ziggodome.nl (3)
@@ -82,7 +82,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 
 - Oranje Fonds 25 jaar
 
-## 013.nl (106)
+## 013.nl (107)
 
 - 16 Horsepower
 - 40UP - Big Bang
@@ -176,6 +176,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - The Warning
 - Thijs Boontjes
 - This Is Lenny Jay's Michael
+- Tiny Housesessions
 - Tommy Tilburg
 - TopPop Yeah!
 - Turnover
@@ -198,28 +199,24 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - TRAITRS + Cold Union
 - Yves Berendse
 
-## uitagendautrecht.nl (15)
+## uitagendautrecht.nl (12)
 
 - 40UP Big Bang
-- 4AM.
 - Back To The Disco met Gerard Ekdom
 - De Microclub
 - Discozwemmen
 - Fiesta Macumba XL
 - Ghosttown
-- Het Danspaleis!
 - Hush
-- One Direction Fanparty
+- Park 6
 - Pop-O-Matic: Kerstspecial
-- Rookies Gambit
 - SUPERSTRINGS & FRIENDS
 - VroegZat
 - Y2Kerst
 
-## iamsterdam.com (412)
+## iamsterdam.com (409)
 
 - 10! WIE NIET WEG IS, IS GEZIEN! 10 jaar Smartlappen Karaoke in Paradiso!
-- 1984 Night at the Arcade
 - 3OH!3
 - 80's verantwoord
 - 90's NOW
@@ -431,7 +428,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Lambrini Girls
 - Lancey Foux
 - Latifah
-- Latin District
 - Laura Veirs
 - Lauren Sanderson
 - Lebanon Hanover
@@ -593,7 +589,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Tia Gordon
 - Tiny Habits
 - Tmaro
-- Tomo Katsurada x Jonny Nash
 - Tonique & Man
 - Tramhaus
 - Trentemøller
@@ -659,7 +654,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Ziggy Alberts
 - sor
 
-## paard.nl (107)
+## paard.nl (105)
 
 - 40UP
 - 80S VERANTWOORD
@@ -686,10 +681,8 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - ERWIN NYHOFF & THE PRODIGAL SONS
 - EXTINCE
 - FATOUMATA DIAWARA
-- FIESTA MACUMBA
 - GIRLS OF THE INTERNET
 - GRIMNER, WAYLANDER & VANSIND
-- HAAGS POPGALA
 - HALLO VENRAY
 - HENGE
 - HET GOEDE DOEL®
@@ -729,12 +722,12 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - NYE REFLECTIONS 31/12
 - OH VOYAGE
 - PAARD VAN STAL
+- PAARD360: HIQPY
 - PAULA COLE
 - PERSONAL TRAINER
 - PHILINE
 - PIETERNEL
 - Paardcafé: Een Fabelachtige kerst
-- Paardcafé: Electroclash
 - Paardcafé: Fabel
 - Paardcafé: Hard & Heavy
 - Paardcafé: Magazines
@@ -789,12 +782,11 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - VROEGZAT
 - WORLD OF DANCE NETHERLANDS - REGIONAL QUALIFIER 2
 
-## patronaat.nl (38)
+## patronaat.nl (36)
 
 - Any Given Day
 - Artin Muziek & friends
 - As Everything Unfolds
-- Back to the Disco
 - Born From Pain + Curselifter + Inherited
 - Complexity Presents: Dragged Into Sunlight + Mizmor + This Gift is a Curse
 - Complexity Presents: Trhä
@@ -828,7 +820,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - StonerGrungeFest met 22AD, Baardvader, Sustain
 - The Tool Experience (previously The Perfect Tool)
 - Turmion Kätilöt + STAM1NA
-- YUNA XL
 
 ## klokgebouw.nl (6)
 
@@ -845,7 +836,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - WAT! for Dinner
 - Wim Naus en Lottie Boermans
 
-## doornroosje.nl (38)
+## doornroosje.nl (37)
 
 - 40UP
 - Bertolf
@@ -862,7 +853,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Fiber
 - Fiesta Macumba
 - Frans Kalf
-- Gallowstreet
 - Groeten uit Zingelong
 - Heideroosjes
 - Het Nest 10 jaar
@@ -995,13 +985,14 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Utrechts Sprookjestheater: De Gelaarsde Kat
 - Verkennen Mars: Voorproevers #3
 
-## schouwburgconcertzaaltilburg.nl (155)
+## schouwburgconcertzaaltilburg.nl (156)
 
 - 20 jaar 3JS
 - 40 jaar Rowwen Hèze: Rhobijn
 - 75-jarig jubileum van de Efteling: Darkride
 - Alaa Shehada: The Bridge
 - Alex Agnew: No More Heroes
+- Alexander Wurz & Die Egerländer Musikanten - Das Original: Egerländer Weihnacht
 - Amsterdam Sinfonietta & VOCES8: Birdsong
 - Andries Tunru & Stefan Hendrikx: De nogal hyperbijzondere Tilburgse Oudejaars-improvisatie-extravaganza 2026
 - André Manuel: De Eenzame Ziel
@@ -1168,10 +1159,9 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Class of 2027
 - Omroep EKKO: YOSHI
 
-## dynamo-eindhoven.nl (6)
+## dynamo-eindhoven.nl (5)
 
 - BIOTOOP
-- FREE YOUTH COLLECTIVE
 - HARMONIUM
 - HOME GROWN SESSIONS #33
 - ON THE BLOCK
@@ -1246,14 +1236,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Van der Laan & Woe – Dinsdagmiddag
 - Vlieg Met Me Mee
 - ‘Maris, Wat Eten We Vandaag’  - Mariska Bauer
-
-## visitmaastricht.com (5)
-
-- De Bevers Zijn Er Bijna!
-- Introdans - Swan Lake
-- NDT 2 - Blast a universe
-- Sherlock Holmes
-- The Diamond Baritones - Wonderland
 
 ## explorebreda.com (Chassé) (2)
 
