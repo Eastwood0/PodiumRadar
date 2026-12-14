@@ -2202,6 +2202,13 @@
   "checked": "2026-11-26",
   "itunes": "2026-11-27"
  },
+ "bluai": {
+  "mbid": "ebbaf777-2437-46bb-bbfb-9a315b9ff62c",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-14",
+  "itunes": "2026-12-14"
+ },
  "blue planet iii": {
   "genres": [],
   "checked": "2026-11-28",
@@ -2474,6 +2481,16 @@
   "dance": [],
   "checked": "2026-11-26"
  },
+ "brooke combe": {
+  "mbid": "7621d315-cc2e-40c5-ac86-9a62fa8accb0",
+  "genres": [
+   "Jazz, soul & blues"
+  ],
+  "dance": [],
+  "checked": "2026-12-14",
+  "from": "itunes",
+  "itunes": "2026-12-14"
+ },
  "bruce dickinson": {
   "mbid": "50698127-f6f4-4c0c-8010-db98c21100e1",
   "genres": [
@@ -2617,6 +2634,11 @@
   "checked": "2026-11-26",
   "itunes": "2026-11-27"
  },
+ "cafe t mandje 100 jaar queer amsterdam": {
+  "genres": [],
+  "checked": "2026-12-14",
+  "itunes": "2026-12-14"
+ },
  "cafe van pollux": {
   "genres": [],
   "checked": "2026-11-27",
@@ -2701,6 +2723,11 @@
   "dance": [],
   "checked": "2026-12-09",
   "from": "musicbrainz"
+ },
+ "camille": {
+  "genres": [],
+  "checked": "2026-12-14",
+  "itunes": "2026-12-14"
  },
  "cannibal corpse": {
   "mbid": "af8e4cc5-ef54-458d-a194-7b210acf638f",
@@ -4056,6 +4083,11 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "de paul achter mccartney": {
+  "genres": [],
+  "checked": "2026-12-14",
+  "itunes": "2026-12-14"
+ },
  "de regahs": {
   "mbid": "1760a9af-4d93-4e83-89fc-d8ad5b15b495",
   "genres": [],
@@ -4557,6 +4589,16 @@
   "checked": "2026-12-04",
   "itunes": "2026-12-04"
  },
+ "dj dave": {
+  "mbid": "c9d7470f-721f-4ade-9ef9-538993da0d91",
+  "genres": [
+   "Dance & DJ"
+  ],
+  "dance": [],
+  "checked": "2026-12-14",
+  "from": "musicbrainz",
+  "itunes": "2026-12-14"
+ },
  "dj francois presents": {
   "genres": [],
   "checked": "2026-11-27",
@@ -4866,6 +4908,16 @@
   ],
   "checked": "2026-11-27",
   "from": "musicbrainz"
+ },
+ "dubioza kolektiv": {
+  "mbid": "8ba46d6a-ed97-4e05-b946-85a8ef93e688",
+  "genres": [
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-12-14",
+  "from": "itunes",
+  "itunes": "2026-12-14"
  },
  "dulfer total response": {
   "genres": [],
@@ -5233,6 +5285,17 @@
   ],
   "dance": [],
   "checked": "2026-11-27",
+  "from": "musicbrainz"
+ },
+ "ely oaks": {
+  "mbid": "7ed85dd7-124e-477b-9bdf-81f4b3237042",
+  "genres": [
+   "Dance & DJ"
+  ],
+  "dance": [
+   "EDM"
+  ],
+  "checked": "2026-12-14",
   "from": "musicbrainz"
  },
  "emeel": {
@@ -6825,6 +6888,15 @@
   "dance": [],
   "itunes": "2026-11-27"
  },
+ "hazlett": {
+  "mbid": "09d13fa7-ce48-4300-be4c-0a8eff2cdb98",
+  "genres": [
+   "Folk & singer-songwriter"
+  ],
+  "dance": [],
+  "checked": "2026-12-14",
+  "from": "musicbrainz"
+ },
  "heartbeat christmas": {
   "genres": [],
   "checked": "2026-11-27",
@@ -7527,6 +7599,13 @@
   "dance": [],
   "checked": "2026-11-26"
  },
+ "in color": {
+  "mbid": "9ce01abd-5301-4104-8368-660fbbcd93a5",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-14",
+  "itunes": "2026-12-14"
+ },
  "in extremo and feuerschwanz": {
   "genres": [],
   "checked": "2026-11-28",
@@ -7712,6 +7791,16 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "isaac roux": {
+  "mbid": "d8700ade-364d-4966-8ab4-e48f05196421",
+  "genres": [
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-12-14",
+  "from": "itunes",
+  "itunes": "2026-12-14"
  },
  "isabel usher": {
   "mbid": "36296839-818e-4ab0-a225-21d1712a7597",
@@ -8806,6 +8895,16 @@
   "checked": "2026-11-27",
   "from": "musicbrainz"
  },
+ "kalandra": {
+  "mbid": "7c67fb96-7e24-4893-a020-fcc53a1f7814",
+  "genres": [
+   "Rock",
+   "Folk & singer-songwriter"
+  ],
+  "dance": [],
+  "checked": "2026-12-14",
+  "from": "musicbrainz"
+ },
  "kaleo": {
   "mbid": "260072fb-48e5-4653-9d17-b22e39e84d9c",
   "genres": [
@@ -8906,6 +9005,21 @@
   "genres": [],
   "checked": "2026-11-26",
   "itunes": "2026-11-27"
+ },
+ "karate boogaloo": {
+  "mbid": "8eda37f5-bafc-4d6a-8452-4051fbd8ba3e",
+  "genres": [
+   "Jazz, soul & blues"
+  ],
+  "dance": [],
+  "checked": "2026-12-14",
+  "from": "itunes",
+  "itunes": "2026-12-14"
+ },
+ "karel": {
+  "genres": [],
+  "checked": "2026-12-14",
+  "itunes": "2026-12-14"
  },
  "karin bloemen": {
   "mbid": "e893c7b0-9861-4593-9ec7-ee43503bd821",
@@ -9640,6 +9754,16 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "lael neale": {
+  "mbid": "8319a659-b885-4b48-927b-3ce8580fb32b",
+  "genres": [
+   "Folk & singer-songwriter",
+   "Pop"
+  ],
+  "dance": [],
+  "checked": "2026-12-14",
+  "from": "musicbrainz"
+ },
  "lageste stereo48": {
   "genres": [],
   "checked": "2026-11-27",
@@ -10016,6 +10140,16 @@
   "checked": "2026-11-26",
   "from": "itunes",
   "itunes": "2026-11-27"
+ },
+ "longo longo": {
+  "mbid": "faadc6b3-7c23-4ad3-a9d7-c9b1a8837071",
+  "genres": [
+   "Wereld & latin"
+  ],
+  "dance": [],
+  "checked": "2026-12-14",
+  "from": "itunes",
+  "itunes": "2026-12-14"
  },
  "lonne gosling": {
   "genres": [],
@@ -10537,6 +10671,16 @@
   "checked": "2026-11-27",
   "from": "itunes",
   "itunes": "2026-11-27"
+ },
+ "marianne beaulieu": {
+  "mbid": "e0e1f0d2-0f9e-4393-94b1-a14d96772dbc",
+  "genres": [
+   "Pop"
+  ],
+  "dance": [],
+  "checked": "2026-12-14",
+  "from": "itunes",
+  "itunes": "2026-12-14"
  },
  "marie koet": {
   "genres": [],
@@ -12539,6 +12683,16 @@
   "dance": [],
   "itunes": "2026-11-27"
  },
+ "oscar lindsey": {
+  "mbid": "6198dafd-9515-49a5-925c-1cb056d92ae4",
+  "genres": [
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-12-14",
+  "from": "itunes",
+  "itunes": "2026-12-14"
+ },
  "oshi fest": {
   "genres": [],
   "checked": "2026-11-27",
@@ -13365,6 +13519,16 @@
   "checked": "2026-11-28",
   "itunes": "2026-11-28"
  },
+ "protomartyr": {
+  "mbid": "9efaf639-6332-44b8-94ae-c25896320ca7",
+  "genres": [
+   "Rock",
+   "Metal & punk"
+  ],
+  "dance": [],
+  "checked": "2026-12-14",
+  "from": "musicbrainz"
+ },
  "provinz": {
   "mbid": "c722fdba-6fc0-46e8-932d-9e817d6730b2",
   "genres": [
@@ -13508,6 +13672,17 @@
   "dance": [],
   "checked": "2026-11-27",
   "from": "musicbrainz"
+ },
+ "quinn oulton": {
+  "mbid": "38c5ab7c-12b2-4f37-8f59-a042baf61a27",
+  "genres": [
+   "Hiphop & R&B",
+   "Dance & DJ"
+  ],
+  "dance": [],
+  "checked": "2026-12-14",
+  "from": "musicbrainz",
+  "itunes": "2026-12-14"
  },
  "quiz m top": {
   "genres": [],
@@ -14781,6 +14956,16 @@
   "genres": [],
   "checked": "2026-11-26"
  },
+ "she keeps bees": {
+  "mbid": "849a5e80-67d6-46b0-b986-657b13faaa10",
+  "genres": [
+   "Rock",
+   "Jazz, soul & blues"
+  ],
+  "dance": [],
+  "checked": "2026-12-14",
+  "from": "musicbrainz"
+ },
  "sheherazaad": {
   "mbid": "5319cfda-266f-42d0-9127-7c1521dcca8e",
   "genres": [
@@ -14857,6 +15042,15 @@
   "dance": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "shygirl": {
+  "mbid": "9385f1a7-8623-4d0c-b171-f1e6e87220c5",
+  "genres": [
+   "Hiphop & R&B"
+  ],
+  "dance": [],
+  "checked": "2026-12-14",
+  "from": "musicbrainz"
  },
  "sido": {
   "mbid": "3caf69c1-fdd8-44bc-b0a5-8af3ad8a47cd",
@@ -15187,6 +15381,15 @@
   "checked": "2026-11-27",
   "from": "musicbrainz"
  },
+ "solemn brigham": {
+  "mbid": "9cb396f2-0ae2-4b37-a535-3707a8580b6d",
+  "genres": [
+   "Hiphop & R&B"
+  ],
+  "dance": [],
+  "checked": "2026-12-14",
+  "from": "musicbrainz"
+ },
  "solo": {
   "mbid": "5ebe7dec-3b0d-4c60-abb2-3980e62bd353",
   "genres": [
@@ -15304,6 +15507,11 @@
   "from": "itunes",
   "itunes": "2026-11-27"
  },
+ "sophie straat s protestfest 5": {
+  "genres": [],
+  "checked": "2026-12-14",
+  "itunes": "2026-12-14"
+ },
  "sor": {
   "mbid": "8ff25779-eb1d-4d24-bf91-3118bdfb4225",
   "genres": [
@@ -15312,6 +15520,11 @@
   "dance": [],
   "checked": "2026-11-27",
   "from": "musicbrainz"
+ },
+ "soundworks eindpresentatie": {
+  "genres": [],
+  "checked": "2026-12-14",
+  "itunes": "2026-12-14"
  },
  "south arcade": {
   "mbid": "de701d16-34d0-4ffb-a64e-2f07dea8e7a3",
@@ -15445,6 +15658,16 @@
   "from": "itunes",
   "itunes": "2026-11-27"
  },
+ "squeeze": {
+  "mbid": "0509a681-a362-4800-9075-656041dccdbd",
+  "genres": [
+   "Pop",
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-12-14",
+  "from": "musicbrainz"
+ },
  "staind": {
   "mbid": "777a21a8-0d0f-4cf3-86b4-65bc0eba5649",
   "genres": [
@@ -15537,6 +15760,16 @@
   "checked": "2026-11-27",
   "from": "itunes",
   "itunes": "2026-11-27"
+ },
+ "steinza": {
+  "mbid": "07e2b605-79f8-4ac9-a327-1378c0b8472f",
+  "genres": [
+   "Folk & singer-songwriter"
+  ],
+  "dance": [],
+  "checked": "2026-12-14",
+  "from": "itunes",
+  "itunes": "2026-12-14"
  },
  "stella lefty": {
   "mbid": "e881b225-42b1-41d9-9d5e-eff55568585b",
@@ -16719,6 +16952,16 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "the meffs": {
+  "mbid": "b10161d0-ced0-439f-a12b-579a8a7401be",
+  "genres": [
+   "Metal & punk"
+  ],
+  "dance": [],
+  "checked": "2026-12-14",
+  "from": "itunes",
+  "itunes": "2026-12-14"
+ },
  "the musical story of elvis": {
   "genres": [],
   "checked": "2026-11-26",
@@ -16934,6 +17177,11 @@
   "dance": [],
   "checked": "2026-11-27",
   "from": "musicbrainz"
+ },
+ "the tunegirl flansie infinite pleasure nadia": {
+  "genres": [],
+  "checked": "2026-12-14",
+  "itunes": "2026-12-14"
  },
  "the veils": {
   "mbid": "c3bf5aee-646e-4030-9ab4-d1fbd4947a97",
@@ -18126,6 +18374,18 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "whethan": {
+  "mbid": "9dbb9d00-e2d3-484d-8049-10e5e125913c",
+  "genres": [
+   "Dance & DJ",
+   "Pop"
+  ],
+  "dance": [
+   "EDM"
+  ],
+  "checked": "2026-12-14",
+  "from": "musicbrainz"
  },
  "white noise": {
   "mbid": "eebe62ef-b943-4c63-adc0-c638973a5ae4",
