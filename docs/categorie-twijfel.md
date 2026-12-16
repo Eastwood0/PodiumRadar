@@ -9,7 +9,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Electric Callboy
 - Powerwolf
 
-## afaslive.nl (64)
+## afaslive.nl (66)
 
 - 20 JAAR 3JS
 - All Time Low
@@ -40,6 +40,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Hayley Williams
 - Holy Shit Show x FYM
 - Ice Nine Kills
+- Il Volo
 - Iliza Shlesinger
 - Ilse DeLange
 - Kool & The Gang
@@ -64,6 +65,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Royal Blood
 - Russo 14:30
 - Russo 20:30
+- SYNTHONY
 - Skryptonite
 - Staind
 - Take That
@@ -84,7 +86,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 
 - Oranje Fonds 25 jaar
 
-## 013.nl (105)
+## 013.nl (107)
 
 - 16 Horsepower
 - 40UP - Big Bang
@@ -134,12 +136,14 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Internationale vrouwendag
 - JOB Dutchtuber & Billy The Kit
 - JOY
+- JP Harris
 - Jett Rebel
 - KELLAR ALL NIGHT
 - Kensington
 - Kim Wilde
 - Kraak & Smaak
 - Kyle Gordon
+- Last Hounds
 - Level 42
 - Morrissey
 - Mula
@@ -199,7 +203,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - TRAITRS + Cold Union
 - Yves Berendse
 
-## uitagendautrecht.nl (11)
+## uitagendautrecht.nl (12)
 
 - 40UP Big Bang
 - Back To The Disco met Gerard Ekdom
@@ -210,10 +214,11 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Hush
 - Park 6
 - Pop-O-Matic: Kerstspecial
+- SUPERSTRINGS & FRIENDS
 - VroegZat
 - Y2Kerst
 
-## iamsterdam.com (409)
+## iamsterdam.com (411)
 
 - 10! WIE NIET WEG IS, IS GEZIEN! 10 jaar Smartlappen Karaoke in Paradiso!
 - 3OH!3
@@ -261,6 +266,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Blendsworld
 - Blind Channel
 - Bloom & Huda – Pulsor: Phase One – A Deep Listening Session
+- Bon Entendeur
 - Boombox
 - Brainstory
 - Breathe.
@@ -596,6 +602,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Vessbroz presents: NOWRUZ – A New Beginning
 - Vikkstar
 - Vive La Fête
+- VroegZat
 - Wage War
 - Wanda
 - WaveCave
@@ -639,7 +646,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Jacob Banks
 - Jesse Welles
 - Jordan Rakei
-- Klangphonics
+- Klangphonics (verplaatst)
 - Level 42
 - Naïka
 - Nessa Barrett
@@ -654,7 +661,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Ziggy Alberts
 - sor
 
-## paard.nl (112)
+## paard.nl (114)
 
 - 40UP
 - 80S VERANTWOORD
@@ -681,6 +688,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - ERWIN NYHOFF & THE PRODIGAL SONS
 - EXTINCE
 - FATOUMATA DIAWARA
+- FIESTA MACUMBA 16/1
 - GIRLS OF THE INTERNET
 - GRIMNER, WAYLANDER & VANSIND
 - GROTE KOMEET
@@ -699,6 +707,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - JOHN ILLSLEY [CANCELLED]
 - JOSHUA RADIN
 - JUNGLE BY NIGHT
+- KENNEN JULLIE DEZE NOG? 27/2
 - KENSINGTON
 - KENSINGTON SUCCESOPTIE
 - KIM CHURCHILL
@@ -788,7 +797,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - VROEGZAT
 - WORLD OF DANCE NETHERLANDS - REGIONAL QUALIFIER 2
 
-## patronaat.nl (37)
+## patronaat.nl (40)
 
 - Any Given Day
 - As Everything Unfolds
@@ -824,6 +833,9 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Sivert Høyem + support
 - State Power + Ker Ker
 - StonerGrungeFest met 22AD, Baardvader, Sustain
+- Sunday Sessions Memories of Earth & Fire
+- Sunday Sessions The Billy Joel Experience
+- Sunday sessions Supertribute
 - The Tool Experience (previously The Perfect Tool)
 - Turmion Kätilöt + STAM1NA
 - Wolfheart + In Mourning + Horizon Ignited
@@ -842,7 +854,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Voorleesroute
 - Wim Naus en Lottie Boermans
 
-## doornroosje.nl (37)
+## doornroosje.nl (38)
 
 - 40UP
 - Bertolf
@@ -877,13 +889,15 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Striptopia
 - Terug in de Tijd
 - The Blend
+- Via Electronica
 - VroegZat
 - Wende
 - X-Factor Hardcore Classics
 - ’t Hollandse Roosje
 
-## debosuil.nl (5)
+## debosuil.nl (6)
 
+- KLONE
 - Keycult
 - Let’s Mingle & Dance
 - Oud & Nieuw 2026
@@ -915,16 +929,26 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Toneelvereniging ’t Abele Spel
 - WensMuziek
 
-## maaspoort.nl (6)
+## munttheater.nl (8)
+
+- Achter de schermen van het Munttheater: Theatrale Familierondleiding
+- Iris Feijen: Pilates op de Planken
+- LVO weert: Muziekgala
+- Rogstaekers Boonte Aovendj
+- Rogstaekers Boonte Femiliê Middig
+- Stichting Rogstad: Code Napoleon
+- Zegevieren met Manieren: Jan Jaap van Weering
+- the Ray-Stabbing Singers: Draadloos
+
+## maaspoort.nl (5)
 
 - Kunstbende Limburg Voorronde: Kunstbende Limburg
 - Multi-ontmoeting ‘Zorg voor Elkaar’: Stichting Noemidia en Stichting Wachm
-- Open Repetitie | Hin und Her: Eva Custers
 - S.O.B. Seniorenzitting Jocus: Stichting S.O.B. Venlo en Jocus
 - The Living Room Workshops: By House of Vineyard + House of Confetti
 - Travel Through Time: Moord in Maaspoort
 
-## plt.nl (9)
+## plt.nl (8)
 
 - Bachs Weihnachtsoratorium: Heerlense Oratoriumvereniging
 - De Paul achter McCartney
@@ -934,7 +958,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Het StreekTheater: Pension Siestermans
 - Internationale Vrouwendag Limburg 2027
 - Knipa meets Ploum
-- Vasteloavendskonzeët: Kerkraads Symfonie i.s.m. PLT & Kirchöatsjer Vasteloavends Verain
 
 ## theaterroermond.nl (8)
 
@@ -1154,79 +1177,14 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Class of 2027
 - Omroep EKKO: YOSHI
 
-## dynamo-eindhoven.nl (5)
+## dynamo-eindhoven.nl (6)
 
 - BIOTOOP
 - HARMONIUM
 - HOME GROWN SESSIONS #33
 - ON THE BLOCK
 - Own The Spot: Indoor Edition
-
-## visitgroningen.nl (63)
-
-- 3JS – 20 jaar 3JS
-- ABBA The Music – From Waterloo to Dancing Queen
-- ArtOranje 2027
-- Autosalon van het Noorden 2027
-- Carmina Burana
-- Charly Luske - The Story of George Michael
-- Christel de Laat - Kende da!? (UITVERKOCHT)
-- Cliff & The Shadows Tributeband
-- Country Time!
-- Daddy Cool turns 50
-- Darkride - 75-jarig jubileum van de Efteling
-- De Bevers – De Bevers zijn er bijna!
-- De Circusbroers
-- De Groninger Ondernemersavond
-- De Grote Dino Show
-- De Kleine Prins
-- Dirk Scheele - Winterpret
-- Donar Groningen –  Okapi Aalst 2027
-- Donar Groningen – CB Liege 2027
-- Donar Groningen – Coretec Oostende 2027
-- Donar Groningen – HKK Zrinjski 1992 2027
-- Donar Groningen – House of Talents Spurs Kortrijk 2027
-- Donar Groningen – Spartak Pleven 2027
-- Donar Groningen – Windrose Giants Antwerp 2027
-- Donna's Hot Stuff
-- Efteling vertelt... Baron 1898
-- Esther van der Voort - Mama is Boos
-- Eye of Melian - Forest of Forgetting
-- FEM.Event 2027
-- Girls on Fire 3
-- Hollandse Toppers
-- Ilse DeLange
-- Indicator 2027
-- Jay Francis - Tunnelvisie
-- Johnny de Mol - Goed dat jij bestaat!
-- Judas Priest
-- Juf Roos gaat op vakantie
-- Laat me
-- Marco Schuitmaker - Recht uit het hart
-- Martiniplaza Connect
-- Master of film music - Ennio Morricone
-- Matthijn Buwalda - De rest mag je hebben
-- Mees Kees - De Husselrace
-- Motel Westcoast 20 Years!
-- Nienke Plas – Appeltje Eitje
-- Oliver en het avontuur van de straatkinderen
-- Paraview 2027
-- Pink Floyd Project - 50 years of Animals & In The Flesh 1977
-- Rock Sympho Show – Time Machine 2027
-- Route du Soleil
-- SDM EINDSHOWS 2026
-- Stoffenspektakel 2027
-- TAFKAL - MOST WANTED (2027)
-- TROUWAMBTENAAR JEROEN SMITS - VAN STRAAT NAAR TOGA
-- Take It To The Limit - A celebration of the Eagles
-- The Best of Simon & Garfunkel
-- The NextStreetboys
-- Tineke Schouten – Femme Vitaal
-- Titanique
-- Titus & Fien De Revue - Vooruit, nog één keertje dan
-- Van der Laan & Woe – Dinsdagmiddag
-- Vlieg Met Me Mee
-- ‘Maris, Wat Eten We Vandaag’  - Mariska Bauer
+- SOLUNAR INVITES SUNTRIP RECORDS
 
 ## visitmaastricht.com (4)
 

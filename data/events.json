@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T00:27:47.220Z",
+ "generatedAt": "2026-12-16T15:27:09.177Z",
  "events": [
   {
    "id": "719b1a2071ea43df",
@@ -182,35 +182,6 @@
      "name": "musisenstadstheater.nl",
      "sourceId": "musis-9952",
      "url": "https://www.musisenstadstheater.nl/nl/agenda/horizon-quartet-lunchconcert-music-beyond-the-borders/9952"
-    }
-   ],
-   "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-16"
-  },
-  {
-   "id": "2eb307f20475de4e",
-   "title": "Open Repetitie | Hin und Her: Eva Custers",
-   "artists": [
-    {
-     "name": "Open Repetitie | Hin und Her"
-    }
-   ],
-   "venueId": "maaspoort",
-   "venueName": "Maaspoort",
-   "city": "Venlo",
-   "country": "NL",
-   "start": "2026-12-16T14:00:00+01:00",
-   "hasTime": true,
-   "status": "gepland",
-   "category": "overig",
-   "genre": "Toneel",
-   "categoryGuess": true,
-   "ticketUrl": "https://www.maaspoort.nl/programma/open-repetitie-hin-und-her-eva-custers/16-12-2026-14-00/",
-   "sources": [
-    {
-     "name": "maaspoort.nl",
-     "sourceId": "https://www.maaspoort.nl/programma/open-repetitie-hin-und-her-eva-custers/16-12-2026-14-00/",
-     "url": "https://www.maaspoort.nl/programma/open-repetitie-hin-und-her-eva-custers/16-12-2026-14-00/"
     }
    ],
    "firstSeen": "2026-11-26",
@@ -841,7 +812,39 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "4f23d3f8415eb652",
+   "title": "Jan van Duikeren & Marcel Veenendaal",
+   "artists": [
+    {
+     "name": "Jan van Duikeren & Marcel Veenendaal"
+    }
+   ],
+   "venueId": "tivolivredenburg",
+   "venueName": "TivoliVredenburg",
+   "city": "Utrecht",
+   "country": "NL",
+   "start": "2026-12-16T20:15:00+01:00",
+   "hasTime": true,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Concert",
+   "musicGenres": [
+    "Jazz, soul & blues"
+   ],
+   "ticketUrl": "https://www.uitagendautrecht.nl/evenement/150554/jan-van-duikeren-marcel-veenendaal",
+   "imageUrl": "https://assets.plaece.nl/thumb/POsu-XgegECNLYtwS24nAg3gyWFi8-MyU1hSo6s70LM/resizing_type:fit/width:650/height:366/gravity:sm/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL29kcC11YmFzZS9pbWFnZS9qYW4tbWFyY2VsXzY4MTg2OTg5NC53ZWJw.webp",
+   "sources": [
+    {
+     "name": "uitagendautrecht.nl",
+     "sourceId": "150554",
+     "url": "https://www.uitagendautrecht.nl/evenement/150554/jan-van-duikeren-marcel-veenendaal"
+    }
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "d73ee1b161f6fbc3",
@@ -1004,10 +1007,10 @@
    "country": "NL",
    "start": "2026-12-16T20:30:00+01:00",
    "hasTime": true,
-   "status": "gepland",
+   "status": "uitverkocht",
    "category": "overig",
    "genre": "Toneel",
-   "ticketUrl": "https://tickets.delamar.nl/nl/buyingflow/tickets/57459/119351/",
+   "ticketUrl": "https://delamar.nl/voorstellingen/lift/",
    "sources": [
     {
      "name": "delamar.nl",
@@ -1110,6 +1113,35 @@
     }
    ],
    "firstSeen": "2026-11-26",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "f6ce550fdd5a9fa3",
+   "title": "Popquiz",
+   "artists": [
+    {
+     "name": "Popquiz"
+    }
+   ],
+   "venueId": "tivolivredenburg",
+   "venueName": "TivoliVredenburg",
+   "city": "Utrecht",
+   "country": "NL",
+   "start": "2026-12-16T20:45:00+01:00",
+   "hasTime": true,
+   "status": "gepland",
+   "category": "overig",
+   "genre": "Beurs",
+   "ticketUrl": "https://www.uitagendautrecht.nl/evenement/88921/popquiz",
+   "imageUrl": "https://assets.plaece.nl/thumb/0yXJ6plgMO1Z9l4h_XrpGW7YH42xhoJt-jJPT6PP4ss/resizing_type:fit/width:650/height:366/gravity:sm/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL29kcC11YmFzZS9pbWFnZS9jb3Zlci0yLTcwMHg0NTUtMV8yOTE1NjkzMDUwLnBuZw.png",
+   "sources": [
+    {
+     "name": "uitagendautrecht.nl",
+     "sourceId": "88921",
+     "url": "https://www.uitagendautrecht.nl/evenement/88921/popquiz"
+    }
+   ],
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -2115,13 +2147,13 @@
    "title": "Def",
    "artists": [
     {
-     "name": "Support"
+     "name": "Johnny Gruter"
     },
     {
      "name": "Def"
     },
     {
-     "name": "Support"
+     "name": "Johnny Gruter"
     }
    ],
    "venueId": "muziekgieterij",
@@ -3653,6 +3685,9 @@
    "artists": [
     {
      "name": "Thijs Boontjes"
+    },
+    {
+     "name": "The Sunset Society"
     }
    ],
    "venueId": "doornroosje",
@@ -3899,6 +3934,34 @@
     }
    ],
    "firstSeen": "2026-11-25",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "62d774aa012b6afc",
+   "title": "TrapLab Radio",
+   "artists": [
+    {
+     "name": "TrapLab Radio"
+    }
+   ],
+   "venueId": "grenswerk",
+   "venueName": "Grenswerk",
+   "city": "Venlo",
+   "country": "NL",
+   "start": "2026-12-18T17:00:00+01:00",
+   "hasTime": true,
+   "status": "gepland",
+   "category": "overig",
+   "genre": "Overig",
+   "ticketUrl": "https://www.grenswerk.nl/agenda/traplab-radio-10/",
+   "sources": [
+    {
+     "name": "grenswerk.nl",
+     "sourceId": "https://www.grenswerk.nl/agenda/traplab-radio-10/",
+     "url": "https://www.grenswerk.nl/agenda/traplab-radio-10/"
+    }
+   ],
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -4752,6 +4815,38 @@
    "lastSeen": "2026-12-16"
   },
   {
+   "id": "cd715d43293ed51e",
+   "title": "AVROTROS Kerstconcert: Mozarts Krönungsmesse",
+   "artists": [
+    {
+     "name": "AVROTROS Kerstconcert"
+    }
+   ],
+   "venueId": "tivolivredenburg",
+   "venueName": "TivoliVredenburg",
+   "city": "Utrecht",
+   "country": "NL",
+   "start": "2026-12-18T20:15:00+01:00",
+   "hasTime": true,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Klassiek",
+   "musicGenres": [
+    "Klassiek"
+   ],
+   "ticketUrl": "https://www.uitagendautrecht.nl/evenement/150560/avrotros-kerstconcert-mozarts-kronungsmesse",
+   "imageUrl": "https://assets.plaece.nl/thumb/BOEEYr5uNP_tXIDp6dNaZa5UlIOwtYmw7wP-AYMEvL8/resizing_type:fit/width:650/height:366/gravity:sm/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL29kcC11YmFzZS9pbWFnZS9rcm9udW5nc21lc3NlXzI4NjM2MDYwOTQud2VicA.webp",
+   "sources": [
+    {
+     "name": "uitagendautrecht.nl",
+     "sourceId": "150560",
+     "url": "https://www.uitagendautrecht.nl/evenement/150560/avrotros-kerstconcert-mozarts-kronungsmesse"
+    }
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16"
+  },
+  {
    "id": "e872d567d919245f",
    "title": "Guido Weijers",
    "artists": [
@@ -4866,7 +4961,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "34f3ea7b435899b8",
@@ -7108,7 +7203,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "fce1880a6ec80a80",
@@ -9508,6 +9603,38 @@
    "lastSeen": "2026-12-16"
   },
   {
+   "id": "5e103e628dbf2c52",
+   "title": "Kerstmatinee Mahler 6",
+   "artists": [
+    {
+     "name": "Kerstmatinee Mahler 6"
+    }
+   ],
+   "venueId": "tivolivredenburg",
+   "venueName": "TivoliVredenburg",
+   "city": "Utrecht",
+   "country": "NL",
+   "start": "2026-12-20T14:15:00+01:00",
+   "hasTime": true,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Klassiek",
+   "musicGenres": [
+    "Klassiek"
+   ],
+   "ticketUrl": "https://www.uitagendautrecht.nl/evenement/150568/kerstmatinee-mahler-6",
+   "imageUrl": "https://assets.plaece.nl/thumb/3YPFpTvqfPhlAsRI0rheJDsQ88gkADurku5-KQZ4Aj8/resizing_type:fit/width:650/height:366/gravity:sm/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL29kcC11YmFzZS9pbWFnZS9waGlvbl8yMzk2MzgzNjM1LndlYnA.webp",
+   "sources": [
+    {
+     "name": "uitagendautrecht.nl",
+     "sourceId": "150568",
+     "url": "https://www.uitagendautrecht.nl/evenement/150568/kerstmatinee-mahler-6"
+    }
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16"
+  },
+  {
    "id": "917a07ff65e3ed89",
    "title": "Christmas Sing-a-Long (8+)",
    "artists": [
@@ -9885,6 +10012,39 @@
     }
    ],
    "firstSeen": "2026-11-26",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "824610887131f8e2",
+   "title": "Yuri Honing Acoustic Quartet",
+   "artists": [
+    {
+     "name": "Yuri Honing Acoustic Quartet"
+    }
+   ],
+   "venueId": "tivolivredenburg",
+   "venueName": "TivoliVredenburg",
+   "city": "Utrecht",
+   "country": "NL",
+   "start": "2026-12-20T15:00:00+01:00",
+   "hasTime": true,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Concert",
+   "musicGenres": [
+    "Jazz, soul & blues",
+    "Folk & singer-songwriter"
+   ],
+   "ticketUrl": "https://www.uitagendautrecht.nl/evenement/101988/yuri-honing-acoustic-quartet",
+   "imageUrl": "https://assets.plaece.nl/thumb/iO8X909-7DYuOg4IzT_iS7e6mmLaMI-mYbEHV0pnJ9w/resizing_type:fit/width:650/height:366/gravity:sm/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL29kcC11YmFzZS9pbWFnZS95dXJpLWhvbmluZ185NDEzMDg3NzQud2VicA.webp",
+   "sources": [
+    {
+     "name": "uitagendautrecht.nl",
+     "sourceId": "101988",
+     "url": "https://www.uitagendautrecht.nl/evenement/101988/yuri-honing-acoustic-quartet"
+    }
+   ],
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -10571,6 +10731,35 @@
    "lastSeen": "2026-12-16"
   },
   {
+   "id": "2191b5f9b9d6132e",
+   "title": "Winter aan de Maas",
+   "artists": [
+    {
+     "name": "Winter aan de Maas"
+    }
+   ],
+   "venueId": "maassilo",
+   "venueName": "Maassilo",
+   "city": "Rotterdam",
+   "country": "NL",
+   "start": "2026-12-21T11:00:00+01:00",
+   "hasTime": true,
+   "status": "gepland",
+   "category": "overig",
+   "genre": "Beurs",
+   "ticketUrl": "https://www.uitagendarotterdam.nl/agenda/winter-aan-de-maas/",
+   "imageUrl": "https://www.uitagendarotterdam.nl/images/productions/211300/coverart_01__1_.png",
+   "sources": [
+    {
+     "name": "uitagendarotterdam.nl",
+     "sourceId": "211301",
+     "url": "https://www.uitagendarotterdam.nl/agenda/winter-aan-de-maas/"
+    }
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16"
+  },
+  {
    "id": "99ea926501f6a979",
    "title": "40e Wereldkerstcircus",
    "artists": [
@@ -10802,7 +10991,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "7fbd5a7e52a2012e",
@@ -10944,7 +11133,7 @@
     }
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "35ac7d5f3b9ad41f",
@@ -11666,7 +11855,7 @@
    "country": "NL",
    "start": "2026-12-22T13:00:00+01:00",
    "hasTime": true,
-   "status": "gepland",
+   "status": "uitverkocht",
    "category": "muziek",
    "genre": "Concert",
    "ticketUrl": "https://www.013.nl/programma/164432/013-backstage-tours",
@@ -13023,7 +13212,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "5e476590c1c77be4",
@@ -13225,7 +13414,7 @@
     }
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "9f815456b0fb0922",
@@ -13756,37 +13945,6 @@
    "lastSeen": "2026-12-16"
   },
   {
-   "id": "abbd486e7d0145fc",
-   "title": "Amr Diab",
-   "artists": [
-    {
-     "name": "Amr Diab"
-    }
-   ],
-   "venueId": "arena-oberhausen",
-   "venueName": "Rudolf Weber-Arena",
-   "city": "Oberhausen",
-   "country": "DE",
-   "start": "2026-12-23T20:30:00+01:00",
-   "hasTime": true,
-   "status": "gepland",
-   "category": "muziek",
-   "genre": "Concert",
-   "musicGenres": [
-    "Pop"
-   ],
-   "ticketUrl": "https://www.rudolf-weber-arena.de/arena_events/amr-diab-2026/?eventdate=780",
-   "sources": [
-    {
-     "name": "rudolf-weber-arena.de",
-     "sourceId": "780",
-     "url": "https://www.rudolf-weber-arena.de/arena_events/amr-diab-2026/?eventdate=780"
-    }
-   ],
-   "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-16"
-  },
-  {
    "id": "8af5104fc01ad750",
    "title": "Dennis van Aarssen Kerstshow",
    "artists": [
@@ -13870,6 +14028,37 @@
     }
    ],
    "firstSeen": "2026-11-26",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "abbd486e7d0145fc",
+   "title": "Amr Diab",
+   "artists": [
+    {
+     "name": "Amr Diab"
+    }
+   ],
+   "venueId": "arena-oberhausen",
+   "venueName": "Rudolf Weber-Arena",
+   "city": "Oberhausen",
+   "country": "DE",
+   "start": "2026-12-23T21:00:00+01:00",
+   "hasTime": true,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Concert",
+   "musicGenres": [
+    "Pop"
+   ],
+   "ticketUrl": "https://www.rudolf-weber-arena.de/arena_events/amr-diab-2026/?eventdate=780",
+   "sources": [
+    {
+     "name": "rudolf-weber-arena.de",
+     "sourceId": "780",
+     "url": "https://www.rudolf-weber-arena.de/arena_events/amr-diab-2026/?eventdate=780"
+    }
+   ],
+   "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-16"
   },
   {
@@ -14915,7 +15104,7 @@
    "venueName": "Garage Noord",
    "city": "Amsterdam",
    "country": "NL",
-   "start": "2026-12-25T23:30:00+01:00",
+   "start": "2026-12-25T23:00:00+01:00",
    "hasTime": true,
    "status": "gepland",
    "category": "muziek",
@@ -16854,7 +17043,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "e8970f036aa9a161",
@@ -18042,7 +18231,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "587da5001a6832da",
@@ -19374,6 +19563,43 @@
     }
    ],
    "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "25a6b938923de2b7",
+   "title": "SUPERSTRINGS & FRIENDS",
+   "artists": [
+    {
+     "name": "SUPERSTRINGS"
+    }
+   ],
+   "venueId": "tivolivredenburg",
+   "venueName": "TivoliVredenburg",
+   "city": "Utrecht",
+   "country": "NL",
+   "start": "2026-12-29T19:00:00+01:00",
+   "hasTime": true,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Concert",
+   "musicGenres": [
+    "Dance & DJ",
+    "Pop"
+   ],
+   "danceStyles": [
+    "Trance",
+    "House"
+   ],
+   "ticketUrl": "https://www.uitagendautrecht.nl/evenement/150622/superstrings-friends",
+   "imageUrl": "https://assets.plaece.nl/thumb/bgdxg7npCuMdK7QJuWrkKa58Wp19nPBLuZELLaTI-4M/resizing_type:fit/width:650/height:366/gravity:sm/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL29kcC11YmFzZS9pbWFnZS9zdXBlcnN0cmluZ3NfMTk1MjI5ODMyNC53ZWJw.webp",
+   "sources": [
+    {
+     "name": "uitagendautrecht.nl",
+     "sourceId": "150622",
+     "url": "https://www.uitagendautrecht.nl/evenement/150622/superstrings-friends"
+    }
+   ],
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -22054,7 +22280,7 @@
    "venueName": "Garage Noord",
    "city": "Amsterdam",
    "country": "NL",
-   "start": "2027-01-01T03:00:00+01:00",
+   "start": "2027-01-01T02:00:00+01:00",
    "hasTime": true,
    "status": "gepland",
    "category": "muziek",
@@ -24574,6 +24800,7 @@
    "category": "muziek",
    "genre": "Concert",
    "ticketUrl": "https://www.koeln.de/event/eiskoenigin-1-2-musik-show-auf-eis/",
+   "imageUrl": "https://www.koeln.de/wp-content/uploads/2026/05/eiskoenigin-02-copyright-highlight-concerts-1500x900-1.jpg",
    "sources": [
     {
      "name": "koeln.de (Palladium)",
@@ -24758,6 +24985,37 @@
    "lastSeen": "2026-12-16"
   },
   {
+   "id": "039dd0a6bc2e91be",
+   "title": "WORKSHOP: WELDING",
+   "artists": [
+    {
+     "name": "WORKSHOP: WELDING"
+    },
+    {
+     "name": "learn the basics of welding"
+    }
+   ],
+   "venueId": "dynamo-eindhoven",
+   "venueName": "Dynamo",
+   "city": "Eindhoven",
+   "country": "NL",
+   "start": "2027-01-06T12:00:00+01:00",
+   "hasTime": false,
+   "status": "gepland",
+   "category": "overig",
+   "genre": "Overig",
+   "ticketUrl": "https://www.dynamo-eindhoven.nl/evenement/workshop-welding-6-januari-2027/",
+   "sources": [
+    {
+     "name": "dynamo-eindhoven.nl",
+     "sourceId": "https://www.dynamo-eindhoven.nl/evenement/workshop-welding-6-januari-2027/|2027-01-06T12:00:00+01:00",
+     "url": "https://www.dynamo-eindhoven.nl/evenement/workshop-welding-6-januari-2027/"
+    }
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16"
+  },
+  {
    "id": "8b9ae0eb3941fada",
    "title": "Rogstaekers Boonte Femiliê Middig",
    "artists": [
@@ -24785,7 +25043,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "8fa1f4d50b502ef6",
@@ -25189,7 +25447,7 @@
    "country": "NL",
    "start": "2027-01-06T20:30:00+01:00",
    "hasTime": true,
-   "status": "uitverkocht",
+   "status": "gepland",
    "category": "overig",
    "genre": "Toneel",
    "ticketUrl": "https://www.uitagendarotterdam.nl/agenda/a-year-without-summer-florentina-holzinger/",
@@ -25288,6 +25546,35 @@
     }
    ],
    "firstSeen": "2026-11-27",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "d1c6bce5a0b3baaa",
+   "title": "Feeling Curious? 2027",
+   "artists": [
+    {
+     "name": "Feeling Curious?"
+    }
+   ],
+   "venueId": "theater-rotterdam",
+   "venueName": "Theater Rotterdam",
+   "city": "Rotterdam",
+   "country": "NL",
+   "start": "2027-01-07T00:00:00+01:00",
+   "hasTime": false,
+   "status": "gepland",
+   "category": "overig",
+   "genre": "Toneel",
+   "ticketUrl": "https://www.uitagendarotterdam.nl/agenda/feeling-curious-2027/",
+   "imageUrl": "https://www.uitagendarotterdam.nl/images/productions/216906/img75998_orig-cropped.jpg",
+   "sources": [
+    {
+     "name": "uitagendarotterdam.nl",
+     "sourceId": "216907",
+     "url": "https://www.uitagendarotterdam.nl/agenda/feeling-curious-2027/"
+    }
+   ],
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -25583,7 +25870,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "0d26fcf53315ca88",
@@ -25962,6 +26249,35 @@
     }
    ],
    "firstSeen": "2026-12-11",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "287742079310fea2",
+   "title": "Feeling Curious? 2027",
+   "artists": [
+    {
+     "name": "Feeling Curious?"
+    }
+   ],
+   "venueId": "theater-rotterdam",
+   "venueName": "Theater Rotterdam",
+   "city": "Rotterdam",
+   "country": "NL",
+   "start": "2027-01-08T00:00:00+01:00",
+   "hasTime": false,
+   "status": "gepland",
+   "category": "overig",
+   "genre": "Toneel",
+   "ticketUrl": "https://www.uitagendarotterdam.nl/agenda/feeling-curious-2027/",
+   "imageUrl": "https://www.uitagendarotterdam.nl/images/productions/216906/img75998_orig-cropped.jpg",
+   "sources": [
+    {
+     "name": "uitagendarotterdam.nl",
+     "sourceId": "216907",
+     "url": "https://www.uitagendarotterdam.nl/agenda/feeling-curious-2027/"
+    }
+   ],
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -26458,7 +26774,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "b53a3860b9d4d8a4",
@@ -27203,6 +27519,35 @@
    "lastSeen": "2026-12-16"
   },
   {
+   "id": "76dcb6a3046ceb83",
+   "title": "Feeling Curious? 2027",
+   "artists": [
+    {
+     "name": "Feeling Curious?"
+    }
+   ],
+   "venueId": "theater-rotterdam",
+   "venueName": "Theater Rotterdam",
+   "city": "Rotterdam",
+   "country": "NL",
+   "start": "2027-01-09T00:00:00+01:00",
+   "hasTime": false,
+   "status": "gepland",
+   "category": "overig",
+   "genre": "Toneel",
+   "ticketUrl": "https://www.uitagendarotterdam.nl/agenda/feeling-curious-2027/",
+   "imageUrl": "https://www.uitagendarotterdam.nl/images/productions/216906/img75998_orig-cropped.jpg",
+   "sources": [
+    {
+     "name": "uitagendarotterdam.nl",
+     "sourceId": "216907",
+     "url": "https://www.uitagendarotterdam.nl/agenda/feeling-curious-2027/"
+    }
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16"
+  },
+  {
    "id": "00e669c1116588b4-0700",
    "title": "Internationaal Indoor Concours Hippique Groningen 2027",
    "artists": [
@@ -27726,7 +28071,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "b6f51587c9498562",
@@ -27932,7 +28277,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "9001e73870e007fb",
@@ -29011,6 +29356,35 @@
    "lastSeen": "2026-12-16"
   },
   {
+   "id": "9fc961e2cd2bf7cd",
+   "title": "Feeling Curious? 2027",
+   "artists": [
+    {
+     "name": "Feeling Curious?"
+    }
+   ],
+   "venueId": "theater-rotterdam",
+   "venueName": "Theater Rotterdam",
+   "city": "Rotterdam",
+   "country": "NL",
+   "start": "2027-01-10T00:00:00+01:00",
+   "hasTime": false,
+   "status": "gepland",
+   "category": "overig",
+   "genre": "Toneel",
+   "ticketUrl": "https://www.uitagendarotterdam.nl/agenda/feeling-curious-2027/",
+   "imageUrl": "https://www.uitagendarotterdam.nl/images/productions/216906/img75998_orig-cropped.jpg",
+   "sources": [
+    {
+     "name": "uitagendarotterdam.nl",
+     "sourceId": "216907",
+     "url": "https://www.uitagendarotterdam.nl/agenda/feeling-curious-2027/"
+    }
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16"
+  },
+  {
    "id": "02675d44b5c83d25",
    "title": "Internationaal Indoor Concours Hippique Groningen 2027",
    "artists": [
@@ -29159,7 +29533,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "7d7ef8e19a63804e",
@@ -29428,7 +29802,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "0c66a9d9097252f9",
@@ -29622,10 +29996,10 @@
    "country": "NL",
    "start": "2027-01-10T14:30:00+01:00",
    "hasTime": true,
-   "status": "uitverkocht",
+   "status": "gepland",
    "category": "overig",
    "genre": "Comedy",
-   "ticketUrl": "https://delamar.nl/voorstellingen/we-zijn-toch-familie/",
+   "ticketUrl": "https://tickets.delamar.nl/nl/buyingflow/tickets/58340/120002/",
    "sources": [
     {
      "name": "delamar.nl",
@@ -30106,7 +30480,7 @@
     }
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "463561f74de5fb4f",
@@ -30226,6 +30600,35 @@
     }
    ],
    "firstSeen": "2026-11-25",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "b93098f516988330",
+   "title": "Feeling Curious? 2027",
+   "artists": [
+    {
+     "name": "Feeling Curious?"
+    }
+   ],
+   "venueId": "theater-rotterdam",
+   "venueName": "Theater Rotterdam",
+   "city": "Rotterdam",
+   "country": "NL",
+   "start": "2027-01-11T00:00:00+01:00",
+   "hasTime": false,
+   "status": "gepland",
+   "category": "overig",
+   "genre": "Toneel",
+   "ticketUrl": "https://www.uitagendarotterdam.nl/agenda/feeling-curious-2027/",
+   "imageUrl": "https://www.uitagendarotterdam.nl/images/productions/216906/img75998_orig-cropped.jpg",
+   "sources": [
+    {
+     "name": "uitagendarotterdam.nl",
+     "sourceId": "216907",
+     "url": "https://www.uitagendarotterdam.nl/agenda/feeling-curious-2027/"
+    }
+   ],
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -30488,6 +30891,35 @@
     }
    ],
    "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "25ece0a60ec5570b",
+   "title": "Feeling Curious? 2027",
+   "artists": [
+    {
+     "name": "Feeling Curious?"
+    }
+   ],
+   "venueId": "theater-rotterdam",
+   "venueName": "Theater Rotterdam",
+   "city": "Rotterdam",
+   "country": "NL",
+   "start": "2027-01-12T00:00:00+01:00",
+   "hasTime": false,
+   "status": "gepland",
+   "category": "overig",
+   "genre": "Toneel",
+   "ticketUrl": "https://www.uitagendarotterdam.nl/agenda/feeling-curious-2027/",
+   "imageUrl": "https://www.uitagendarotterdam.nl/images/productions/216906/img75998_orig-cropped.jpg",
+   "sources": [
+    {
+     "name": "uitagendarotterdam.nl",
+     "sourceId": "216907",
+     "url": "https://www.uitagendarotterdam.nl/agenda/feeling-curious-2027/"
+    }
+   ],
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -31095,6 +31527,35 @@
    "lastSeen": "2026-12-09"
   },
   {
+   "id": "30cf96df32b33ac7",
+   "title": "Feeling Curious? 2027",
+   "artists": [
+    {
+     "name": "Feeling Curious?"
+    }
+   ],
+   "venueId": "theater-rotterdam",
+   "venueName": "Theater Rotterdam",
+   "city": "Rotterdam",
+   "country": "NL",
+   "start": "2027-01-13T00:00:00+01:00",
+   "hasTime": false,
+   "status": "gepland",
+   "category": "overig",
+   "genre": "Toneel",
+   "ticketUrl": "https://www.uitagendarotterdam.nl/agenda/feeling-curious-2027/",
+   "imageUrl": "https://www.uitagendarotterdam.nl/images/productions/216906/img75998_orig-cropped.jpg",
+   "sources": [
+    {
+     "name": "uitagendarotterdam.nl",
+     "sourceId": "216907",
+     "url": "https://www.uitagendarotterdam.nl/agenda/feeling-curious-2027/"
+    }
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16"
+  },
+  {
    "id": "a93ee3906734badb",
    "title": "Bleech 9:3",
    "artists": [
@@ -31180,6 +31641,35 @@
     }
    ],
    "firstSeen": "2026-11-26",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "4ef2d61fbe618c9c",
+   "title": "Leer gebaren op muziek",
+   "artists": [
+    {
+     "name": "Leer gebaren op muziek"
+    }
+   ],
+   "venueId": "tivolivredenburg",
+   "venueName": "TivoliVredenburg",
+   "city": "Utrecht",
+   "country": "NL",
+   "start": "2027-01-13T14:00:00+01:00",
+   "hasTime": true,
+   "status": "gepland",
+   "category": "overig",
+   "genre": "Overig",
+   "ticketUrl": "https://www.uitagendautrecht.nl/evenement/142270/leer-gebaren-op-muziek",
+   "imageUrl": "https://assets.plaece.nl/thumb/v70BPLxzKp7zWqNzVNJmhyoLKI9pvfRCTv65kBASSGE/resizing_type:fit/width:650/height:366/gravity:sm/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL29kcC11YmFzZS9pbWFnZS9nZWJhcmVudGFhbF8xODQ2NjM4OTgyLmpwZw.jpg",
+   "sources": [
+    {
+     "name": "uitagendautrecht.nl",
+     "sourceId": "142270",
+     "url": "https://www.uitagendautrecht.nl/evenement/142270/leer-gebaren-op-muziek"
+    }
+   ],
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -31567,6 +32057,38 @@
    "lastSeen": "2026-12-16"
   },
   {
+   "id": "339e472b15f43240",
+   "title": "USConcert: Also Sprach Zarathustra",
+   "artists": [
+    {
+     "name": "USConcert"
+    }
+   ],
+   "venueId": "tivolivredenburg",
+   "venueName": "TivoliVredenburg",
+   "city": "Utrecht",
+   "country": "NL",
+   "start": "2027-01-13T20:00:00+01:00",
+   "hasTime": true,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Klassiek",
+   "musicGenres": [
+    "Klassiek"
+   ],
+   "ticketUrl": "https://www.uitagendautrecht.nl/evenement/150172/usconcert-also-sprach-zarathustra",
+   "imageUrl": "https://assets.plaece.nl/thumb/XgZR-X8jXJbWOPhNkKQQkZ4fke7i13HbE36xriLrVC8/resizing_type:fit/width:650/height:366/gravity:sm/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL29kcC11YmFzZS9pbWFnZS91c2NvbmNlcnRfMjAyOTcxMDA4My5qcGc.jpg",
+   "sources": [
+    {
+     "name": "uitagendautrecht.nl",
+     "sourceId": "150172",
+     "url": "https://www.uitagendautrecht.nl/evenement/150172/usconcert-also-sprach-zarathustra"
+    }
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16"
+  },
+  {
    "id": "7e406a5ddf271b38",
    "title": "Vlieg Met Me Mee: Met Simone Kleinsma en Brigitte Heitzer",
    "artists": [
@@ -31621,7 +32143,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "e4ebbab76f2cf287",
@@ -31650,6 +32172,38 @@
     }
    ],
    "firstSeen": "2026-11-26",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "e583822e717175c6",
+   "title": "Jef Neve",
+   "artists": [
+    {
+     "name": "Jef Neve"
+    }
+   ],
+   "venueId": "tivolivredenburg",
+   "venueName": "TivoliVredenburg",
+   "city": "Utrecht",
+   "country": "NL",
+   "start": "2027-01-13T20:30:00+01:00",
+   "hasTime": true,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Klassiek",
+   "musicGenres": [
+    "Klassiek"
+   ],
+   "ticketUrl": "https://www.uitagendautrecht.nl/evenement/150633/jef-neve",
+   "imageUrl": "https://assets.plaece.nl/thumb/p2ULzCaRNcb095Zn1Dd7r01LyfOO6FLsSgD__La0qAM/resizing_type:fit/width:650/height:366/gravity:sm/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL29kcC11YmFzZS9pbWFnZS9qZWYtbmV2ZV80MzAxOTM2NzQud2VicA.webp",
+   "sources": [
+    {
+     "name": "uitagendautrecht.nl",
+     "sourceId": "150633",
+     "url": "https://www.uitagendautrecht.nl/evenement/150633/jef-neve"
+    }
+   ],
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -31771,6 +32325,35 @@
     }
    ],
    "firstSeen": "2026-11-26",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "9c02fef3b0bd4a4c",
+   "title": "Feeling Curious? 2027",
+   "artists": [
+    {
+     "name": "Feeling Curious?"
+    }
+   ],
+   "venueId": "theater-rotterdam",
+   "venueName": "Theater Rotterdam",
+   "city": "Rotterdam",
+   "country": "NL",
+   "start": "2027-01-14T00:00:00+01:00",
+   "hasTime": false,
+   "status": "gepland",
+   "category": "overig",
+   "genre": "Toneel",
+   "ticketUrl": "https://www.uitagendarotterdam.nl/agenda/feeling-curious-2027/",
+   "imageUrl": "https://www.uitagendarotterdam.nl/images/productions/216906/img75998_orig-cropped.jpg",
+   "sources": [
+    {
+     "name": "uitagendarotterdam.nl",
+     "sourceId": "216907",
+     "url": "https://www.uitagendarotterdam.nl/agenda/feeling-curious-2027/"
+    }
+   ],
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -32003,6 +32586,9 @@
    "status": "gepland",
    "category": "muziek",
    "genre": "Concert",
+   "musicGenres": [
+    "Hiphop & R&B"
+   ],
    "ticketUrl": "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/qlas",
    "sources": [
     {
@@ -32012,10 +32598,7 @@
     }
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16",
-   "musicGenres": [
-    "Hiphop & R&B"
-   ]
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "46d495af4fbf0de7",
@@ -32515,7 +33098,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "15840ce3203d68a2",
@@ -32602,6 +33185,38 @@
     }
    ],
    "firstSeen": "2026-11-26",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "55f0f8056d8bc5f3",
+   "title": "Mama’s Broke",
+   "artists": [
+    {
+     "name": "Mama’s Broke"
+    }
+   ],
+   "venueId": "tivolivredenburg",
+   "venueName": "TivoliVredenburg",
+   "city": "Utrecht",
+   "country": "NL",
+   "start": "2027-01-14T20:30:00+01:00",
+   "hasTime": true,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Concert",
+   "musicGenres": [
+    "Folk & singer-songwriter"
+   ],
+   "ticketUrl": "https://www.uitagendautrecht.nl/evenement/150634/mama-s-broke",
+   "imageUrl": "https://assets.plaece.nl/thumb/oXMfoOgHuCsdZ6fqCttOFw935rIWYXYFrojqlQ2cAgo/resizing_type:fit/width:650/height:366/gravity:sm/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL29kcC11YmFzZS9pbWFnZS9tYW1hcy1icm9rZV8xMDQ5ODc0Nzk4LmpwZw.jpg",
+   "sources": [
+    {
+     "name": "uitagendautrecht.nl",
+     "sourceId": "150634",
+     "url": "https://www.uitagendautrecht.nl/evenement/150634/mama-s-broke"
+    }
+   ],
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -32778,6 +33393,35 @@
     }
    ],
    "firstSeen": "2026-12-11",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "5794346e42ebc030",
+   "title": "Feeling Curious? 2027",
+   "artists": [
+    {
+     "name": "Feeling Curious?"
+    }
+   ],
+   "venueId": "theater-rotterdam",
+   "venueName": "Theater Rotterdam",
+   "city": "Rotterdam",
+   "country": "NL",
+   "start": "2027-01-15T00:00:00+01:00",
+   "hasTime": false,
+   "status": "gepland",
+   "category": "overig",
+   "genre": "Toneel",
+   "ticketUrl": "https://www.uitagendarotterdam.nl/agenda/feeling-curious-2027/",
+   "imageUrl": "https://www.uitagendarotterdam.nl/images/productions/216906/img75998_orig-cropped.jpg",
+   "sources": [
+    {
+     "name": "uitagendarotterdam.nl",
+     "sourceId": "216907",
+     "url": "https://www.uitagendarotterdam.nl/agenda/feeling-curious-2027/"
+    }
+   ],
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -33938,7 +34582,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "26734e1700fd19f2",
@@ -34498,6 +35142,10 @@
    "musicGenres": [
     "Dance & DJ"
    ],
+   "danceStyles": [
+    "Drum & bass",
+    "Techno"
+   ],
    "ticketUrl": "https://garagenoord.weticket.io/sub-basics-sub-basics-lara-renner",
    "sources": [
     {
@@ -34507,11 +35155,36 @@
     }
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
-   "danceStyles": [
-    "Drum & bass",
-    "Techno"
-   ]
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "257d55aa387d8dc4",
+   "title": "Feeling Curious? 2027",
+   "artists": [
+    {
+     "name": "Feeling Curious?"
+    }
+   ],
+   "venueId": "theater-rotterdam",
+   "venueName": "Theater Rotterdam",
+   "city": "Rotterdam",
+   "country": "NL",
+   "start": "2027-01-16T00:00:00+01:00",
+   "hasTime": false,
+   "status": "gepland",
+   "category": "overig",
+   "genre": "Toneel",
+   "ticketUrl": "https://www.uitagendarotterdam.nl/agenda/feeling-curious-2027/",
+   "imageUrl": "https://www.uitagendarotterdam.nl/images/productions/216906/img75998_orig-cropped.jpg",
+   "sources": [
+    {
+     "name": "uitagendarotterdam.nl",
+     "sourceId": "216907",
+     "url": "https://www.uitagendarotterdam.nl/agenda/feeling-curious-2027/"
+    }
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "a06f9e246c7c5d57",
@@ -35960,7 +36633,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "8e24d49596950e47",
@@ -36235,6 +36908,35 @@
     }
    ],
    "firstSeen": "2026-11-25",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "8b83ee070d1f6d2a",
+   "title": "FIESTA MACUMBA 16/1",
+   "artists": [
+    {
+     "name": "FIESTA MACUMBA 16/1"
+    }
+   ],
+   "venueId": "paard",
+   "venueName": "Paard",
+   "city": "Den Haag",
+   "country": "NL",
+   "start": "2027-01-16T22:30:00+01:00",
+   "hasTime": true,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Concert",
+   "ticketUrl": "https://www.paard.nl/en/tickets/151182",
+   "imageUrl": "https://www.paard.nl/wp-content/uploads/2026/12/20270116_Fiesta_Macumba_Paard_FB-Event_1920x1005.jpg",
+   "sources": [
+    {
+     "name": "paard.nl",
+     "sourceId": "https://www.paard.nl/en/event/fiesta-macumba-16-1/",
+     "url": "https://www.paard.nl/en/event/fiesta-macumba-16-1/"
+    }
+   ],
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -37060,7 +37762,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "0ddb0616eea8ed59",
@@ -39293,7 +39995,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "a463db5853d31235",
@@ -39436,8 +40138,8 @@
    "sources": [
     {
      "name": "hedon-zwolle.nl",
-     "sourceId": "32919",
-     "url": "https://www.hedon-zwolle.nl/voorstelling/32919/the-black-atlantic"
+     "sourceId": "33171",
+     "url": "https://www.hedon-zwolle.nl/voorstelling/33171/the-black-atlantic"
     }
    ],
    "firstSeen": "2026-11-26",
@@ -40545,7 +41247,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "d1b3ef8a67436d35",
@@ -42226,7 +42928,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "e6d028b28b4d909e",
@@ -44451,7 +45153,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "29939685ad7c111e",
@@ -45373,6 +46075,37 @@
    "lastSeen": "2026-12-16"
   },
   {
+   "id": "91fcb493c1421021",
+   "title": "Velvet's Muziek Café: BARTEK",
+   "artists": [
+    {
+     "name": "Velvet's Muziek Café"
+    }
+   ],
+   "venueId": "mezz",
+   "venueName": "Mezz",
+   "city": "Breda",
+   "country": "NL",
+   "start": "2027-01-24T12:00:00+01:00",
+   "hasTime": false,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Concert",
+   "musicGenres": [
+    "Rock"
+   ],
+   "ticketUrl": "https://www.mezz.nl/event/bartek/26672",
+   "sources": [
+    {
+     "name": "mezz.nl",
+     "sourceId": "26672",
+     "url": "https://www.mezz.nl/programma/bartek/"
+    }
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16"
+  },
+  {
    "id": "d244a46c7001cfa4-1330",
    "title": "Wonderland Collectief | Makiko Ito: Koro Koro 0,5+",
    "artists": [
@@ -45726,7 +46459,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "ca73927769a66c9a",
@@ -48358,7 +49091,39 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "abab8a2364b39fcd",
+   "title": "Swedish Chamber Orchestra & Martin Fröst",
+   "artists": [
+    {
+     "name": "Swedish Chamber Orchestra & Martin Fröst"
+    }
+   ],
+   "venueId": "tivolivredenburg",
+   "venueName": "TivoliVredenburg",
+   "city": "Utrecht",
+   "country": "NL",
+   "start": "2027-01-27T20:15:00+01:00",
+   "hasTime": true,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Klassiek",
+   "musicGenres": [
+    "Klassiek"
+   ],
+   "ticketUrl": "https://www.uitagendautrecht.nl/evenement/150678/swedish-chamber-orchestra-martin-frost",
+   "imageUrl": "https://assets.plaece.nl/thumb/yeo0pVKOQwmpjJ95LZJuySwuWKA3cipOyYhFs9tzdhI/resizing_type:fit/width:650/height:366/gravity:sm/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL29kcC11YmFzZS9pbWFnZS9tYXJ0aW4tZnJvc3RfMTU0MjgyMjM5OC53ZWJw.webp",
+   "sources": [
+    {
+     "name": "uitagendautrecht.nl",
+     "sourceId": "150678",
+     "url": "https://www.uitagendautrecht.nl/evenement/150678/swedish-chamber-orchestra-martin-frost"
+    }
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "9e02cd30931c0f31",
@@ -49185,6 +49950,38 @@
    "lastSeen": "2026-12-16"
   },
   {
+   "id": "e48e6e27d9c75a07",
+   "title": "Nederlands Vioolconcours",
+   "artists": [
+    {
+     "name": "Nederlands Vioolconcours"
+    }
+   ],
+   "venueId": "tivolivredenburg",
+   "venueName": "TivoliVredenburg",
+   "city": "Utrecht",
+   "country": "NL",
+   "start": "2027-01-28T20:00:00+01:00",
+   "hasTime": true,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Klassiek",
+   "musicGenres": [
+    "Klassiek"
+   ],
+   "ticketUrl": "https://www.uitagendautrecht.nl/evenement/150679/nederlands-vioolconcours",
+   "imageUrl": "https://assets.plaece.nl/thumb/rq3byPYLDCtltecxtSqo7E1BKRTq212DcBjYmmHJrwI/resizing_type:fit/width:650/height:366/gravity:sm/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL29kcC11YmFzZS9pbWFnZS92aW9vbGNvbmNvdXJzXzI3MDM3NTgwODQud2VicA.webp",
+   "sources": [
+    {
+     "name": "uitagendautrecht.nl",
+     "sourceId": "150679",
+     "url": "https://www.uitagendautrecht.nl/evenement/150679/nederlands-vioolconcours"
+    }
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16"
+  },
+  {
    "id": "cac9d06c467cd323",
    "title": "Novastar",
    "artists": [
@@ -49273,8 +50070,8 @@
    "lastSeen": "2026-12-16"
   },
   {
-   "id": "2d678a8b168785a8",
-   "title": "Vasteloavendskonzeët: Kerkraads Symfonie i.s.m. PLT & Kirchöatsjer Vasteloavends Verain",
+   "id": "52280f7d5d34b925",
+   "title": "Vasteloavendskonzeët: Kerkraads Symfonie Orkest, Floor Bosman, Femke Philippens",
    "artists": [
     {
      "name": "Vasteloavendskonzeët"
@@ -49287,9 +50084,11 @@
    "start": "2027-01-28T20:11:00+01:00",
    "hasTime": true,
    "status": "gepland",
-   "category": "overig",
-   "genre": "Toneel",
-   "categoryGuess": true,
+   "category": "muziek",
+   "genre": "Klassiek",
+   "musicGenres": [
+    "Klassiek"
+   ],
    "ticketUrl": "https://www.plt.nl/programma/vasteloavendskonzeët/28-01-2027-20-11",
    "sources": [
     {
@@ -49298,7 +50097,7 @@
      "url": "https://www.plt.nl/programma/vasteloavendskonzeët/28-01-2027-20-11"
     }
    ],
-   "firstSeen": "2026-11-26",
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -49328,7 +50127,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "86293e7aa1bbc4b0",
@@ -50908,11 +51707,11 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
-   "id": "9f7e73141f990e6e",
-   "title": "Vasteloavendskonzeët: Kerkraads Symfonie i.s.m. PLT & Kirchöatsjer Vasteloavends Verain",
+   "id": "5a0dd9bfd61ab063",
+   "title": "Vasteloavendskonzeët: Kerkraads Symfonie Orkest, Floor Bosman, Femke Philippens",
    "artists": [
     {
      "name": "Vasteloavendskonzeët"
@@ -50925,9 +51724,11 @@
    "start": "2027-01-29T20:11:00+01:00",
    "hasTime": true,
    "status": "gepland",
-   "category": "overig",
-   "genre": "Toneel",
-   "categoryGuess": true,
+   "category": "muziek",
+   "genre": "Klassiek",
+   "musicGenres": [
+    "Klassiek"
+   ],
    "ticketUrl": "https://www.plt.nl/programma/vasteloavendskonzeët/29-01-2027-20-11",
    "sources": [
     {
@@ -50936,7 +51737,7 @@
      "url": "https://www.plt.nl/programma/vasteloavendskonzeët/29-01-2027-20-11"
     }
    ],
-   "firstSeen": "2026-11-26",
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -51571,6 +52372,35 @@
    "lastSeen": "2026-12-09"
   },
   {
+   "id": "6b1f1a947548ea08",
+   "title": "IRC (Illusionary Rockaz Company): Open Studio IRC: Sadhana - Work-In-Progress",
+   "artists": [
+    {
+     "name": "IRC"
+    }
+   ],
+   "venueId": "stadsschouwburg-utrecht",
+   "venueName": "Stadsschouwburg Utrecht",
+   "city": "Utrecht",
+   "country": "NL",
+   "start": "2027-01-30T10:00:00+01:00",
+   "hasTime": true,
+   "status": "gepland",
+   "category": "overig",
+   "genre": "Dans",
+   "ticketUrl": "https://www.stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/open-studio-irc-sadhana-work-in-progress-irc-illusionary-rockaz-company",
+   "imageUrl": "https://static.stadsschouwburg-utrecht.nl/cache/open-studio-irc-sadhana-work-in-progress.15965/open-studio-irc-sadhana-work-in-progress-s800x600.jpg",
+   "sources": [
+    {
+     "name": "stadsschouwburg-utrecht.nl",
+     "sourceId": "https://stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/open-studio-irc-sadhana-work-in-progress-irc-illusionary-rockaz-company|2027-01-30T10:00:00+01:00",
+     "url": "https://www.stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/open-studio-irc-sadhana-work-in-progress-irc-illusionary-rockaz-company"
+    }
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16"
+  },
+  {
    "id": "9523bec1be5af325",
    "title": "Stadsschouwburg Utrecht: Workshop lichttechniek in minitheaters 9+",
    "artists": [
@@ -51689,7 +52519,7 @@
     }
    ],
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "ed89cd61f311a7d4",
@@ -51747,7 +52577,7 @@
     }
    ],
    "firstSeen": "2026-12-14",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "887b7075cf4c2d26",
@@ -52446,7 +53276,7 @@
     }
    ],
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "e2cbe02c5dffa7e4",
@@ -53274,7 +54104,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "27d08f742d5d39f0",
@@ -53711,6 +54541,9 @@
    "musicGenres": [
     "Dance & DJ"
    ],
+   "danceStyles": [
+    "Techno"
+   ],
    "ticketUrl": "https://garagenoord.weticket.io/-w-dj-fart-in-the-club-anna-kost-sarkawt-hamad",
    "sources": [
     {
@@ -53720,10 +54553,7 @@
     }
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
-   "danceStyles": [
-    "Techno"
-   ]
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "cff972a7dacc438f",
@@ -53955,7 +54785,7 @@
     }
    ],
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "95902f459c7457d1-1100",
@@ -54071,7 +54901,7 @@
     }
    ],
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "ebafecadbeeefaea",
@@ -54850,6 +55680,38 @@
    "lastSeen": "2026-12-16"
   },
   {
+   "id": "6d53f678c622bc15",
+   "title": "Kika Sprangers Quintet",
+   "artists": [
+    {
+     "name": "Kika Sprangers Quintet"
+    }
+   ],
+   "venueId": "tivolivredenburg",
+   "venueName": "TivoliVredenburg",
+   "city": "Utrecht",
+   "country": "NL",
+   "start": "2027-01-31T15:00:00+01:00",
+   "hasTime": true,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Concert",
+   "musicGenres": [
+    "Jazz, soul & blues"
+   ],
+   "ticketUrl": "https://www.uitagendautrecht.nl/evenement/150682/kika-sprangers-quintet",
+   "imageUrl": "https://assets.plaece.nl/thumb/jWfn37MKuwBpHtAFSqQa4lxbd52d52X5XC1OPqXqmZM/resizing_type:fit/width:650/height:366/gravity:sm/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL29kcC11YmFzZS9pbWFnZS9raWthLXNwcmFuZ2Vyc183MjQzMjM1NTgud2VicA.webp",
+   "sources": [
+    {
+     "name": "uitagendautrecht.nl",
+     "sourceId": "150682",
+     "url": "https://www.uitagendautrecht.nl/evenement/150682/kika-sprangers-quintet"
+    }
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16"
+  },
+  {
    "id": "1565ffb0d678f69c",
    "title": "Opera Rebels ism Opera2Day: Hans en Grietje op de vlucht! 8+",
    "artists": [
@@ -55224,7 +56086,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "7bca0094a2256eb4",
@@ -56249,7 +57111,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "9f764f35b86e8d8e",
@@ -57024,7 +57886,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "4e728def7115b65b",
@@ -57861,7 +58723,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "d18fe6cb41d48e88",
@@ -58267,6 +59129,37 @@
     }
    ],
    "firstSeen": "2026-11-26",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "47945809a6a5b961",
+   "title": "Via Electronica",
+   "artists": [
+    {
+     "name": "Via Electronica"
+    }
+   ],
+   "venueId": "doornroosje",
+   "venueName": "Doornroosje",
+   "city": "Nijmegen",
+   "country": "NL",
+   "start": "2027-02-05T12:00:00+01:00",
+   "hasTime": false,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Concert",
+   "musicGenres": [
+    "Dance & DJ"
+   ],
+   "ticketUrl": "https://www.doornroosje.nl/event/via-electronica-winter-editie/",
+   "sources": [
+    {
+     "name": "doornroosje.nl",
+     "sourceId": "https://www.doornroosje.nl/event/via-electronica-winter-editie/",
+     "url": "https://www.doornroosje.nl/event/via-electronica-winter-editie/"
+    }
+   ],
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -59479,11 +60372,11 @@
    "lastSeen": "2026-12-16"
   },
   {
-   "id": "3cdfcf69bb3705d7",
-   "title": "Caleb Laurenson / Eliza Rose / Burnski & more",
+   "id": "e9cc6b9adfe2bc57",
+   "title": "Dennis Quin / Eliza Rose / Burnski & more",
    "artists": [
     {
-     "name": "Caleb Laurenson"
+     "name": "Dennis Quin"
     },
     {
      "name": "Eliza Rose"
@@ -59515,7 +60408,7 @@
      "url": "https://thuishaven.nl/06-feb-caleb-laurenson-eliza-rose-burnski-more/"
     }
    ],
-   "firstSeen": "2026-12-10",
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -59817,6 +60710,34 @@
     }
    ],
    "firstSeen": "2026-11-26",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "1d857df9a219301d",
+   "title": "VroegZat",
+   "artists": [
+    {
+     "name": "VroegZat"
+    }
+   ],
+   "venueId": "melkweg",
+   "venueName": "Melkweg",
+   "city": "Amsterdam",
+   "country": "NL",
+   "start": "2027-02-06T19:00:00+01:00",
+   "hasTime": true,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Concert",
+   "ticketUrl": "https://www.iamsterdam.com/uit/agenda/nachtleven/clubbing/vroegzat",
+   "sources": [
+    {
+     "name": "iamsterdam.com",
+     "sourceId": "uit/agenda/nachtleven/clubbing/vroegzat|2027-02-06T19:00",
+     "url": "https://www.iamsterdam.com/uit/agenda/nachtleven/clubbing/vroegzat"
+    }
+   ],
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -61037,7 +61958,7 @@
    "country": "NL",
    "start": "2027-02-07T15:30:00+01:00",
    "hasTime": true,
-   "status": "uitverkocht",
+   "status": "gepland",
    "category": "overig",
    "genre": "Familie",
    "ticketUrl": "https://www.spotgroningen.nl/programma/om-en-om-en-om-15-3-jaar-2/",
@@ -61298,6 +62219,38 @@
     }
    ],
    "firstSeen": "2026-11-26",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "8c9efdef6ac39c52",
+   "title": "NITS",
+   "artists": [
+    {
+     "name": "NITS"
+    }
+   ],
+   "venueId": "tivolivredenburg",
+   "venueName": "TivoliVredenburg",
+   "city": "Utrecht",
+   "country": "NL",
+   "start": "2027-02-07T20:30:00+01:00",
+   "hasTime": true,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Concert",
+   "musicGenres": [
+    "Pop"
+   ],
+   "ticketUrl": "https://www.uitagendautrecht.nl/evenement/90752/nits",
+   "imageUrl": "https://assets.plaece.nl/thumb/gen_cXKgw5fETGSlrsrGMszSNsyouCaSAZEu2y3HlmI/resizing_type:fit/width:650/height:366/gravity:sm/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL29kcC11YmFzZS9pbWFnZS9uaXRzXzM0MTM1NTA4MTcuanBn.jpg",
+   "sources": [
+    {
+     "name": "uitagendautrecht.nl",
+     "sourceId": "90752",
+     "url": "https://www.uitagendautrecht.nl/evenement/90752/nits"
+    }
+   ],
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -61779,6 +62732,37 @@
     }
    ],
    "firstSeen": "2026-11-25",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "88cdd5e819638c0b",
+   "title": "WORKSHOP: DJ BOOTH LIGHTBOX",
+   "artists": [
+    {
+     "name": "WORKSHOP: DJ BOOTH LIGHTBOX"
+    },
+    {
+     "name": "build a lightbox for the dj booth"
+    }
+   ],
+   "venueId": "dynamo-eindhoven",
+   "venueName": "Dynamo",
+   "city": "Eindhoven",
+   "country": "NL",
+   "start": "2027-02-10T12:00:00+01:00",
+   "hasTime": false,
+   "status": "gepland",
+   "category": "overig",
+   "genre": "Overig",
+   "ticketUrl": "https://www.dynamo-eindhoven.nl/evenement/workshop-dj-booth-lightbox-10-februari-2027/",
+   "sources": [
+    {
+     "name": "dynamo-eindhoven.nl",
+     "sourceId": "https://www.dynamo-eindhoven.nl/evenement/workshop-dj-booth-lightbox-10-februari-2027/|2027-02-10T12:00:00+01:00",
+     "url": "https://www.dynamo-eindhoven.nl/evenement/workshop-dj-booth-lightbox-10-februari-2027/"
+    }
+   ],
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -63339,6 +64323,37 @@
    "lastSeen": "2026-12-16"
   },
   {
+   "id": "d31b88fe4ba71d5e",
+   "title": "Lofi by Jyoty",
+   "artists": [
+    {
+     "name": "Lofi by Jyoty"
+    }
+   ],
+   "venueId": "lofi",
+   "venueName": "Lofi",
+   "city": "Amsterdam",
+   "country": "NL",
+   "start": "2027-02-12T12:00:00+01:00",
+   "hasTime": false,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Dance",
+   "musicGenres": [
+    "Dance & DJ"
+   ],
+   "ticketUrl": "https://jyoty.com/agents-zl1emgab/",
+   "sources": [
+    {
+     "name": "lofi.amsterdam",
+     "sourceId": "https://jyoty.com/agents-zl1emgab/",
+     "url": "https://lofi.amsterdam/events/"
+    }
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16"
+  },
+  {
    "id": "8da74d67af6d5d9d",
    "title": "Perfect Ireland Disco",
    "artists": [
@@ -64080,6 +65095,10 @@
    "status": "gepland",
    "category": "muziek",
    "genre": "Concert",
+   "musicGenres": [
+    "Rock",
+    "Metal & punk"
+   ],
    "ticketUrl": "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/chat-pile",
    "sources": [
     {
@@ -64089,11 +65108,7 @@
     }
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16",
-   "musicGenres": [
-    "Rock",
-    "Metal & punk"
-   ]
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "6d7c1bdf7b68f607",
@@ -64548,6 +65563,37 @@
     }
    ],
    "firstSeen": "2026-11-26",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "eca525ae2ff5af30",
+   "title": "Clutch",
+   "artists": [
+    {
+     "name": "Clutch"
+    }
+   ],
+   "venueId": "ekko",
+   "venueName": "EKKO",
+   "city": "Utrecht",
+   "country": "NL",
+   "start": "2027-02-13T12:00:00+01:00",
+   "hasTime": false,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Dance",
+   "musicGenres": [
+    "Dance & DJ"
+   ],
+   "ticketUrl": "https://ekko.nl/event/clutch-13-feb-2027/",
+   "sources": [
+    {
+     "name": "ekko.nl",
+     "sourceId": "https://ekko.nl/event/clutch-13-feb-2027/|2027-02-13T12:00:00+01:00",
+     "url": "https://ekko.nl/event/clutch-13-feb-2027/"
+    }
+   ],
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -68487,7 +69533,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "4b731ad84ac88a85",
@@ -69570,7 +70616,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "20637afc742db072",
@@ -71962,7 +73008,11 @@
     }
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-16",
+   "musicGenres": [
+    "Dance & DJ",
+    "Klassiek"
+   ]
   },
   {
    "id": "90b2dabeb58b80b0",
@@ -72127,6 +73177,9 @@
    "genre": "Dance",
    "musicGenres": [
     "Dance & DJ"
+   ],
+   "danceStyles": [
+    "Techno"
    ],
    "ticketUrl": "https://www.uitagendarotterdam.nl/agenda/rotterdam-rave-kick-off-2027-by-night-x-protocol/",
    "imageUrl": "https://www.uitagendarotterdam.nl/images/productions/210660/images.jpg",
@@ -73941,7 +74994,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "941c7843c6046ceb",
@@ -74429,8 +75482,11 @@
    "category": "muziek",
    "genre": "Dance",
    "musicGenres": [
-    "Jazz, soul & blues",
-    "Dance & DJ"
+    "Dance & DJ",
+    "Jazz, soul & blues"
+   ],
+   "danceStyles": [
+    "House"
    ],
    "ticketUrl": "https://www.uitagendarotterdam.nl/agenda/give-soul-presents-max-dean-b2b-luke-dean-all-night-long/",
    "imageUrl": "https://www.uitagendarotterdam.nl/images/productions/211352/avondje-outsiders-2.jpg",
@@ -74442,10 +75498,7 @@
     }
    ],
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-16",
-   "danceStyles": [
-    "House"
-   ]
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "e88865486afbea92",
@@ -74719,11 +75772,11 @@
    "lastSeen": "2026-12-16"
   },
   {
-   "id": "1d0717d29b0fed34",
-   "title": "Alycia Bezgo / David Löhlein / NYRA & more",
+   "id": "a6acb6ec661fecd4",
+   "title": "Charlie Sparks / David Löhlein / NYRA & more",
    "artists": [
     {
-     "name": "Alycia Bezgo"
+     "name": "Charlie Sparks"
     },
     {
      "name": "David Löhlein"
@@ -74755,7 +75808,7 @@
      "url": "https://thuishaven.nl/21-feb-thuishaven-w-alycia-bezgo-b2b-david-lohlein-more-tra/"
     }
    ],
-   "firstSeen": "2026-12-04",
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -75107,7 +76160,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "f7b46d09b50047f9",
@@ -77596,6 +78649,38 @@
    "lastSeen": "2026-12-16"
   },
   {
+   "id": "4f7bc4c975b6b735",
+   "title": "Dyde",
+   "artists": [
+    {
+     "name": "Dyde"
+    }
+   ],
+   "venueId": "tivolivredenburg",
+   "venueName": "TivoliVredenburg",
+   "city": "Utrecht",
+   "country": "NL",
+   "start": "2027-02-24T20:00:00+01:00",
+   "hasTime": true,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Concert",
+   "ticketUrl": "https://www.uitagendautrecht.nl/evenement/151851/dyde",
+   "imageUrl": "https://assets.plaece.nl/thumb/cufZGkvnllKs6DQFGvNQH7J9tZoFVm9vizvNkRbzQJg/resizing_type:fit/width:650/height:366/gravity:sm/aHR0cHM6Ly9hc3NldHMucGxhZWNlLm5sL29kcC11YmFzZS9pbWFnZS9keWRlXzIwMDc3NjA0MzUuanBn.jpg",
+   "sources": [
+    {
+     "name": "uitagendautrecht.nl",
+     "sourceId": "151851",
+     "url": "https://www.uitagendautrecht.nl/evenement/151851/dyde"
+    }
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "musicGenres": [
+    "Pop"
+   ]
+  },
+  {
    "id": "f6a3bd84d0bc8eab",
    "title": "Far From The Norm / Botis Seva (UK): Sing Child Sing",
    "artists": [
@@ -77828,7 +78913,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "1f9df9698e86992b",
@@ -77993,7 +79078,7 @@
    "country": "NL",
    "start": "2027-02-24T20:30:00+01:00",
    "hasTime": true,
-   "status": "gepland",
+   "status": "uitverkocht",
    "category": "overig",
    "genre": "Toneel",
    "ticketUrl": "https://www.musisenstadstheater.nl/nl/agenda/katwijk/9856",
@@ -78933,7 +80018,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "7c63c0cd0fc4f5db",
@@ -81327,11 +82412,11 @@
    "musicGenres": [
     "Dance & DJ"
    ],
-   "ticketUrl": "https://lofi.amsterdam/events/",
+   "ticketUrl": "https://weeztix.shop/7t2wx7wc",
    "sources": [
     {
      "name": "lofi.amsterdam",
-     "sourceId": "Primal Instinct|2027-02-27T12:00:00+01:00",
+     "sourceId": "https://weeztix.shop/7t2wx7wc",
      "url": "https://lofi.amsterdam/events/"
     }
    ],
@@ -81778,6 +82863,35 @@
     }
    ],
    "firstSeen": "2026-11-25",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "344fa07178757032",
+   "title": "KENNEN JULLIE DEZE NOG? 27/2",
+   "artists": [
+    {
+     "name": "KENNEN JULLIE DEZE NOG? 27/2"
+    }
+   ],
+   "venueId": "paard",
+   "venueName": "Paard",
+   "city": "Den Haag",
+   "country": "NL",
+   "start": "2027-02-27T18:00:00+01:00",
+   "hasTime": true,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Concert",
+   "ticketUrl": "https://www.paard.nl/en/tickets/151184",
+   "imageUrl": "https://www.paard.nl/wp-content/uploads/2026/12/KJDN-PAARD-website.jpg",
+   "sources": [
+    {
+     "name": "paard.nl",
+     "sourceId": "https://www.paard.nl/en/event/kennen-jullie-deze-nog-27-2/",
+     "url": "https://www.paard.nl/en/event/kennen-jullie-deze-nog-27-2/"
+    }
+   ],
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -82494,7 +83608,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "86c37ee9ebb7480a",
@@ -83686,7 +84800,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "a73fb90dd090a572",
@@ -84675,7 +85789,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "628986ba5cda9eed",
@@ -85918,7 +87032,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "e4104df6388a53d6",
@@ -86771,8 +87885,8 @@
    "lastSeen": "2026-12-16"
   },
   {
-   "id": "889aa09d17ee6478",
-   "title": "Klangphonics",
+   "id": "ffc43cccbd88c695",
+   "title": "Klangphonics (verplaatst)",
    "artists": [
     {
      "name": "Klangphonics"
@@ -86784,7 +87898,7 @@
    "country": "NL",
    "start": "2027-03-04T20:00:00+01:00",
    "hasTime": true,
-   "status": "gepland",
+   "status": "geannuleerd",
    "category": "muziek",
    "genre": "Concert",
    "musicGenres": [
@@ -86802,7 +87916,7 @@
      "url": "https://gashouder.nl/programma/klangphonics"
     }
    ],
-   "firstSeen": "2026-11-26",
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -87070,7 +88184,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "a5902e7d5a2d4416",
@@ -88573,7 +89687,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "6d1560c28250bc5e",
@@ -88954,7 +90068,10 @@
     }
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-16",
+   "musicGenres": [
+    "Jazz, soul & blues"
+   ]
   },
   {
    "id": "f7cb4e7f4767b1b4",
@@ -90621,7 +91738,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "8c8a85b2e762009d",
@@ -92099,7 +93216,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "d9ae1e24a0611cda",
@@ -92699,6 +93816,14 @@
    "status": "gepland",
    "category": "muziek",
    "genre": "Concert",
+   "musicGenres": [
+    "Dance & DJ",
+    "Pop"
+   ],
+   "danceStyles": [
+    "House",
+    "Techno"
+   ],
    "ticketUrl": "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/saint-etienne",
    "sources": [
     {
@@ -92708,15 +93833,7 @@
     }
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16",
-   "musicGenres": [
-    "Dance & DJ",
-    "Pop"
-   ],
-   "danceStyles": [
-    "House",
-    "Techno"
-   ]
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "af7887b985423e32",
@@ -93304,6 +94421,9 @@
    "status": "gepland",
    "category": "muziek",
    "genre": "Concert",
+   "musicGenres": [
+    "Metal & punk"
+   ],
    "ticketUrl": "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/pussy-riot-riot-days",
    "sources": [
     {
@@ -93313,10 +94433,7 @@
     }
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
-   "musicGenres": [
-    "Metal & punk"
-   ]
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "ae65a756660fddef",
@@ -93783,7 +94900,7 @@
    "status": "gepland",
    "category": "muziek",
    "genre": "Concert",
-   "ticketUrl": "https://www.paard.nl/en/event/grote-komeet-2/",
+   "ticketUrl": "https://www.paard.nl/en/tickets/150027",
    "imageUrl": "https://www.paard.nl/wp-content/uploads/2026/11/PRDps_Websiteheader-9.jpg",
    "sources": [
     {
@@ -94374,7 +95491,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "6d86e4914a0ad3c0",
@@ -94547,7 +95664,11 @@
     }
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-16",
+   "musicGenres": [
+    "Pop",
+    "Rock"
+   ]
   },
   {
    "id": "99aa6de980d4529b",
@@ -95554,7 +96675,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "4e33409b6544a805",
@@ -96449,6 +97570,9 @@
    "status": "gepland",
    "category": "muziek",
    "genre": "Concert",
+   "musicGenres": [
+    "Hiphop & R&B"
+   ],
    "ticketUrl": "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/harry-femer",
    "sources": [
     {
@@ -96458,10 +97582,7 @@
     }
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16",
-   "musicGenres": [
-    "Hiphop & R&B"
-   ]
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "f8b865d4d52b6b72",
@@ -96990,7 +98111,7 @@
    "country": "NL",
    "start": "2027-03-12T20:15:00+01:00",
    "hasTime": true,
-   "status": "gepland",
+   "status": "uitverkocht",
    "category": "muziek",
    "genre": "Concert",
    "musicGenres": [
@@ -97091,7 +98212,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "8f0a9b074e0dba53",
@@ -98929,7 +100050,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "6e198d6f2e8663be",
@@ -99965,7 +101086,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "a3e4abd3b6782f98",
@@ -100071,7 +101192,7 @@
    "country": "NL",
    "start": "2027-03-14T16:00:00+01:00",
    "hasTime": true,
-   "status": "gepland",
+   "status": "uitverkocht",
    "category": "muziek",
    "genre": "Concert",
    "ticketUrl": "https://www.maaspoort.nl/programma/cafe-van-pollux-frans-pollux-e.a-4/14-03-2027-16-00/",
@@ -100535,7 +101656,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "9f61231d3eb1d82d",
@@ -101617,6 +102738,10 @@
    "status": "gepland",
    "category": "muziek",
    "genre": "Concert",
+   "musicGenres": [
+    "Hiphop & R&B",
+    "Wereld & latin"
+   ],
    "ticketUrl": "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/orishas",
    "sources": [
     {
@@ -101626,11 +102751,7 @@
     }
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
-   "musicGenres": [
-    "Hiphop & R&B",
-    "Wereld & latin"
-   ]
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "2b412c4941a9a0f6",
@@ -102268,7 +103389,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "01fbaccd3e628f6a",
@@ -103238,7 +104359,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "f4b93dad88801710",
@@ -104943,7 +106064,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "0d0d0b7e958cf300",
@@ -105121,6 +106242,50 @@
     }
    ],
    "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "e0126e678e296339",
+   "title": "BASIS x BCCO/ 5killz/ JKS/ KUSS",
+   "artists": [
+    {
+     "name": "BASIS"
+    },
+    {
+     "name": "BCCO"
+    },
+    {
+     "name": "5killz"
+    },
+    {
+     "name": "JKS"
+    },
+    {
+     "name": "KUSS"
+    }
+   ],
+   "venueId": "basis-utrecht",
+   "venueName": "BASIS",
+   "city": "Utrecht",
+   "country": "NL",
+   "start": "2027-03-19T23:00:00+01:00",
+   "hasTime": true,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Dance",
+   "musicGenres": [
+    "Dance & DJ"
+   ],
+   "ticketUrl": "https://clubbasis.nl/event/basis-x-bcco-5killz-jks-kuss-2/",
+   "imageUrl": "https://clubbasis.nl/wp-content/uploads/2026/12/1920x1080-LINE-UP-BySOLO-11-scaled.png",
+   "sources": [
+    {
+     "name": "clubbasis.nl",
+     "sourceId": "https://clubbasis.nl/event/basis-x-bcco-5killz-jks-kuss-2/",
+     "url": "https://clubbasis.nl/event/basis-x-bcco-5killz-jks-kuss-2/"
+    }
+   ],
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -106530,6 +107695,10 @@
    "musicGenres": [
     "Dance & DJ"
    ],
+   "danceStyles": [
+    "House",
+    "EDM"
+   ],
    "ticketUrl": "https://clubbasis.nl/event/basis-ang-b2b-binparish-dissolver-live-dj-fuckoff/",
    "imageUrl": "https://clubbasis.nl/wp-content/uploads/2026/12/1920x1080-LINE-UP-BySOLO-10-scaled.png",
    "sources": [
@@ -106540,11 +107709,7 @@
     }
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16",
-   "danceStyles": [
-    "House",
-    "EDM"
-   ]
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "b4cbb24ebde004a1",
@@ -106674,7 +107839,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "d6175a25adff23aa",
@@ -107095,7 +108260,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "d6175a25adff23aa-1330",
@@ -107533,7 +108698,7 @@
     }
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "6c07d1748c2b5dfd",
@@ -108324,6 +109489,9 @@
    "status": "gepland",
    "category": "muziek",
    "genre": "Concert",
+   "musicGenres": [
+    "Rock"
+   ],
    "ticketUrl": "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/plonki",
    "sources": [
     {
@@ -108333,10 +109501,7 @@
     }
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16",
-   "musicGenres": [
-    "Rock"
-   ]
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "de8451fff6eee0b6",
@@ -109060,6 +110225,10 @@
    "status": "gepland",
    "category": "muziek",
    "genre": "Concert",
+   "musicGenres": [
+    "Rock",
+    "Pop"
+   ],
    "ticketUrl": "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/getdown-services",
    "sources": [
     {
@@ -109069,11 +110238,7 @@
     }
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16",
-   "musicGenres": [
-    "Rock",
-    "Pop"
-   ]
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "70c2a1773cd28ed1",
@@ -110630,7 +111795,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "de94282f77d5947b",
@@ -113535,7 +114700,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "2262df0758546f01",
@@ -114834,7 +115999,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "e59416dca3e0c609",
@@ -115165,7 +116330,11 @@
     }
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-16",
+   "musicGenres": [
+    "Rock",
+    "Folk & singer-songwriter"
+   ]
   },
   {
    "id": "f40e195e5a30a3b3",
@@ -115551,7 +116720,11 @@
     }
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-16",
+   "musicGenres": [
+    "Rock",
+    "Folk & singer-songwriter"
+   ]
   },
   {
    "id": "a12aa560e94e632a",
@@ -116072,7 +117245,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "ba6d74f45829fc2e",
@@ -116237,6 +117410,10 @@
    "status": "gepland",
    "category": "muziek",
    "genre": "Concert",
+   "musicGenres": [
+    "Rock",
+    "Folk & singer-songwriter"
+   ],
    "ticketUrl": "https://www.iamsterdam.com/uit/agenda/concerten-en-muziek/concerten/paris-jackson",
    "sources": [
     {
@@ -116246,11 +117423,7 @@
     }
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16",
-   "musicGenres": [
-    "Rock",
-    "Folk & singer-songwriter"
-   ]
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "3db4c458c243d628",
@@ -116485,7 +117658,11 @@
     }
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-16",
+   "musicGenres": [
+    "Folk & singer-songwriter",
+    "Rock"
+   ]
   },
   {
    "id": "b0344ac96241b61a",
@@ -116904,7 +118081,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "f1e37de0b81fb29e",
@@ -117196,6 +118373,38 @@
     }
    ],
    "firstSeen": "2026-12-13",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "6c340550bba113b1",
+   "title": "THE BLACK ATLANTIC",
+   "artists": [
+    {
+     "name": "THE BLACK ATLANTIC"
+    }
+   ],
+   "venueId": "hedon",
+   "venueName": "Hedon",
+   "city": "Zwolle",
+   "country": "NL",
+   "start": "2027-04-01T20:30:00+02:00",
+   "hasTime": true,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Concert",
+   "musicGenres": [
+    "Rock",
+    "Folk & singer-songwriter"
+   ],
+   "ticketUrl": "https://shop.tickets.cm.com/e8223d88-8814-78d8-2379-2ca28c211802",
+   "sources": [
+    {
+     "name": "hedon-zwolle.nl",
+     "sourceId": "32919",
+     "url": "https://www.hedon-zwolle.nl/voorstelling/32919/the-black-atlantic"
+    }
+   ],
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -118333,7 +119542,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "17e9abca313e72a1",
@@ -119776,7 +120985,10 @@
     }
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-16",
+   "musicGenres": [
+    "Metal & punk"
+   ]
   },
   {
    "id": "8276607b44450e8f",
@@ -121575,7 +122787,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "2ef85b774a2e5dd0",
@@ -122088,7 +123300,7 @@
    "country": "NL",
    "start": "2027-04-04T20:00:00+02:00",
    "hasTime": true,
-   "status": "uitverkocht",
+   "status": "gepland",
    "category": "muziek",
    "genre": "Concert",
    "musicGenres": [
@@ -122218,7 +123430,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "aa8f56758b3603d2",
@@ -122279,7 +123491,10 @@
     }
    ],
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-16",
+   "musicGenres": [
+    "Metal & punk"
+   ]
   },
   {
    "id": "f704da9ad4d7df3e",
@@ -122431,7 +123646,10 @@
     }
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-16",
+   "musicGenres": [
+    "Folk & singer-songwriter"
+   ]
   },
   {
    "id": "1046f99102f4baf0",
@@ -122579,7 +123797,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "c53f570e88348431",
@@ -123475,7 +124693,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "ef61e8bbc3feb6e0",
@@ -124532,7 +125750,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "7acc2760e820b167",
@@ -125177,6 +126395,41 @@
     }
    ],
    "firstSeen": "2026-11-26",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "14411a2abbf701cd",
+   "title": "SOLUNAR INVITES SUNTRIP RECORDS",
+   "artists": [
+    {
+     "name": "SOLUNAR INVITES SUNTRIP RECORDS"
+    },
+    {
+     "name": "PSYTRANCE"
+    }
+   ],
+   "venueId": "dynamo-eindhoven",
+   "venueName": "Dynamo",
+   "city": "Eindhoven",
+   "country": "NL",
+   "start": "2027-04-09T12:00:00+02:00",
+   "hasTime": false,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Dance",
+   "musicGenres": [
+    "Dance & DJ"
+   ],
+   "categoryGuess": true,
+   "ticketUrl": "https://www.dynamo-eindhoven.nl/evenement/solunar-invites-suntrip-records-9-april-2027/",
+   "sources": [
+    {
+     "name": "dynamo-eindhoven.nl",
+     "sourceId": "https://www.dynamo-eindhoven.nl/evenement/solunar-invites-suntrip-records-9-april-2027/|2027-04-09T12:00:00+02:00",
+     "url": "https://www.dynamo-eindhoven.nl/evenement/solunar-invites-suntrip-records-9-april-2027/"
+    }
+   ],
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -126041,7 +127294,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "38339dcba8bfd43a",
@@ -126454,7 +127707,11 @@
     }
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-16",
+   "musicGenres": [
+    "Folk & singer-songwriter",
+    "Rock"
+   ]
   },
   {
    "id": "d53f765129f50c3b",
@@ -126868,7 +128125,10 @@
     }
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-16",
+   "musicGenres": [
+    "Wereld & latin"
+   ]
   },
   {
    "id": "9412a47bb86ef253",
@@ -127919,7 +129179,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "1d0d303bf4a685ef",
@@ -128423,6 +129683,34 @@
    "lastSeen": "2026-12-16"
   },
   {
+   "id": "13ab3b90d8738555",
+   "title": "KLONE",
+   "artists": [
+    {
+     "name": "KLONE"
+    }
+   ],
+   "venueId": "de-bosuil",
+   "venueName": "De Bosuil",
+   "city": "Weert",
+   "country": "NL",
+   "start": "2027-04-11T12:00:00+02:00",
+   "hasTime": false,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Concert",
+   "ticketUrl": "https://www.debosuil.nl/programma/the-cosmic-carnival-2/",
+   "sources": [
+    {
+     "name": "debosuil.nl",
+     "sourceId": "https://www.debosuil.nl/programma/the-cosmic-carnival-2/",
+     "url": "https://www.debosuil.nl/programma/the-cosmic-carnival-2/"
+    }
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16"
+  },
+  {
    "id": "f2a357ba2aabc1e1",
    "title": "Kunstbende Voorronde Noord-Brabant 2027",
    "artists": [
@@ -128921,7 +130209,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "cc9d62819dbfd6cd",
@@ -130014,7 +131302,10 @@
     }
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-16",
+   "musicGenres": [
+    "Pop"
+   ]
   },
   {
    "id": "90c817054c1e0f62",
@@ -131401,7 +132692,11 @@
     }
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-16",
+   "musicGenres": [
+    "Rock",
+    "Folk & singer-songwriter"
+   ]
   },
   {
    "id": "da14236031fcd821",
@@ -132662,7 +133957,10 @@
     }
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-16",
+   "musicGenres": [
+    "Pop"
+   ]
   },
   {
    "id": "8b4ff93ff65d18be",
@@ -133890,7 +135188,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "b49654631b5e3b54",
@@ -134186,7 +135484,10 @@
     }
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-16",
+   "musicGenres": [
+    "Rock"
+   ]
   },
   {
    "id": "c8e60a441eaa6d78",
@@ -134494,6 +135795,38 @@
    "lastSeen": "2026-12-16"
   },
   {
+   "id": "260ee385303da517",
+   "title": "Sunken Lands",
+   "artists": [
+    {
+     "name": "Sunken Lands"
+    }
+   ],
+   "venueId": "effenaar",
+   "venueName": "Effenaar",
+   "city": "Eindhoven",
+   "country": "NL",
+   "start": "2027-04-17T12:00:00+02:00",
+   "hasTime": false,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Concert",
+   "ticketUrl": "https://www.effenaar.nl/agenda/sunken-lands",
+   "imageUrl": "https://d12y285rxlbnxt.cloudfront.net/2026-12/%20%E2%80%93%20Square%20afbeelding%20onlySunkenlands.png",
+   "sources": [
+    {
+     "name": "effenaar.nl",
+     "sourceId": "entity:node/2097:nl",
+     "url": "https://www.effenaar.nl/agenda/sunken-lands"
+    }
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "musicGenres": [
+    "Folk & singer-songwriter"
+   ]
+  },
+  {
    "id": "9f70d4d6cfd44583",
    "title": "wrest",
    "artists": [
@@ -134679,7 +136012,7 @@
    "venueName": "Paard",
    "city": "Den Haag",
    "country": "NL",
-   "start": "2027-04-17T17:00:00+02:00",
+   "start": "2027-04-17T17:30:00+02:00",
    "hasTime": true,
    "status": "gepland",
    "category": "muziek",
@@ -135706,7 +137039,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "37607aa3f0650139-2024",
@@ -136468,6 +137801,34 @@
    "lastSeen": "2026-12-16"
   },
   {
+   "id": "b12ae9fff0a9b5ae",
+   "title": "Sunday Sessions Memories of Earth & Fire",
+   "artists": [
+    {
+     "name": "Sunday Sessions Memories of Earth & Fire"
+    }
+   ],
+   "venueId": "patronaat",
+   "venueName": "Patronaat",
+   "city": "Haarlem",
+   "country": "NL",
+   "start": "2027-04-18T12:00:00+02:00",
+   "hasTime": false,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Concert",
+   "ticketUrl": "https://patronaat.nl/event/sunday-sessions-memories-of-earth-fire-18-04-27/",
+   "sources": [
+    {
+     "name": "patronaat.nl",
+     "sourceId": "https://patronaat.nl/event/sunday-sessions-memories-of-earth-fire-18-04-27/",
+     "url": "https://patronaat.nl/event/sunday-sessions-memories-of-earth-fire-18-04-27/"
+    }
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16"
+  },
+  {
    "id": "6c192a55dc2f7ed4",
    "title": "THE MAGICAL MUSIC OF HARRY POTTER",
    "artists": [
@@ -137039,7 +138400,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "7f4607c208da5934",
@@ -137842,7 +139203,10 @@
     }
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-16",
+   "musicGenres": [
+    "Folk & singer-songwriter"
+   ]
   },
   {
    "id": "cdc26bbf124ba1e7",
@@ -138062,7 +139426,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "37364e7bd791c706",
@@ -139063,7 +140427,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "050318da13465223",
@@ -140044,7 +141408,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "a88a0e6f37c63593",
@@ -141607,7 +142971,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "cddeaa42028c8a93",
@@ -142155,6 +143519,43 @@
     }
    ],
    "firstSeen": "2026-11-25",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "dbaae6dc4f498ce7",
+   "title": "Mental Theo + Dr. Rude",
+   "artists": [
+    {
+     "name": "Mental Theo"
+    },
+    {
+     "name": "Dr. Rude"
+    }
+   ],
+   "venueId": "mezz",
+   "venueName": "Mezz",
+   "city": "Breda",
+   "country": "NL",
+   "start": "2027-04-24T12:00:00+02:00",
+   "hasTime": false,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Dance",
+   "musicGenres": [
+    "Dance & DJ"
+   ],
+   "danceStyles": [
+    "Hardstyle & hardcore"
+   ],
+   "ticketUrl": "https://www.mezz.nl/event/mental-theo-dr-rude/26700",
+   "sources": [
+    {
+     "name": "mezz.nl",
+     "sourceId": "26700",
+     "url": "https://www.mezz.nl/programma/mental-theo-dr-rude/"
+    }
+   ],
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -143311,7 +144712,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "f75bf9f3e4f0a464",
@@ -143708,7 +145109,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "e8eb8235ec18aefb",
@@ -144146,7 +145547,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "ee2d684086ef1e4d",
@@ -144431,6 +145832,37 @@
    ],
    "firstSeen": "2026-11-26",
    "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "b0f292f9b375b84d",
+   "title": "Last Hounds",
+   "artists": [
+    {
+     "name": "Last Hounds"
+    }
+   ],
+   "venueId": "013",
+   "venueName": "013",
+   "city": "Tilburg",
+   "country": "NL",
+   "start": "2027-04-25T20:00:00+02:00",
+   "hasTime": true,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Concert",
+   "ticketUrl": "https://www.013.nl/programma/164947/last-hounds",
+   "sources": [
+    {
+     "name": "013.nl",
+     "sourceId": "164947",
+     "url": "https://www.013.nl/programma/164947/last-hounds"
+    }
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16",
+   "musicGenres": [
+    "Metal & punk"
+   ]
   },
   {
    "id": "5b54a455d306c3b4",
@@ -145429,7 +146861,11 @@
     }
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-16",
+   "musicGenres": [
+    "Rock",
+    "Hiphop & R&B"
+   ]
   },
   {
    "id": "c051464b43ee476f",
@@ -145756,7 +147192,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "d8929d531a0252ae",
@@ -146833,7 +148269,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "bbaec96e1bf61d9d",
@@ -146894,7 +148330,11 @@
     }
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-16",
+   "musicGenres": [
+    "Rock",
+    "Hiphop & R&B"
+   ]
   },
   {
    "id": "a454efaf497ccb38",
@@ -148559,7 +149999,10 @@
     }
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-16",
+   "musicGenres": [
+    "Pop"
+   ]
   },
   {
    "id": "95e921e7136b93e8",
@@ -148889,7 +150332,10 @@
     }
    ],
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-16",
+   "musicGenres": [
+    "Hiphop & R&B"
+   ]
   },
   {
    "id": "bee5ed2a855aea3a",
@@ -149953,6 +151399,34 @@
     }
    ],
    "firstSeen": "2026-11-25",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "e9fb207d93481794",
+   "title": "Bon Entendeur",
+   "artists": [
+    {
+     "name": "Bon Entendeur"
+    }
+   ],
+   "venueId": "melkweg",
+   "venueName": "Melkweg",
+   "city": "Amsterdam",
+   "country": "NL",
+   "start": "2027-05-07T12:00:00+02:00",
+   "hasTime": false,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Concert",
+   "ticketUrl": "https://www.iamsterdam.com/uit/agenda/nachtleven/clubbing/bon-entendeur",
+   "sources": [
+    {
+     "name": "iamsterdam.com",
+     "sourceId": "uit/agenda/nachtleven/clubbing/bon-entendeur|2027-05-07T23:59",
+     "url": "https://www.iamsterdam.com/uit/agenda/nachtleven/clubbing/bon-entendeur"
+    }
+   ],
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -151141,6 +152615,66 @@
    "lastSeen": "2026-12-16"
   },
   {
+   "id": "3a723f69ca13462c",
+   "title": "Blendsworld",
+   "artists": [
+    {
+     "name": "Blendsworld"
+    }
+   ],
+   "venueId": "gashouder",
+   "venueName": "Gashouder",
+   "city": "Amsterdam",
+   "country": "NL",
+   "start": "2027-05-08T16:00:00+02:00",
+   "hasTime": true,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Dance",
+   "musicGenres": [
+    "Dance & DJ"
+   ],
+   "ticketUrl": "https://gashouder.nl/programma/blendsworld",
+   "sources": [
+    {
+     "name": "gashouder.nl",
+     "sourceId": "/programma/blendsworld",
+     "url": "https://gashouder.nl/programma/blendsworld"
+    }
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "62ede01b46a63b82",
+   "title": "Mensen met Problemen Wunderbaum / NTGent / Theater Rotterdam",
+   "artists": [
+    {
+     "name": "Mensen met Problemen Wunderbaum / NTGent / Theater Rotterdam"
+    }
+   ],
+   "venueId": "theater-rotterdam",
+   "venueName": "Theater Rotterdam",
+   "city": "Rotterdam",
+   "country": "NL",
+   "start": "2027-05-08T17:00:00+02:00",
+   "hasTime": true,
+   "status": "gepland",
+   "category": "overig",
+   "genre": "Toneel",
+   "ticketUrl": "https://www.uitagendarotterdam.nl/agenda/mensen-met-problemen-wunderbaum-ntgent-theater-rotterdam/",
+   "imageUrl": "https://www.uitagendarotterdam.nl/images/productions/187579/ahr0chm6ly93d3cudghlyxrlcnjvdhrlcmrhbs5ubc8vy21zx2zpbgvzl3n5c3rlbs9pbwfnzxmvaw1nnzq5ndjfb3jp....jpg",
+   "sources": [
+    {
+     "name": "uitagendarotterdam.nl",
+     "sourceId": "188249",
+     "url": "https://www.uitagendarotterdam.nl/agenda/mensen-met-problemen-wunderbaum-ntgent-theater-rotterdam/"
+    }
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16"
+  },
+  {
    "id": "734d49ca8f254209",
    "title": "DANNY BRYANT",
    "artists": [
@@ -152239,6 +153773,35 @@
    "lastSeen": "2026-12-16"
   },
   {
+   "id": "b7a0b2714e415767",
+   "title": "Mensen met Problemen Wunderbaum / NTGent / Theater Rotterdam",
+   "artists": [
+    {
+     "name": "Mensen met Problemen Wunderbaum / NTGent / Theater Rotterdam"
+    }
+   ],
+   "venueId": "theater-rotterdam",
+   "venueName": "Theater Rotterdam",
+   "city": "Rotterdam",
+   "country": "NL",
+   "start": "2027-05-09T14:00:00+02:00",
+   "hasTime": true,
+   "status": "gepland",
+   "category": "overig",
+   "genre": "Toneel",
+   "ticketUrl": "https://www.uitagendarotterdam.nl/agenda/mensen-met-problemen-wunderbaum-ntgent-theater-rotterdam/",
+   "imageUrl": "https://www.uitagendarotterdam.nl/images/productions/187579/ahr0chm6ly93d3cudghlyxrlcnjvdhrlcmrhbs5ubc8vy21zx2zpbgvzl3n5c3rlbs9pbwfnzxmvaw1nnzq5ndjfb3jp....jpg",
+   "sources": [
+    {
+     "name": "uitagendarotterdam.nl",
+     "sourceId": "188250",
+     "url": "https://www.uitagendarotterdam.nl/agenda/mensen-met-problemen-wunderbaum-ntgent-theater-rotterdam/"
+    }
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16"
+  },
+  {
    "id": "a5c08a4e09fdafae",
    "title": "Nijntje op de fiets (2+): Prentenboekjesfestival",
    "artists": [
@@ -152700,7 +154263,7 @@
    "hasTime": true,
    "status": "gepland",
    "category": "overig",
-   "genre": "Dans",
+   "genre": "Toneel",
    "ticketUrl": "https://www.stadsschouwburg-utrecht.nl/agenda/seizoen-2026-2027/ons-mam-mensja",
    "imageUrl": "https://static.stadsschouwburg-utrecht.nl/cache/ons-mam.15136/ons-mam-s800x600.jpg",
    "sources": [
@@ -153930,7 +155493,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "6b6e01a51b2c55ac",
@@ -154116,6 +155679,35 @@
     }
    ],
    "firstSeen": "2026-11-26",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "dbc0fbae6bdccbe1",
+   "title": "Psychlona",
+   "artists": [
+    {
+     "name": "Psychlona"
+    }
+   ],
+   "venueId": "effenaar",
+   "venueName": "Effenaar",
+   "city": "Eindhoven",
+   "country": "NL",
+   "start": "2027-05-13T12:00:00+02:00",
+   "hasTime": false,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Concert",
+   "ticketUrl": "https://www.effenaar.nl/agenda/psychlona",
+   "imageUrl": "https://d12y285rxlbnxt.cloudfront.net/2026-12/Psychlona%20%E2%80%93%20Square%20afbeelding%20only.png",
+   "sources": [
+    {
+     "name": "effenaar.nl",
+     "sourceId": "entity:node/2108:nl",
+     "url": "https://www.effenaar.nl/agenda/psychlona"
+    }
+   ],
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -154597,7 +156189,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "b2de3ec794dc006b",
@@ -156856,7 +158448,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "9c0322081786e1c9",
@@ -157477,7 +159069,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "96791fa2d7f1c5e6-1600",
@@ -157847,7 +159439,7 @@
     }
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "89fb3140ed220b3e",
@@ -158369,7 +159961,10 @@
     }
    ],
    "firstSeen": "2026-12-14",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-16",
+   "musicGenres": [
+    "Hiphop & R&B"
+   ]
   },
   {
    "id": "7c839d2e5e139727",
@@ -158940,7 +160535,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "9e5f2be9e98ba052",
@@ -159485,7 +161080,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "e79174d51d14ccc4",
@@ -159906,6 +161501,38 @@
    "lastSeen": "2026-12-16"
   },
   {
+   "id": "eafb7d860739d3c2",
+   "title": "Kamerata Zuid & Joshua Nolet: In concert",
+   "artists": [
+    {
+     "name": "Kamerata Zuid & Joshua Nolet"
+    }
+   ],
+   "venueId": "theaters-tilburg",
+   "venueName": "Schouwburg & Concertzaal Tilburg",
+   "city": "Tilburg",
+   "country": "NL",
+   "start": "2027-05-20T20:00:00+02:00",
+   "hasTime": true,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Klassiek",
+   "musicGenres": [
+    "Klassiek"
+   ],
+   "ticketUrl": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/kamerata-zuid-joshua-nolet",
+   "imageUrl": "https://static.schouwburgconcertzaaltilburg.nl/cache/in-concert.9920/in-concert.jpg",
+   "sources": [
+    {
+     "name": "schouwburgconcertzaaltilburg.nl",
+     "sourceId": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/kamerata-zuid-joshua-nolet|2027-05-20T20:00:00+02:00",
+     "url": "https://www.schouwburgconcertzaaltilburg.nl/nl/agenda/kamerata-zuid-joshua-nolet"
+    }
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16"
+  },
+  {
    "id": "a6984b20543450a6",
    "title": "Merijn Scholten - Lemming",
    "artists": [
@@ -160196,7 +161823,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "e07be8d141439c6c",
@@ -161121,7 +162748,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "ba127fd924d63aa2",
@@ -161714,7 +163341,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "ff2fb77bd7f26cc8",
@@ -161833,7 +163460,7 @@
     }
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "cee120b7041afb44",
@@ -163167,7 +164794,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "07ba0f67f601e0c3-1600",
@@ -166021,7 +167648,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "0dca409cda8bc99f",
@@ -167393,7 +169020,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "52caa6d944a175c3-1130",
@@ -167536,7 +169163,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "cdf80b645efa4c5f",
@@ -167797,7 +169424,7 @@
     }
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "0892e922977d3cb7",
@@ -168533,7 +170160,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "70d1d4edc90a2b54",
@@ -170026,7 +171653,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "056feb7806d4666b",
@@ -170142,7 +171769,7 @@
     }
    ],
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "61f79026de10123c",
@@ -170355,6 +171982,34 @@
     }
    ],
    "firstSeen": "2026-11-26",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "fd3e90725cc04da0",
+   "title": "JP Harris",
+   "artists": [
+    {
+     "name": "JP Harris"
+    }
+   ],
+   "venueId": "013",
+   "venueName": "013",
+   "city": "Tilburg",
+   "country": "NL",
+   "start": "2027-06-05T20:00:00+02:00",
+   "hasTime": true,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Concert",
+   "ticketUrl": "https://www.013.nl/programma/164960/jp-harris",
+   "sources": [
+    {
+     "name": "013.nl",
+     "sourceId": "164960",
+     "url": "https://www.013.nl/programma/164960/jp-harris"
+    }
+   ],
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -170769,7 +172424,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "6e3853681be75f3b",
@@ -172946,7 +174601,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "b72b532d98724261",
@@ -173647,7 +175302,7 @@
    "status": "gepland",
    "category": "muziek",
    "genre": "Concert",
-   "ticketUrl": "https://www.jlotickets.eu",
+   "ticketUrl": "https://shop.paylogic.com/109bf7d9ef03412ba0797b5adb1c9a32/event",
    "imageUrl": "https://cdn.prod.website-files.com/674576c933a56741fdd8eadc/6b11cd9c1f59985b067ddb8e_JLo-Space-Angel-Tour2027-1080x1920.jpg",
    "sources": [
     {
@@ -174644,7 +176299,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "bda272632b499d6f",
@@ -176182,7 +177837,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "d846347733097a16",
@@ -178304,7 +179959,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "f21cc2c61c093c40",
@@ -180198,6 +181853,37 @@
     }
    ],
    "firstSeen": "2026-12-01",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "3799f4e6fe7fb5d4",
+   "title": "Sunday sessions Pacific Breeze",
+   "artists": [
+    {
+     "name": "Sunday sessions Pacific Breeze"
+    }
+   ],
+   "venueId": "patronaat",
+   "venueName": "Patronaat",
+   "city": "Haarlem",
+   "country": "NL",
+   "start": "2027-07-04T12:00:00+02:00",
+   "hasTime": false,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Concert",
+   "musicGenres": [
+    "Jazz, soul & blues"
+   ],
+   "ticketUrl": "https://patronaat.nl/event/sunday-sessions-pacific-breeze-04-07-27/",
+   "sources": [
+    {
+     "name": "patronaat.nl",
+     "sourceId": "https://patronaat.nl/event/sunday-sessions-pacific-breeze-04-07-27/",
+     "url": "https://patronaat.nl/event/sunday-sessions-pacific-breeze-04-07-27/"
+    }
+   ],
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -183259,6 +184945,38 @@
    "lastSeen": "2026-12-16"
   },
   {
+   "id": "47e4ce5756e08742",
+   "title": "Kevin Morby",
+   "artists": [
+    {
+     "name": "Kevin Morby"
+    }
+   ],
+   "venueId": "mezz",
+   "venueName": "Mezz",
+   "city": "Breda",
+   "country": "NL",
+   "start": "2027-07-31T12:00:00+02:00",
+   "hasTime": false,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Concert",
+   "musicGenres": [
+    "Rock",
+    "Folk & singer-songwriter"
+   ],
+   "ticketUrl": "https://www.mezz.nl/event/kevin-morby/26651",
+   "sources": [
+    {
+     "name": "mezz.nl",
+     "sourceId": "26651",
+     "url": "https://www.mezz.nl/programma/kevin-morby/"
+    }
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16"
+  },
+  {
    "id": "7f6a70de3b70306f",
    "title": "Hadestown",
    "artists": [
@@ -183686,6 +185404,39 @@
     }
    ],
    "firstSeen": "2026-12-01",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "bc9607a3f05aa9da",
+   "title": "KEVIN MORBY",
+   "artists": [
+    {
+     "name": "KEVIN MORBY"
+    }
+   ],
+   "venueId": "hedon",
+   "venueName": "Hedon",
+   "city": "Zwolle",
+   "country": "NL",
+   "start": "2027-08-08T20:30:00+02:00",
+   "hasTime": true,
+   "status": "gepland",
+   "onSaleStart": "2026-12-18T08:00:00Z",
+   "category": "muziek",
+   "genre": "Concert",
+   "musicGenres": [
+    "Rock",
+    "Folk & singer-songwriter"
+   ],
+   "ticketUrl": "https://shop.tickets.cm.com/019dd240-186c-de5b-22f2-2837d66b761d",
+   "sources": [
+    {
+     "name": "hedon-zwolle.nl",
+     "sourceId": "33167",
+     "url": "https://www.hedon-zwolle.nl/voorstelling/33167/kevin-morby"
+    }
+   ],
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -185486,6 +187237,34 @@
     }
    ],
    "firstSeen": "2026-11-26",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "24f1cdc923a09c2f",
+   "title": "Sunday Sessions The Billy Joel Experience",
+   "artists": [
+    {
+     "name": "Sunday Sessions The Billy Joel Experience"
+    }
+   ],
+   "venueId": "patronaat",
+   "venueName": "Patronaat",
+   "city": "Haarlem",
+   "country": "NL",
+   "start": "2027-09-12T12:00:00+02:00",
+   "hasTime": false,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Concert",
+   "ticketUrl": "https://patronaat.nl/event/sunday-sessions-the-billy-joel-experience-12-09-27/",
+   "sources": [
+    {
+     "name": "patronaat.nl",
+     "sourceId": "https://patronaat.nl/event/sunday-sessions-the-billy-joel-experience-12-09-27/",
+     "url": "https://patronaat.nl/event/sunday-sessions-the-billy-joel-experience-12-09-27/"
+    }
+   ],
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -188078,6 +189857,38 @@
    "lastSeen": "2026-12-16"
   },
   {
+   "id": "6cf2a93fb642226d",
+   "title": "Il Volo",
+   "artists": [
+    {
+     "name": "Il Volo"
+    }
+   ],
+   "venueId": "afas-live",
+   "venueName": "AFAS Live",
+   "city": "Amsterdam",
+   "country": "NL",
+   "start": "2027-10-02T12:00:00+02:00",
+   "hasTime": false,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Concert",
+   "musicGenres": [
+    "Pop"
+   ],
+   "ticketUrl": "https://www.ticketmaster.nl/artist/il-volo-tickets/863308",
+   "imageUrl": "https://www.afaslive.nl/files/Agenda/2027/Il-Volo.png",
+   "sources": [
+    {
+     "name": "afaslive.nl",
+     "sourceId": "6302684",
+     "url": "https://www.afaslive.nl/agenda/il-volo"
+    }
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16"
+  },
+  {
    "id": "eead275105f15f41",
    "title": "KPOP DEMON HUNTERS",
    "artists": [
@@ -188343,7 +190154,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "9b906e877fa01952",
@@ -188585,6 +190396,40 @@
     }
    ],
    "firstSeen": "2026-11-25",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "ea8810a9863c5be4",
+   "title": "Siamese",
+   "artists": [
+    {
+     "name": "Siamese"
+    },
+    {
+     "name": "Plus support"
+    }
+   ],
+   "venueId": "dynamo-eindhoven",
+   "venueName": "Dynamo",
+   "city": "Eindhoven",
+   "country": "NL",
+   "start": "2027-10-04T12:00:00+02:00",
+   "hasTime": false,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Concert",
+   "musicGenres": [
+    "Metal & punk"
+   ],
+   "ticketUrl": "https://www.dynamo-eindhoven.nl/evenement/siamese-2027/",
+   "sources": [
+    {
+     "name": "dynamo-eindhoven.nl",
+     "sourceId": "https://www.dynamo-eindhoven.nl/evenement/siamese-2027/|2027-10-04T12:00:00+02:00",
+     "url": "https://www.dynamo-eindhoven.nl/evenement/siamese-2027/"
+    }
+   ],
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -190239,6 +192084,35 @@
     }
    ],
    "firstSeen": "2026-11-25",
+   "lastSeen": "2026-12-16"
+  },
+  {
+   "id": "c38a221e56a8156a",
+   "title": "SYNTHONY",
+   "artists": [
+    {
+     "name": "SYNTHONY"
+    }
+   ],
+   "venueId": "afas-live",
+   "venueName": "AFAS Live",
+   "city": "Amsterdam",
+   "country": "NL",
+   "start": "2027-10-16T12:00:00+02:00",
+   "hasTime": false,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Concert",
+   "ticketUrl": "https://www.ticketmaster.nl/event/synthony-tickets/1389654984?language=en-us",
+   "imageUrl": "https://www.afaslive.nl/files/Agenda/2027/10.-Oktober/SYNTHONY.png",
+   "sources": [
+    {
+     "name": "afaslive.nl",
+     "sourceId": "6302670",
+     "url": "https://www.afaslive.nl/agenda/synthony"
+    }
+   ],
+   "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-16"
   },
   {
@@ -192914,6 +194788,34 @@
    "lastSeen": "2026-12-16"
   },
   {
+   "id": "2686eaa8d9be009f",
+   "title": "Sunday sessions Supertribute",
+   "artists": [
+    {
+     "name": "Sunday sessions Supertribute"
+    }
+   ],
+   "venueId": "patronaat",
+   "venueName": "Patronaat",
+   "city": "Haarlem",
+   "country": "NL",
+   "start": "2027-11-07T12:00:00+01:00",
+   "hasTime": false,
+   "status": "gepland",
+   "category": "muziek",
+   "genre": "Concert",
+   "ticketUrl": "https://patronaat.nl/event/sunday-sessions-supertribute-07-11-27/",
+   "sources": [
+    {
+     "name": "patronaat.nl",
+     "sourceId": "https://patronaat.nl/event/sunday-sessions-supertribute-07-11-27/",
+     "url": "https://patronaat.nl/event/sunday-sessions-supertribute-07-11-27/"
+    }
+   ],
+   "firstSeen": "2026-12-16",
+   "lastSeen": "2026-12-16"
+  },
+  {
    "id": "b8f828fc5b8f01b4",
    "title": "Walter Trout",
    "artists": [
@@ -193985,7 +195887,7 @@
     }
    ],
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "5131bfa2a9e2308c",
@@ -198769,7 +200671,7 @@
     }
    ],
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-14"
+   "lastSeen": "2026-12-16"
   },
   {
    "id": "13f36740c54efdc8",
