@@ -1,6 +1,6 @@
 # Categorie: twijfelgevallen
 
-Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-17).
+Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-18).
 Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-correcties.yml`.
 
 ## ziggodome.nl (3)
@@ -9,7 +9,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Electric Callboy
 - Powerwolf
 
-## afaslive.nl (66)
+## afaslive.nl (67)
 
 - 20 JAAR 3JS
 - All Time Low
@@ -34,6 +34,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Famke Louise
 - Five Finger Death Punch
 - Frieren - Beyond Journey's End
+- Gilberto Santa Rosa
 - Gipsy Kings by André Reyes
 - HAEVN
 - Hannah Mae
@@ -86,7 +87,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 
 - Oranje Fonds 25 jaar
 
-## 013.nl (105)
+## 013.nl (103)
 
 - 16 Horsepower
 - 40UP - Big Bang
@@ -145,7 +146,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Level 42
 - Morrissey
 - Mula
-- My Baby
 - NO BARRIER
 - Only 10s
 - PIÑA
@@ -177,7 +177,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - The James Brown Experience
 - The Pogues
 - The Warning
-- Thijs Boontjes
 - This Is Lenny Jay's Michael
 - Tiny Housesessions
 - Tommy Tilburg
@@ -216,7 +215,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - VroegZat
 - Y2Kerst
 
-## iamsterdam.com (420)
+## iamsterdam.com (418)
 
 - 10! WIE NIET WEG IS, IS GEZIEN! 10 jaar Smartlappen Karaoke in Paradiso!
 - 3OH!3
@@ -306,6 +305,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Dayseeker
 - De Grote Zeppos Kerstshow
 - Dea Matrona
+- Dear Silas
 - Declan J Donovan
 - Dekker
 - Delta Goodrem
@@ -359,7 +359,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Girl In The Year Above
 - Girls of The Internet
 - Glen Matlock - Opening 50 Jaar Punk in Paradiso
-- Gotu Jim + IGOR
 - HENGE
 - Haiden Henderson
 - Hang Massive
@@ -466,6 +465,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Milolaathetlukken
 - Mo & The Habibs
 - Modeselektor
+- Moi Dix Mois
 - Mood Bored
 - Morat
 - Mortimer
@@ -569,7 +569,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Stephen Lynch
 - Stereo MC's
 - Storm Seeker
-- Studentenfeest Media College
 - Suzane
 - Sven Cilliers
 - Sven Ross
@@ -584,7 +583,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - The Buoys
 - The Chats
 - The Horse Company
-- The Klittens - Klitfest
 - The Last Internationale
 - The Lilacs
 - The Mary Wallopers
@@ -636,7 +634,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - gladde paling presenteert: VISSA
 - paris jackson
 - plonki
-- schoolfeest ALASCA
 - uwase
 
 ## gashouder.nl (26)
@@ -668,7 +665,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Ziggy Alberts
 - sor
 
-## paard.nl (113)
+## paard.nl (115)
 
 - 40UP
 - 80S VERANTWOORD
@@ -684,7 +681,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - CALEB CAUDLE
 - CESAR: HET VERHAAL VAN EEN DRUMMER
 - CHEF’SPECIAL
-- CITY OF THE SUN
 - CLOUSEAU IN AMARE
 - DAN CROLL
 - DANNY BRYANT
@@ -714,14 +710,15 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - JOHN ILLSLEY [CANCELLED]
 - JOSHUA RADIN
 - JUNGLE BY NIGHT
+- KENNEN JULLIE DEZE NOG?
 - KENSINGTON
 - KENSINGTON SUCCESOPTIE
 - KIM CHURCHILL
 - KIM WILDE
 - KOVACS
-- LA PEGATINA
 - MAMA AFRICA
 - MARK EITZEL
+- MICHAEL PRINS
 - MICK FLANNERY
 - MIDGE URE
 - MILES O’BRIEN
@@ -742,10 +739,12 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - PERSONAL TRAINER
 - PHILINE
 - PIETERNEL
+- Paardcafé: Aller Luids het nieuwe jaar in.
 - Paardcafé: Een Fabelachtige kerst
 - Paardcafé: Fabel
 - Paardcafé: Gettin 80s 90s Wit it!
 - Paardcafé: Hard & Heavy
+- Paardcafé: MASSA albumrelase
 - Paardcafé: Magazines
 - Paardcafé: Me Buurmeisje
 - Paardcafé: Mic Drop (kerst editie)
@@ -803,7 +802,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - VROEGZAT
 - WORLD OF DANCE NETHERLANDS - REGIONAL QUALIFIER 2
 
-## patronaat.nl (40)
+## patronaat.nl (41)
 
 - Any Given Day
 - As Everything Unfolds
@@ -837,6 +836,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Show Me The Body + Torena
 - SiM + The Haunt
 - Sivert Høyem + support
+- SpoorBijster – 1 Year Anniversary
 - State Power + Ker Ker
 - StonerGrungeFest met 22AD, Baardvader, Sustain
 - Sunday Sessions Memories of Earth & Fire
@@ -880,12 +880,12 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Groeten uit Zingelong
 - Heideroosjes
 - Het Nest 10 jaar
-- Isabèl Usher
 - Kiss Kiss
 - Kovacs
 - Neurosis
 - New Cool Collective
 - Parasol NYE
+- Planet Rose
 - Pussy Riot: Riot Days
 - REZN
 - Science & Cocktails
@@ -966,17 +966,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Internationale Vrouwendag Limburg 2027
 - Knipa meets Ploum
 
-## theaterroermond.nl (8)
-
-- Johnny de Mol
-- Kerst in "de Royal"
-- Lachenderwies
-- Limburgse Buuttekampioensjappe 2027
-- Mariska Bauer
-- Rob Kemps
-- SJANS!
-- Simsala Saartje & het cijferstrand
-
 ## delamar.nl (10)
 
 - An evening with April: Een spelshow met variété en prijzen
@@ -990,7 +979,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Rob Kemps: Laat me niet alleen
 - Ruben Terlou & Jelle Brandt Corstius: Op reis door een nieuwe wereld
 
-## stadsschouwburg-utrecht.nl (17)
+## stadsschouwburg-utrecht.nl (16)
 
 - Berit Companjen, Fimme Bakker, Bob Koomen e.a.: Lachen met Volle Mond #3
 - Editie Blauw: Wijn & Spijs – Geuren en kleuren
@@ -1003,18 +992,18 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Innovation:Lab e.a.: CTRL ALT PLAY - PROgram
 - L3B.AGENCY: L3B.BOOST & BITES: LOCK IN SEASON
 - Maxime Vandommele & wisselende makers: De Werkplaats #4
-- Talent van het moment: The Future is Now #27
 - Talent van het moment: The Future is Now #28
 - Terug naar de toekomst: Voorproevers #2
 - Utrecht4GlobalGoals en Stadsschouwburg Utrecht: U-café #3: Woning gezocht
 - Utrechts Sprookjestheater: De Gelaarsde Kat
 - Verkennen Mars: Voorproevers #3
 
-## schouwburgconcertzaaltilburg.nl (156)
+## schouwburgconcertzaaltilburg.nl (157)
 
 - 20 jaar 3JS
 - 40 jaar Rowwen Hèze: Rhobijn
 - 75-jarig jubileum van de Efteling: Darkride
+- Al het blauw van de hemel: Buddy Vedder & Shelley Bos
 - Alaa Shehada: The Bridge
 - Alex Agnew: No More Heroes
 - Alexander Wurz & Die Egerländer Musikanten - Das Original: Egerländer Weihnacht
@@ -1178,11 +1167,10 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Melancholia: Fee Suzanne de Ruiter
 - Mimetheatergroep Bambie: Bambie speelt Bambi
 
-## ekko.nl (3)
+## ekko.nl (2)
 
 - Amber Arcades, I am Oak & The T.S. Eliot Appreciation Society
 - Class of 2027
-- Omroep EKKO: YOSHI
 
 ## dynamo-eindhoven.nl (6)
 
@@ -1193,13 +1181,14 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Own The Spot: Indoor Edition
 - SOLUNAR INVITES SUNTRIP RECORDS
 
-## visitgroningen.nl (64)
+## visitgroningen.nl (65)
 
 - 3JS – 20 jaar 3JS
 - ABBA The Music – From Waterloo to Dancing Queen
 - Alice Cooper
 - ArtOranje 2027
 - Autosalon van het Noorden 2027
+- Bee Gees by Maincourse - You should Be Dancing
 - Carmina Burana
 - Charly Luske - The Story of George Michael
 - Christel de Laat - Kende da!? (UITVERKOCHT)
@@ -1282,12 +1271,13 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - MANIFEST
 - TAYC
 
-## rheinenergiestadion.de (4)
+## rheinenergiestadion.de (5)
 
 - Kraftklub
 - LOSS MER WEIHNACHTSLEEDER SINGE 2026
 - LOSS MER WEIHNACHTSLEEDER SINGE 2026 - Zusatzshow
 - Querbeat
+- Scooter
 
 ## mitsubishi-electric-halle.de (1)
 
@@ -1332,9 +1322,8 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Till Lindemann
 - ZAH1DE
 
-## grugahalle.de (9)
+## grugahalle.de (8)
 
-- Das große Familien-Event – WEIHNACHTSSINGEN IN ESSEN
 - FEUERSCHWANZ - METFEST
 - Johann König - Heute ein König
 - Mario Barth - "Männer sind anstrengend, sagen die Frauen"

@@ -260,6 +260,13 @@
   "dance": [],
   "itunes": "2026-11-27"
  },
+ "absolutely": {
+  "mbid": "30ef765d-f7bb-4e7e-8972-13be03aa4f2c",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-18",
+  "itunes": "2026-12-18"
+ },
  "absolutely floyd": {
   "mbid": "c94d7829-7723-49bd-a38c-7d39f362dc63",
   "genres": [],
@@ -325,6 +332,15 @@
  "adele tribute abgesagt": {
   "genres": [],
   "checked": "2026-11-26"
+ },
+ "adult": {
+  "mbid": "ee4833d6-d338-4977-8842-85530515d0fa",
+  "genres": [
+   "Pop"
+  ],
+  "dance": [],
+  "checked": "2026-12-18",
+  "from": "musicbrainz"
  },
  "afem syko": {
   "mbid": "2a8df2e3-03ca-4df2-9e62-f7bbb43f5186",
@@ -559,6 +575,15 @@
   "dance": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "alice cooper": {
+  "mbid": "4d7928cd-7ed2-4282-8c29-c0c9f966f1bd",
+  "genres": [
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-12-18",
+  "from": "musicbrainz"
  },
  "alice mae": {
   "mbid": "620ec99c-2d1d-4be2-89d4-9376486d9493",
@@ -1760,6 +1785,16 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "bcco": {
+  "mbid": "c8049009-6791-4336-b3d5-fc851d57cc56",
+  "genres": [
+   "Dance & DJ"
+  ],
+  "dance": [],
+  "checked": "2026-12-18",
+  "from": "itunes",
+  "itunes": "2026-12-18"
+ },
  "bdrmm": {
   "mbid": "0892e729-9af9-4746-8534-73cd0586347a",
   "genres": [
@@ -2184,6 +2219,16 @@
   "dance": [],
   "checked": "2026-12-04",
   "itunes": "2026-12-04"
+ },
+ "birdpen": {
+  "mbid": "ff3213d2-d38e-4d39-b67e-1a1b8abc65c3",
+  "genres": [
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-12-18",
+  "from": "itunes",
+  "itunes": "2026-12-18"
  },
  "bjorn van der doelen and de huursoldaten": {
   "genres": [],
@@ -3825,6 +3870,18 @@
   "checked": "2026-12-16",
   "itunes": "2026-12-16"
  },
+ "cynthia spiering": {
+  "mbid": "e0210f54-ba00-427d-937b-1386a1cda385",
+  "genres": [
+   "Dance & DJ"
+  ],
+  "dance": [
+   "Techno"
+  ],
+  "checked": "2026-12-18",
+  "from": "itunes",
+  "itunes": "2026-12-18"
+ },
  "d fence": {
   "mbid": "0f3a7327-c439-4333-8101-3c974ad26b70",
   "genres": [
@@ -4439,6 +4496,20 @@
   "genres": [],
   "dance": [],
   "checked": "2026-11-26"
+ },
+ "dear silas": {
+  "mbid": "f8d78c5e-fcdb-4f6d-9a45-da652df9e350",
+  "genres": [
+   "Hiphop & R&B"
+  ],
+  "dance": [],
+  "checked": "2026-12-18",
+  "from": "musicbrainz"
+ },
+ "decades 11r band stichting opporta": {
+  "genres": [],
+  "checked": "2026-12-18",
+  "itunes": "2026-12-18"
  },
  "declan j donovan": {
   "mbid": "74710ebf-3afd-4f4c-9280-a401a47136ae",
@@ -5173,6 +5244,16 @@
   "from": "itunes",
   "itunes": "2026-12-05"
  },
+ "drum and beeker": {
+  "mbid": "1c36bba0-98eb-4634-bfe7-b0d575830293",
+  "genres": [
+   "Jazz, soul & blues"
+  ],
+  "dance": [],
+  "checked": "2026-12-18",
+  "from": "itunes",
+  "itunes": "2026-12-18"
+ },
  "dry land and marquee square heroes": {
   "genres": [],
   "checked": "2026-11-27",
@@ -5731,6 +5812,16 @@
   "dance": [],
   "itunes": "2026-11-27"
  },
+ "equalz": {
+  "mbid": "3121aeb1-b231-48e0-9ae5-cd9a0e00e9ec",
+  "genres": [
+   "Pop",
+   "Hiphop & R&B"
+  ],
+  "dance": [],
+  "checked": "2026-12-18",
+  "from": "musicbrainz"
+ },
  "erasmus at dark": {
   "genres": [],
   "checked": "2026-11-28",
@@ -6099,6 +6190,13 @@
   "checked": "2026-11-26",
   "from": "itunes",
   "itunes": "2026-11-27"
+ },
+ "fenna": {
+  "mbid": "35bcf53c-f884-4d4a-9699-799b6314e2c5",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-18",
+  "itunes": "2026-12-18"
  },
  "feuerengel": {
   "mbid": "59eebbfc-ee27-41c4-a50d-2108065fb433",
@@ -6779,6 +6877,15 @@
   "checked": "2026-11-27",
   "from": "musicbrainz"
  },
+ "gilberto santa rosa": {
+  "mbid": "de13522c-692e-4755-955e-dc931fea4e2b",
+  "genres": [
+   "Wereld & latin"
+  ],
+  "dance": [],
+  "checked": "2026-12-18",
+  "from": "musicbrainz"
+ },
  "giles corey": {
   "mbid": "d9225474-b3c0-439a-bb3a-cbb34977bc7b",
   "genres": [
@@ -7021,6 +7128,11 @@
   ],
   "dance": [],
   "checked": "2026-11-27"
+ },
+ "gustavo barrientos wesselink": {
+  "genres": [],
+  "checked": "2026-12-18",
+  "itunes": "2026-12-18"
  },
  "gusted": {
   "mbid": "b7371f98-d3b4-4294-86af-4049c84ccf3d",
@@ -7673,6 +7785,11 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "hollywood undead eu uk 2027 support solence": {
+  "genres": [],
+  "checked": "2026-12-18",
+  "itunes": "2026-12-18"
+ },
  "holy shit show": {
   "genres": [],
   "checked": "2026-12-03",
@@ -7688,6 +7805,11 @@
   "checked": "2026-12-08",
   "from": "musicbrainz",
   "itunes": "2026-12-08"
+ },
+ "home alone in concert": {
+  "genres": [],
+  "checked": "2026-12-18",
+  "itunes": "2026-12-18"
  },
  "home grown sessions 32": {
   "genres": [],
@@ -8544,6 +8666,13 @@
   "dance": [],
   "checked": "2026-11-26"
  },
+ "jaro": {
+  "mbid": "8f7f570f-ec9c-4515-922a-2d95bb9f7445",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-18",
+  "itunes": "2026-12-18"
+ },
  "jason": {
   "genres": [
    "Hiphop & R&B"
@@ -9113,6 +9242,15 @@
   ],
   "dance": [],
   "checked": "2026-11-27",
+  "from": "musicbrainz"
+ },
+ "jose james": {
+  "mbid": "481c8894-c898-4332-8882-db5a90c318e1",
+  "genres": [
+   "Jazz, soul & blues"
+  ],
+  "dance": [],
+  "checked": "2026-12-18",
   "from": "musicbrainz"
  },
  "josh rouse": {
@@ -9987,6 +10125,17 @@
   "checked": "2026-11-28",
   "from": "musicbrainz"
  },
+ "kontravoid": {
+  "mbid": "a90da468-5d4f-482d-9f90-c4d52b3ee33a",
+  "genres": [
+   "Dance & DJ"
+  ],
+  "dance": [
+   "Techno"
+  ],
+  "checked": "2026-12-18",
+  "from": "musicbrainz"
+ },
  "kookworkshop kerst peel en maas": {
   "genres": [],
   "checked": "2026-11-27",
@@ -10097,6 +10246,11 @@
   ],
   "dance": [],
   "checked": "2026-11-27"
+ },
+ "kruder and dorfmeister inside": {
+  "genres": [],
+  "checked": "2026-12-18",
+  "itunes": "2026-12-18"
  },
  "kruelty all day long": {
   "genres": [],
@@ -10496,6 +10650,16 @@
   "dance": [],
   "checked": "2026-11-27",
   "from": "musicbrainz"
+ },
+ "liam st john": {
+  "mbid": "95b2a76b-8212-4164-9415-865a7145777c",
+  "genres": [
+   "Jazz, soul & blues"
+  ],
+  "dance": [],
+  "checked": "2026-12-18",
+  "from": "itunes",
+  "itunes": "2026-12-18"
  },
  "library card": {
   "mbid": "8c9b4f42-36a8-47b0-a0b2-e49e7fa56534",
@@ -11517,6 +11681,11 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "melodies without borders mo and kush band feat ebaah monther": {
+  "genres": [],
+  "checked": "2026-12-18",
+  "itunes": "2026-12-18"
+ },
  "meltheads": {
   "mbid": "5f32f19b-e308-4047-8af4-1b469b8319a6",
   "genres": [
@@ -11817,6 +11986,18 @@
   "from": "itunes",
   "itunes": "2026-11-27"
  },
+ "midnight star": {
+  "mbid": "3d30a740-e36b-45b9-a395-a3b3696d1d7c",
+  "genres": [
+   "Hiphop & R&B",
+   "Dance & DJ"
+  ],
+  "dance": [
+   "Disco"
+  ],
+  "checked": "2026-12-18",
+  "from": "musicbrainz"
+ },
  "midwinter prog festival": {
   "genres": [],
   "checked": "2026-11-26",
@@ -11987,6 +12168,15 @@
   "from": "musicbrainz",
   "itunes": "2026-11-27"
  },
+ "moi dix mois": {
+  "mbid": "935d146a-ab8a-4745-b4c4-6043d4cc15c4",
+  "genres": [
+   "Metal & punk"
+  ],
+  "dance": [],
+  "checked": "2026-12-18",
+  "from": "musicbrainz"
+ },
  "mondo generator": {
   "mbid": "ddfa5ecf-fa16-4941-9573-a7897424d33b",
   "genres": [
@@ -12056,6 +12246,16 @@
   ],
   "dance": [],
   "checked": "2026-12-09",
+  "from": "musicbrainz"
+ },
+ "morat": {
+  "mbid": "664f5669-a550-49fc-a38c-951594ddc9a4",
+  "genres": [
+   "Wereld & latin",
+   "Pop"
+  ],
+  "dance": [],
+  "checked": "2026-12-18",
   "from": "musicbrainz"
  },
  "more": {
@@ -12838,6 +13038,15 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "northlane": {
+  "mbid": "f4e44995-1890-42a0-a6c1-9185b71655fa",
+  "genres": [
+   "Metal & punk"
+  ],
+  "dance": [],
+  "checked": "2026-12-18",
+  "from": "musicbrainz"
+ },
  "nos ku nos": {
   "genres": [],
   "checked": "2026-11-26",
@@ -13038,6 +13247,11 @@
   "dance": [],
   "checked": "2026-12-16",
   "from": "musicbrainz"
+ },
+ "octave one live": {
+  "genres": [],
+  "checked": "2026-12-18",
+  "itunes": "2026-12-18"
  },
  "odetari": {
   "mbid": "2d8be86e-dccf-481a-a01c-faf9e48edd6d",
@@ -13456,6 +13670,11 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "paard360": {
+  "genres": [],
+  "checked": "2026-12-18",
+  "itunes": "2026-12-18"
  },
  "paardcafe": {
   "genres": [],
@@ -14073,6 +14292,11 @@
   "checked": "2026-11-26",
   "itunes": "2026-11-27"
  },
+ "planet rose": {
+  "genres": [],
+  "checked": "2026-12-18",
+  "itunes": "2026-12-18"
+ },
  "platenbeurs xxl": {
   "genres": [],
   "checked": "2026-11-27"
@@ -14125,6 +14349,16 @@
   ],
   "dance": [],
   "checked": "2026-11-27",
+  "from": "musicbrainz"
+ },
+ "pond": {
+  "mbid": "69ac44f7-c80d-47b4-9bc8-fcc758d209e6",
+  "genres": [
+   "Rock",
+   "Pop"
+  ],
+  "dance": [],
+  "checked": "2026-12-18",
   "from": "musicbrainz"
  },
  "popradar academy": {
@@ -14212,6 +14446,16 @@
   "dance": [],
   "checked": "2026-11-26",
   "itunes": "2026-11-27"
+ },
+ "primus": {
+  "mbid": "84dc4f23-c0b8-4fe1-bbca-a3993ddc8fc2",
+  "genres": [
+   "Rock",
+   "Jazz, soul & blues"
+  ],
+  "dance": [],
+  "checked": "2026-12-18",
+  "from": "musicbrainz"
  },
  "prins s en de geit": {
   "mbid": "6d1c4597-3a01-4662-a63b-04fba193e248",
@@ -14478,6 +14722,16 @@
  "rabo open stage jen": {
   "genres": [],
   "checked": "2026-11-26"
+ },
+ "rachel chinouriri": {
+  "mbid": "bb2b7bbf-75e5-43f8-8a9f-7769ae7d832a",
+  "genres": [
+   "Pop",
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-12-18",
+  "from": "musicbrainz"
  },
  "racoon": {
   "mbid": "1386778e-e0ca-460f-8a6a-e09c21b2b079",
@@ -15587,6 +15841,23 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "science and cocktails": {
+  "genres": [],
+  "checked": "2026-12-18",
+  "itunes": "2026-12-18"
+ },
+ "scooter": {
+  "mbid": "83e59f23-3b0b-4304-834d-5bcafd5df6d2",
+  "genres": [
+   "Dance & DJ"
+  ],
+  "dance": [
+   "Techno",
+   "Hardstyle & hardcore"
+  ],
+  "checked": "2026-12-18",
+  "from": "musicbrainz"
+ },
  "scorpion gang": {
   "mbid": "286cb279-b93b-44ab-8613-c99cd556b578",
   "genres": [
@@ -16354,6 +16625,11 @@
   "checked": "2026-11-27",
   "from": "musicbrainz"
  },
+ "soulful sessions": {
+  "genres": [],
+  "checked": "2026-12-18",
+  "itunes": "2026-12-18"
+ },
  "soundworks eindpresentatie": {
   "genres": [],
   "checked": "2026-12-14",
@@ -16460,6 +16736,11 @@
    "Hardstyle & hardcore"
   ],
   "checked": "2026-11-26"
+ },
+ "spoorbijster": {
+  "genres": [],
+  "checked": "2026-12-18",
+  "itunes": "2026-12-18"
  },
  "sportgala groningen": {
   "genres": [],
@@ -16658,6 +16939,11 @@
   "dance": [],
   "checked": "2026-11-26"
  },
+ "stichting appeltaartconcerten": {
+  "genres": [],
+  "checked": "2026-12-18",
+  "itunes": "2026-12-18"
+ },
  "stichting cultuur opmaat en harmonie st joseph": {
   "genres": [],
   "checked": "2026-11-27",
@@ -16838,6 +17124,16 @@
   "checked": "2026-12-16",
   "itunes": "2026-12-16"
  },
+ "sunday sessions supertribute": {
+  "genres": [],
+  "checked": "2026-12-18",
+  "itunes": "2026-12-18"
+ },
+ "sunday sessions the billy joel": {
+  "genres": [],
+  "checked": "2026-12-18",
+  "itunes": "2026-12-18"
+ },
  "sundaze": {
   "mbid": "044adebb-c4b0-49d3-8a55-0ddb8af65755",
   "genres": [
@@ -16982,6 +17278,13 @@
  "symposium sportgala 2026": {
   "genres": [],
   "checked": "2026-11-27"
+ },
+ "synthony": {
+  "mbid": "fc41c6a8-0a8e-4d67-9d1b-1ebd135f6ac4",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-18",
+  "itunes": "2026-12-18"
  },
  "szn4 i fear tour": {
   "genres": [],
@@ -17465,6 +17768,16 @@
   "dance": [],
   "checked": "2026-11-26"
  },
+ "the chats": {
+  "mbid": "aafe3816-2d68-4528-adda-d68514c940d4",
+  "genres": [
+   "Rock",
+   "Metal & punk"
+  ],
+  "dance": [],
+  "checked": "2026-12-18",
+  "from": "musicbrainz"
+ },
  "the chemical brothers": {
   "mbid": "1946a82a-f927-40c2-8235-38d64f50d043",
   "genres": [
@@ -17849,6 +18162,15 @@
   "from": "itunes",
   "itunes": "2026-12-14"
  },
+ "the mission": {
+  "mbid": "d85e95a3-07c7-4c04-a411-234290615113",
+  "genres": [
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-12-18",
+  "from": "musicbrainz"
+ },
  "the musical story of elvis": {
   "genres": [],
   "checked": "2026-11-26",
@@ -18028,6 +18350,11 @@
   "dance": [],
   "checked": "2026-11-26",
   "itunes": "2026-11-27"
+ },
+ "the soulful sessions": {
+  "genres": [],
+  "checked": "2026-12-18",
+  "itunes": "2026-12-18"
  },
  "the sound of springsteen": {
   "mbid": "eef04f14-2dad-4da2-93a6-e858ba16616c",
@@ -18460,7 +18787,8 @@
   "mbid": "bd138d49-92bc-4f4c-978b-6d91ba48b66f",
   "genres": [],
   "dance": [],
-  "checked": "2026-11-26"
+  "checked": "2026-11-26",
+  "itunes": "2026-12-18"
  },
  "tompuss": {
   "genres": [
@@ -19058,6 +19386,11 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "vier 32 jaar dans": {
+  "genres": [],
+  "checked": "2026-12-18",
+  "itunes": "2026-12-18"
+ },
  "vier jahreszeiten": {
   "genres": [],
   "checked": "2026-11-27",
@@ -19501,6 +19834,15 @@
   "checked": "2026-11-26",
   "itunes": "2026-11-27"
  },
+ "wolf parade": {
+  "mbid": "b7ddce8b-9e5c-46bd-9d33-41b134ce1a7f",
+  "genres": [
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-12-18",
+  "from": "musicbrainz"
+ },
  "wolvenroedel 3 familiar music": {
   "genres": [],
   "checked": "2026-11-27",
@@ -19592,6 +19934,17 @@
  "yalda w jooon": {
   "genres": [],
   "checked": "2026-11-27"
+ },
+ "years of denial": {
+  "mbid": "6b63d15d-10d1-45ff-a59d-966a5f093b6f",
+  "genres": [
+   "Dance & DJ"
+  ],
+  "dance": [
+   "Techno"
+  ],
+  "checked": "2026-12-18",
+  "from": "musicbrainz"
  },
  "yentl en de boer": {
   "mbid": "c98c5e6d-95a5-4b2b-be14-ecad9a39c7ef",
