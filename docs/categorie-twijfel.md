@@ -1,6 +1,6 @@
 # Categorie: twijfelgevallen
 
-Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-18).
+Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-19).
 Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-correcties.yml`.
 
 ## ziggodome.nl (3)
@@ -200,7 +200,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - TRAITRS + Cold Union
 - Yves Berendse
 
-## uitagendautrecht.nl (12)
+## uitagendautrecht.nl (10)
 
 - 40UP Big Bang
 - Back To The Disco met Gerard Ekdom
@@ -208,19 +208,16 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Discozwemmen
 - Fiesta Macumba XL
 - Ghosttown
-- Hush
-- Park 6
 - Pop-O-Matic: Kerstspecial
 - SUPERSTRINGS & FRIENDS
 - VroegZat
 - Y2Kerst
 
-## iamsterdam.com (418)
+## iamsterdam.com (417)
 
 - 10! WIE NIET WEG IS, IS GEZIEN! 10 jaar Smartlappen Karaoke in Paradiso!
 - 3OH!3
 - 80's verantwoord
-- 90's NOW
 - ALTÉGO
 - ANNISOKAY
 - Afterhours
@@ -283,6 +280,9 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Chasing Abbey
 - Chat Pile
 - Cheeky Monday
+- Cheeky Monday: ANT TC1!
+- Cheeky Monday: GRIDLOK!
+- Cheeky Monday: MRM COLLECTIVE!
 - Chris Watson
 - Christmas a Gogo
 - Chuwi
@@ -302,7 +302,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Daine
 - Damani
 - Daughtry
-- Dayseeker
 - De Grote Zeppos Kerstshow
 - Dea Matrona
 - Dear Silas
@@ -342,7 +341,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - FPQXL Valentine Special
 - Fat Dog
 - Fata Morgana
-- Fiesta Macumba
 - Fimiguerrero
 - Florence Road
 - Florrie
@@ -351,7 +349,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Freddi invites x No Entry
 - French 79
 - Fright Years
-- Funkshun Nightmarket
 - Gail Ann Dorsey
 - Gerson Main
 - Getdown Services
@@ -376,7 +373,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Homohop
 - Hot Chip
 - House Dance Forever 2027
-- House of LIV
 - ILA
 - Ibibio Sound Machine
 - Imarhan
@@ -458,7 +454,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Marlon Pichel’s Grand Soul Revue
 - Mass Of The Fermenting Dregs
 - Master Wen
-- Mich
 - Mick Flannery
 - Midnight Generation
 - Midnight Star
@@ -578,6 +573,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - TEAM RUSH HOUR XL
 - TONY JUNIOR PRESENTS
 - TX2
+- Taj Farrant
 - Talco
 - TeddyBear
 - The Buoys
@@ -626,6 +622,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - ZERØBPM
 - Zeno
 - Zer00's Heroes
+- Zion Marley
 - Zuco 103
 - almost monday
 - billy woods + Kenny Segal
@@ -636,10 +633,9 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - plonki
 - uwase
 
-## gashouder.nl (26)
+## gashouder.nl (25)
 
 - 2hollis
-- Antoon
 - Ashe
 - BONOBO
 - Berio's Sinfonia
@@ -665,7 +661,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Ziggy Alberts
 - sor
 
-## paard.nl (115)
+## paard.nl (112)
 
 - 40UP
 - 80S VERANTWOORD
@@ -687,7 +683,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - DAVINA MICHELLE
 - DRAUGVEIL
 - DULFER TOTAL RESPONSE!
-- DUNE SESSIONS
 - ERWIN NYHOFF & THE PRODIGAL SONS
 - EXTINCE
 - FATOUMATA DIAWARA
@@ -709,7 +704,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - JOB DUTCHTUBER & BILLY THE KIT
 - JOHN ILLSLEY [CANCELLED]
 - JOSHUA RADIN
-- JUNGLE BY NIGHT
 - KENNEN JULLIE DEZE NOG?
 - KENSINGTON
 - KENSINGTON SUCCESOPTIE
@@ -726,12 +720,12 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - MULA
 - MULA: EXTRA SHOW
 - MUSIC THAT CHANGED THE WORLD #2 [CANCELLED]
-- MY BABY
 - NEW COOL COLLECTIVE
 - NEW WAVE CITY
 - NO BARRIER
 - NUBIYAN TWIST
 - NYE REFLECTIONS 31/12
+- NÜRNBERG
 - OH VOYAGE
 - PAARD VAN STAL
 - PAARD360: HIQPY
@@ -740,16 +734,14 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - PHILINE
 - PIETERNEL
 - Paardcafé: Aller Luids het nieuwe jaar in.
+- Paardcafé: CF98 + Coral Springs
 - Paardcafé: Een Fabelachtige kerst
 - Paardcafé: Fabel
-- Paardcafé: Gettin 80s 90s Wit it!
 - Paardcafé: Hard & Heavy
 - Paardcafé: MASSA albumrelase
 - Paardcafé: Magazines
-- Paardcafé: Me Buurmeisje
 - Paardcafé: Mic Drop (kerst editie)
 - Paardcafé: Mies Luid
-- Paardcafé: Nobra
 - Paardcafé: Old Man’s Riot & Bayline
 - Paardcafé: Pink Veloursss
 - Paardcafé: TEACH
@@ -767,6 +759,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - STONE FOUNDATION
 - SUPAFLY 2027
 - Sniester 2027
+- TAJ FARRANT
 - THE 113
 - THE BIRD EXPERIENCE
 - THE BLACK SEEDS
@@ -783,7 +776,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - WRITERS UNLIMITED X MENSEN ZEGGEN DINGEN
 - YVES BERENDSE
 
-## hedon-zwolle.nl (16)
+## hedon-zwolle.nl (15)
 
 - 40UP
 - CHEF'SPECIAL
@@ -799,7 +792,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - KIIŌTŌ
 - THE FORTUNATE SONS
 - THESE GO TO ELEVEN
-- VROEGZAT
 - WORLD OF DANCE NETHERLANDS - REGIONAL QUALIFIER 2
 
 ## patronaat.nl (41)
@@ -819,7 +811,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Housequake
 - King Buffalo + Spirit Mother
 - Luicidal + Grindpad
-- Miki & Matt Hill All Night
+- Mikki & Matt Hill All Night
 - Moonspell + Iotunn + TodoMal
 - NO BARRIER
 - Netherwilds
@@ -836,7 +828,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Show Me The Body + Torena
 - SiM + The Haunt
 - Sivert Høyem + support
-- SpoorBijster – 1 Year Anniversary
+- SpoorBijster
 - State Power + Ker Ker
 - StonerGrungeFest met 22AD, Baardvader, Sustain
 - Sunday Sessions Memories of Earth & Fire
@@ -860,7 +852,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Voorleesroute
 - Wim Naus en Lottie Boermans
 
-## doornroosje.nl (39)
+## doornroosje.nl (41)
 
 - 40UP
 - Bertolf
@@ -869,15 +861,17 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Clan of Xymox
 - Clean Pete’s Kerstmatinee
 - Clean Pete’s Kerstshow
+- Davina Michelle
 - De Jukebox
 - De Staat
 - Dotan
 - Dressed Like Boys
 - Fatoumata Diawara
-- Fiber
 - Fiesta Macumba
 - Frans Kalf
+- Froday
 - Groeten uit Zingelong
+- HEADS WILL ROLL XL
 - Heideroosjes
 - Het Nest 10 jaar
 - Kiss Kiss
@@ -947,10 +941,9 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Zegevieren met Manieren: Jan Jaap van Weering
 - the Ray-Stabbing Singers: Draadloos
 
-## maaspoort.nl (5)
+## maaspoort.nl (4)
 
 - Kunstbende Limburg Voorronde: Kunstbende Limburg
-- Multi-ontmoeting ‘Zorg voor Elkaar’: Stichting Noemidia en Stichting Wachm
 - S.O.B. Seniorenzitting Jocus: Stichting S.O.B. Venlo en Jocus
 - The Living Room Workshops: By House of Vineyard + House of Confetti
 - Travel Through Time: Moord in Maaspoort
@@ -965,6 +958,16 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Het StreekTheater: Pension Siestermans
 - Internationale Vrouwendag Limburg 2027
 - Knipa meets Ploum
+
+## theaterroermond.nl (7)
+
+- Johnny de Mol
+- Kerst in "de Royal"
+- Lachenderwies
+- Mariska Bauer
+- Rob Kemps
+- SJANS!
+- Simsala Saartje & het cijferstrand
 
 ## delamar.nl (10)
 
@@ -1181,7 +1184,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Own The Spot: Indoor Edition
 - SOLUNAR INVITES SUNTRIP RECORDS
 
-## visitgroningen.nl (65)
+## visitgroningen.nl (66)
 
 - 3JS – 20 jaar 3JS
 - ABBA The Music – From Waterloo to Dancing Queen
@@ -1212,6 +1215,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Dé Groninger Ondernemersavond
 - Efteling vertelt... Baron 1898
 - Esther van der Voort - Mama is Boos
+- Esther van der Voort - Mama is boos
 - Eye of Melian - Forest of Forgetting
 - FEM.Event 2027
 - Girls on Fire 3
@@ -1249,10 +1253,11 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Vlieg Met Me Mee
 - ‘Maris, Wat Eten We Vandaag’  - Mariska Bauer
 
-## visitmaastricht.com (4)
+## visitmaastricht.com (5)
 
 - De Bevers Zijn Er Bijna!
 - Introdans - Swan Lake
+- Revue aon de Maos
 - Sherlock Holmes
 - The Diamond Baritones - Wonderland
 

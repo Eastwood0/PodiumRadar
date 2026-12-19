@@ -552,6 +552,11 @@
   "from": "musicbrainz",
   "itunes": "2026-11-27"
  },
+ "alexander wurz and die egerlander musikanten das original": {
+  "genres": [],
+  "checked": "2026-12-19",
+  "itunes": "2026-12-19"
+ },
  "alexandr misko": {
   "mbid": "bf20775b-54b5-4bcf-9d05-c1906988a474",
   "genres": [],
@@ -1119,6 +1124,16 @@
   "checked": "2026-11-27",
   "from": "musicbrainz"
  },
+ "anton de bruin": {
+  "mbid": "d0782a0e-f8d5-46c3-97bd-f0d4638741fb",
+  "genres": [
+   "Jazz, soul & blues"
+  ],
+  "dance": [],
+  "checked": "2026-12-19",
+  "from": "itunes",
+  "itunes": "2026-12-19"
+ },
  "anton goudsmit en mete erker": {
   "genres": [],
   "checked": "2026-11-27",
@@ -1335,6 +1350,11 @@
   "checked": "2026-11-27",
   "from": "musicbrainz",
   "itunes": "2026-11-27"
+ },
+ "atrip moody mehran rscl b2b from orbit nikki": {
+  "genres": [],
+  "checked": "2026-12-19",
+  "itunes": "2026-12-19"
  },
  "aura": {
   "mbid": "25dff513-38ee-4552-be0a-b8c280e256d9",
@@ -1866,6 +1886,11 @@
   "genres": [],
   "checked": "2026-11-26",
   "itunes": "2026-11-27"
+ },
+ "bee gees by maincourse you should be dancing": {
+  "genres": [],
+  "checked": "2026-12-19",
+  "itunes": "2026-12-19"
  },
  "beestfeest": {
   "genres": [],
@@ -2403,6 +2428,16 @@
   "checked": "2026-11-27",
   "from": "itunes",
   "itunes": "2026-11-27"
+ },
+ "bokkers": {
+  "mbid": "81471477-55c9-4779-8ef7-3241c8e71eaf",
+  "genres": [
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-12-19",
+  "from": "itunes",
+  "itunes": "2026-12-19"
  },
  "bombino": {
   "mbid": "d7613e57-4383-454a-8b26-b1e7c28cb740",
@@ -3485,6 +3520,16 @@
   ],
   "dance": [],
   "checked": "2026-11-27",
+  "from": "musicbrainz"
+ },
+ "cloudy june": {
+  "mbid": "489cd228-1f63-4658-8fcc-d2a05394e526",
+  "genres": [
+   "Pop",
+   "Folk & singer-songwriter"
+  ],
+  "dance": [],
+  "checked": "2026-12-19",
   "from": "musicbrainz"
  },
  "clouseau": {
@@ -4722,6 +4767,11 @@
   "checked": "2026-11-26",
   "itunes": "2026-11-27"
  },
+ "die orsons 20 jahre abschied": {
+  "genres": [],
+  "checked": "2026-12-19",
+  "itunes": "2026-12-19"
+ },
  "die prinzen": {
   "mbid": "a7ebbbb1-d29f-4e4a-8657-e687efc72ac5",
   "genres": [
@@ -4882,6 +4932,15 @@
   "checked": "2026-11-27",
   "from": "musicbrainz"
  },
+ "dirty three": {
+  "mbid": "af8bb921-4d67-4f0d-ba17-6215315f92e4",
+  "genres": [
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-12-19",
+  "from": "musicbrainz"
+ },
  "discozwemmen": {
   "genres": [],
   "checked": "2026-11-27",
@@ -4894,6 +4953,15 @@
   ],
   "dance": [],
   "checked": "2026-12-13",
+  "from": "musicbrainz"
+ },
+ "dj ak": {
+  "mbid": "07b61a22-8b5f-442d-b653-c1ba76ce0065",
+  "genres": [
+   "Hiphop & R&B"
+  ],
+  "dance": [],
+  "checked": "2026-12-19",
   "from": "musicbrainz"
  },
  "dj bone presents": {
@@ -4993,6 +5061,11 @@
   "from": "itunes",
   "itunes": "2026-11-27"
  },
+ "dj school zuid": {
+  "genres": [],
+  "checked": "2026-12-19",
+  "itunes": "2026-12-19"
+ },
  "dj spit b2b victor": {
   "genres": [],
   "checked": "2026-12-05",
@@ -5006,6 +5079,13 @@
  "dj st paul all nighter": {
   "genres": [],
   "checked": "2026-11-26"
+ },
+ "djam": {
+  "mbid": "d4220e9c-b4bf-4d49-ad7b-b84482beebf7",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-19",
+  "itunes": "2026-12-19"
  },
  "djanbe": {
   "genres": [],
@@ -6573,6 +6653,11 @@
   "checked": "2026-12-16",
   "itunes": "2026-12-16"
  },
+ "froday": {
+  "genres": [],
+  "checked": "2026-12-19",
+  "itunes": "2026-12-19"
+ },
  "froukje": {
   "mbid": "64f014d1-9bfe-4093-ae58-1cd2ff5e355e",
   "genres": [
@@ -6814,6 +6899,11 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "get to it soundsystem": {
+  "genres": [],
+  "checked": "2026-12-19",
+  "itunes": "2026-12-19"
  },
  "getdown services": {
   "mbid": "ca57dd61-590f-4605-85ec-72e947a6148b",
@@ -7375,6 +7465,11 @@
   "checked": "2026-12-14",
   "from": "musicbrainz"
  },
+ "heads will roll xl": {
+  "genres": [],
+  "checked": "2026-12-19",
+  "itunes": "2026-12-19"
+ },
  "heartbeat christmas": {
   "genres": [],
   "checked": "2026-11-27",
@@ -7434,6 +7529,15 @@
   ],
   "dance": [],
   "checked": "2026-11-27",
+  "from": "musicbrainz"
+ },
+ "heilung": {
+  "mbid": "e52c3c7a-1ded-49e0-91d3-f627658b3d8a",
+  "genres": [
+   "Folk & singer-songwriter"
+  ],
+  "dance": [],
+  "checked": "2026-12-19",
   "from": "musicbrainz"
  },
  "heinoos xxl proosten op het oosten": {
@@ -7969,6 +8073,17 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "ibibio sound machine": {
+  "mbid": "0ece139d-19a4-44c6-85e6-0406e8055a21",
+  "genres": [
+   "Dance & DJ"
+  ],
+  "dance": [
+   "Disco"
+  ],
+  "checked": "2026-12-19",
+  "from": "musicbrainz"
+ },
  "ice nine kills": {
   "mbid": "d8f0f6ac-a0a7-47bd-9786-f9106d7bdd11",
   "genres": [
@@ -8069,6 +8184,16 @@
   ],
   "dance": [],
   "checked": "2026-11-27",
+  "from": "musicbrainz"
+ },
+ "imarhan": {
+  "mbid": "edf62daa-1425-44bb-8fe3-07499b519472",
+  "genres": [
+   "Jazz, soul & blues",
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-12-19",
   "from": "musicbrainz"
  },
  "imarly": {
@@ -11016,6 +11141,11 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "luminosity 20 years anniversary": {
+  "genres": [],
+  "checked": "2026-12-19",
+  "itunes": "2026-12-19"
+ },
  "luna": {
   "mbid": "dda04604-b50a-4bd1-8780-77564c659dc0",
   "genres": [
@@ -11485,6 +11615,18 @@
   ],
   "dance": [],
   "checked": "2026-11-27",
+  "from": "musicbrainz"
+ },
+ "mass of the fermenting dregs": {
+  "mbid": "1a19b0cd-fa9d-4363-b130-b3eb394cf373",
+  "genres": [
+   "Rock",
+   "Dance & DJ"
+  ],
+  "dance": [
+   "Hardstyle & hardcore"
+  ],
+  "checked": "2026-12-19",
   "from": "musicbrainz"
  },
  "master of film music ennio morricone": {
@@ -12031,6 +12173,11 @@
   "genres": [],
   "checked": "2026-12-01",
   "itunes": "2026-12-01"
+ },
+ "mikki and matt hill": {
+  "genres": [],
+  "checked": "2026-12-19",
+  "itunes": "2026-12-19"
  },
  "miles o brien": {
   "genres": [
@@ -13569,6 +13716,15 @@
   "from": "itunes",
   "itunes": "2026-12-14"
  },
+ "osees": {
+  "mbid": "194272cc-dcc8-4640-a4a6-66da7d250d5c",
+  "genres": [
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-12-19",
+  "from": "musicbrainz"
+ },
  "oshi fest": {
   "genres": [],
   "checked": "2026-11-27",
@@ -13791,6 +13947,15 @@
   ],
   "dance": [],
   "checked": "2026-11-27",
+  "from": "musicbrainz"
+ },
+ "pales": {
+  "mbid": "12e93d72-49ce-4308-b98c-cfbbc0e27a17",
+  "genres": [
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-12-19",
   "from": "musicbrainz"
  },
  "palet lofi new year s eve": {
@@ -15013,6 +15178,11 @@
   "checked": "2026-11-27",
   "from": "musicbrainz"
  },
+ "revue aon de maos": {
+  "genres": [],
+  "checked": "2026-12-19",
+  "itunes": "2026-12-19"
+ },
  "rewind": {
   "mbid": "fef15d2b-17dd-4b57-8e2c-5d70d3f1f4a3",
   "genres": [],
@@ -15366,6 +15536,11 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "rotterdam rave festival 2027 saturday": {
+  "genres": [],
+  "checked": "2026-12-19",
+  "itunes": "2026-12-19"
  },
  "rotterdam rave kick off 2027 by night": {
   "genres": [],
@@ -16630,6 +16805,16 @@
   "checked": "2026-12-18",
   "itunes": "2026-12-18"
  },
+ "souly": {
+  "mbid": "b8f6a4e6-9f53-4789-bbee-2c2491928090",
+  "genres": [
+   "Hiphop & R&B",
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-12-19",
+  "from": "musicbrainz"
+ },
  "soundworks eindpresentatie": {
   "genres": [],
   "checked": "2026-12-14",
@@ -16736,6 +16921,13 @@
    "Hardstyle & hardcore"
   ],
   "checked": "2026-11-26"
+ },
+ "splendid": {
+  "mbid": "578fcf30-a232-4260-8f72-769daac8c908",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-19",
+  "itunes": "2026-12-19"
  },
  "spoorbijster": {
   "genres": [],
@@ -17320,6 +17512,16 @@
   "genres": [],
   "checked": "2026-11-28",
   "itunes": "2026-11-28"
+ },
+ "taj farrant": {
+  "mbid": "9ffbaad7-1653-4178-93b7-e4ea2eacea97",
+  "genres": [
+   "Jazz, soul & blues"
+  ],
+  "dance": [],
+  "checked": "2026-12-19",
+  "from": "itunes",
+  "itunes": "2026-12-19"
  },
  "take it to the limit a celebration of the eagles": {
   "genres": [],
@@ -18635,6 +18837,11 @@
   "from": "itunes",
   "itunes": "2026-11-27"
  },
+ "tien om te zien winter": {
+  "genres": [],
+  "checked": "2026-12-19",
+  "itunes": "2026-12-19"
+ },
  "tijdmachine tour": {
   "genres": [],
   "checked": "2026-11-27",
@@ -19037,6 +19244,13 @@
   "checked": "2026-11-28",
   "itunes": "2026-11-28"
  },
+ "turbobier": {
+  "mbid": "250ace3f-af5a-4d1c-b161-79ccd0a78d8a",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-19",
+  "itunes": "2026-12-19"
+ },
  "turkish masquerade night": {
   "genres": [],
   "checked": "2026-12-10",
@@ -19297,6 +19511,13 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "vapors of morphine": {
+  "mbid": "1dcb52d5-fa4f-4a0b-9872-ba3a05d8961b",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-19",
+  "itunes": "2026-12-19"
  },
  "vasteloavendskonzeet": {
   "genres": [],
@@ -20100,6 +20321,16 @@
   "genres": [],
   "checked": "2026-11-26",
   "itunes": "2026-11-27"
+ },
+ "zion marley": {
+  "mbid": "c3e471c8-fa73-4120-9455-e6e45a6d87c5",
+  "genres": [
+   "Wereld & latin"
+  ],
+  "dance": [],
+  "checked": "2026-12-19",
+  "from": "itunes",
+  "itunes": "2026-12-19"
  },
  "zoe livay": {
   "mbid": "bc399de2-7285-40d4-81e4-1c20ab5cacb5",
