@@ -1,13 +1,7 @@
 # Categorie: twijfelgevallen
 
-Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-19).
+Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-20).
 Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-correcties.yml`.
-
-## ziggodome.nl (3)
-
-- Editors
-- Electric Callboy
-- Powerwolf
 
 ## afaslive.nl (67)
 
@@ -87,7 +81,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 
 - Oranje Fonds 25 jaar
 
-## 013.nl (103)
+## 013.nl (102)
 
 - 16 Horsepower
 - 40UP - Big Bang
@@ -115,7 +109,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - DRAGONFORCE
 - De Feestfabriek
 - De Jukebox
-- De Unie 2026
 - Delain
 - Dotan
 - Draugveil
@@ -200,7 +193,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - TRAITRS + Cold Union
 - Yves Berendse
 
-## uitagendautrecht.nl (10)
+## uitagendautrecht.nl (9)
 
 - 40UP Big Bang
 - Back To The Disco met Gerard Ekdom
@@ -208,12 +201,11 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Discozwemmen
 - Fiesta Macumba XL
 - Ghosttown
-- Pop-O-Matic: Kerstspecial
 - SUPERSTRINGS & FRIENDS
 - VroegZat
 - Y2Kerst
 
-## iamsterdam.com (417)
+## iamsterdam.com (414)
 
 - 10! WIE NIET WEG IS, IS GEZIEN! 10 jaar Smartlappen Karaoke in Paradiso!
 - 3OH!3
@@ -312,7 +304,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Die Spitz
 - Dirty Honey
 - Dirty Three
-- Disco Arabesquo
 - Disco Snolly
 - Distant
 - Dollyfesto
@@ -330,7 +321,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Emei
 - Emeli Sandé
 - Emeli Sandé - Melkweg
-- Emo Night Mainland
 - Encore New Years Eve 2026
 - Eosine
 - Equalz
@@ -441,7 +431,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Loïs Lane
 - LudoWic
 - Luke Winslow-King
-- Luminosity 19 Year Anniversary
 - Luminosity 20 Years Anniversary
 - MC4D
 - MICHA
@@ -486,7 +475,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Ocie Elliott
 - Odetari
 - Omasta
-- Only Fire
 - Original Koffee
 - Orishas
 - Oscar Lindsey
@@ -598,6 +586,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Tonique & Man
 - Tramhaus
 - Trentemøller
+- Tröckener Kecks
 - Tyler Braden
 - Valley
 - Vessbroz presents: NOWRUZ – A New Beginning
@@ -661,7 +650,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Ziggy Alberts
 - sor
 
-## paard.nl (112)
+## paard.nl (110)
 
 - 40UP
 - 80S VERANTWOORD
@@ -737,7 +726,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Paardcafé: CF98 + Coral Springs
 - Paardcafé: Een Fabelachtige kerst
 - Paardcafé: Fabel
-- Paardcafé: Hard & Heavy
 - Paardcafé: MASSA albumrelase
 - Paardcafé: Magazines
 - Paardcafé: Mic Drop (kerst editie)
@@ -754,7 +742,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - SLOMOSA
 - SON MIEUX IN AMARE
 - SPLENDID
-- STATE POWER
 - STEEL PULSE
 - STONE FOUNDATION
 - SUPAFLY 2027
@@ -794,50 +781,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - THESE GO TO ELEVEN
 - WORLD OF DANCE NETHERLANDS - REGIONAL QUALIFIER 2
 
-## patronaat.nl (41)
-
-- Any Given Day
-- As Everything Unfolds
-- Born From Pain + Curselifter + Inherited
-- Complexity Presents: Dragged Into Sunlight + Mizmor + This Gift is a Curse
-- Complexity Presents: Trhä
-- De Grote Kerst Sing-a-Long Show
-- Disco Del Mundo
-- Dream State
-- Fallujah
-- Geannuleerd: KMFDM
-- Genesis Project – Philled with Collins
-- Hagane
-- Housequake
-- King Buffalo + Spirit Mother
-- Luicidal + Grindpad
-- Mikki & Matt Hill All Night
-- Moonspell + Iotunn + TodoMal
-- NO BARRIER
-- Netherwilds
-- Nieuwjaarsgala
-- Nordjevel + Svarttjern + Malphas + Unviar
-- Orden Ogan + Ensiferum + Angus McSix
-- Patronaatje tot t’ Gaatje
-- RAA Finale
-- RAA Night
-- RAA Voorronde 2
-- RAA Voorronde 3
-- REZN + Coltaine
-- Rob Lamberti presents A Celebration of George Michael • PHIL
-- Show Me The Body + Torena
-- SiM + The Haunt
-- Sivert Høyem + support
-- SpoorBijster
-- State Power + Ker Ker
-- StonerGrungeFest met 22AD, Baardvader, Sustain
-- Sunday Sessions Memories of Earth & Fire
-- Sunday Sessions The Billy Joel Experience
-- Sunday sessions Supertribute
-- The Tool Experience (previously The Perfect Tool)
-- Turmion Kätilöt + STAM1NA
-- Wolfheart + In Mourning + Horizon Ignited
-
 ## klokgebouw.nl (6)
 
 - Artsy & Craftsy Market by Abunai
@@ -852,15 +795,13 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Voorleesroute
 - Wim Naus en Lottie Boermans
 
-## doornroosje.nl (41)
+## doornroosje.nl (38)
 
 - 40UP
-- Bertolf
 - CAKE
 - Chef’Special
 - Clan of Xymox
 - Clean Pete’s Kerstmatinee
-- Clean Pete’s Kerstshow
 - Davina Michelle
 - De Jukebox
 - De Staat
@@ -874,7 +815,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - HEADS WILL ROLL XL
 - Heideroosjes
 - Het Nest 10 jaar
-- Kiss Kiss
 - Kovacs
 - Neurosis
 - New Cool Collective
@@ -905,30 +845,10 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Pumpelroze 2027
 - Steve 'n' Seagulls
 
-## mezz.nl (8)
-
-- Aphotik Approach
-- Bonte familiedag
-- D’ort’s Vernissage – Her Story
-- Grôtste Mââuwert
-- Kielekabaal
-- Psynapse
-- Stuiterbal
-- The Dutch Queen
-
 ## spotgroningen.nl (2)
 
 - Thomas van Luyn
 - Vrije Keuze Abonnement
-
-## kattendans.nl (6)
-
-- Bands & Slagwerkgroep Echo der Kempen
-- De Grote Jaren 80 Show
-- Hartstocht
-- Meester Mark
-- Toneelvereniging ’t Abele Spel
-- WensMuziek
 
 ## munttheater.nl (8)
 
@@ -948,21 +868,9 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - The Living Room Workshops: By House of Vineyard + House of Confetti
 - Travel Through Time: Moord in Maaspoort
 
-## plt.nl (8)
-
-- Bachs Weihnachtsoratorium: Heerlense Oratoriumvereniging
-- De Paul achter McCartney
-- De Sjatkis: Leedjes en leidjes oet os sjtad
-- Het Parkstad Limburg Sterreheim Buuttegala
-- Het Sittards KampsVanBaar Buuttegala
-- Het StreekTheater: Pension Siestermans
-- Internationale Vrouwendag Limburg 2027
-- Knipa meets Ploum
-
-## theaterroermond.nl (7)
+## theaterroermond.nl (6)
 
 - Johnny de Mol
-- Kerst in "de Royal"
 - Lachenderwies
 - Mariska Bauer
 - Rob Kemps
@@ -1001,7 +909,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Utrechts Sprookjestheater: De Gelaarsde Kat
 - Verkennen Mars: Voorproevers #3
 
-## schouwburgconcertzaaltilburg.nl (157)
+## schouwburgconcertzaaltilburg.nl (155)
 
 - 20 jaar 3JS
 - 40 jaar Rowwen Hèze: Rhobijn
@@ -1033,7 +941,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Dana Winner: Hartstroom
 - Danny Vera: SINCE 1977
 - David van Rosmalen: Als ik jou was
-- Dawn Brothers & Friends: 50 Years The Last Waltz
 - De Règâhs: Groeten uit Den Haag
 - De Verbouwing: Naar het boek van Saskia Noort
 - De Verleiders: Zoek Dekking
@@ -1104,7 +1011,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Myrte Siebinga: GELUKKIG MAAR
 - Nabil: Daar is hij weer!
 - Nederlands Blazers Ensemble: Rasa & Raga
-- Nederlandse Bachvereniging: Magnificat
 - New European Ensemble & Elaine Mitchener: Mavericks 3: Visions
 - Next to Normal: Willemijn Verkaik, Edwin Jonker e.a.
 - Nhung Dam: Legende van de witte slang
@@ -1175,15 +1081,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Amber Arcades, I am Oak & The T.S. Eliot Appreciation Society
 - Class of 2027
 
-## dynamo-eindhoven.nl (6)
-
-- BIOTOOP
-- HARMONIUM
-- HOME GROWN SESSIONS #33
-- ON THE BLOCK
-- Own The Spot: Indoor Edition
-- SOLUNAR INVITES SUNTRIP RECORDS
-
 ## visitgroningen.nl (66)
 
 - 3JS – 20 jaar 3JS
@@ -1253,13 +1150,12 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Vlieg Met Me Mee
 - ‘Maris, Wat Eten We Vandaag’  - Mariska Bauer
 
-## visitmaastricht.com (5)
+## visitmaastricht.com (4)
 
 - De Bevers Zijn Er Bijna!
 - Introdans - Swan Lake
 - Revue aon de Maos
 - Sherlock Holmes
-- The Diamond Baritones - Wonderland
 
 ## explorebreda.com (Chassé) (2)
 
@@ -1269,12 +1165,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 ## lotto-arena.be (1)
 
 - Natalia
-
-## ing.arena.brussels (3)
-
-- DE MIA’S 2026
-- MANIFEST
-- TAYC
 
 ## rheinenergiestadion.de (5)
 
@@ -1327,9 +1217,8 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Till Lindemann
 - ZAH1DE
 
-## grugahalle.de (8)
+## grugahalle.de (7)
 
-- FEUERSCHWANZ - METFEST
 - Johann König - Heute ein König
 - Mario Barth - "Männer sind anstrengend, sagen die Frauen"
 - Max Raabe & Palast Orchester
