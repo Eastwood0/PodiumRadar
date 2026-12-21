@@ -474,6 +474,11 @@
   "from": "itunes",
   "itunes": "2026-11-27"
  },
+ "al het blauw van de hemel": {
+  "genres": [],
+  "checked": "2026-12-21",
+  "itunes": "2026-12-21"
+ },
  "alaa shehada": {
   "genres": [],
   "checked": "2026-11-27",
@@ -3261,6 +3266,15 @@
   ],
   "dance": [],
   "checked": "2026-11-27",
+  "from": "musicbrainz"
+ },
+ "chess": {
+  "mbid": "b7ec04d2-6f30-4389-a270-d4b915d87040",
+  "genres": [
+   "Metal & punk"
+  ],
+  "dance": [],
+  "checked": "2026-12-21",
   "from": "musicbrainz"
  },
  "chevremonts mannenkoor": {
@@ -7749,6 +7763,17 @@
   "genres": [],
   "checked": "2026-12-05",
   "itunes": "2026-12-05"
+ },
+ "hi lo": {
+  "mbid": "6fd38c3b-00c0-4f92-befc-fa460f1cdcf4",
+  "genres": [
+   "Dance & DJ"
+  ],
+  "dance": [
+   "Techno"
+  ],
+  "checked": "2026-12-21",
+  "from": "musicbrainz"
  },
  "hidde van wee": {
   "mbid": "356e1308-b207-4a9f-a1a1-f66b247776fb",
@@ -12348,6 +12373,16 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "monokate": {
+  "mbid": "9965ae21-371a-49d3-87b1-c47320feae3b",
+  "genres": [
+   "Dance & DJ"
+  ],
+  "dance": [],
+  "checked": "2026-12-21",
+  "from": "itunes",
+  "itunes": "2026-12-21"
+ },
  "montez": {
   "mbid": "07742730-41c7-4af9-96ef-9539e1341d26",
   "genres": [
@@ -13317,6 +13352,15 @@
   "genres": [],
   "checked": "2026-12-01",
   "itunes": "2026-12-01"
+ },
+ "nurnberg": {
+  "mbid": "31e1c4b4-cb14-4128-bd6e-6d75cbf0dc49",
+  "genres": [
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-12-21",
+  "from": "musicbrainz"
  },
  "nusantara beat": {
   "mbid": "f7fbd3f4-d47b-4d49-a09f-a9273b0a9c86",
@@ -17593,6 +17637,15 @@
   "checked": "2026-11-27",
   "from": "musicbrainz"
  },
+ "tan tasc": {
+  "genres": [
+   "Pop"
+  ],
+  "checked": "2026-12-21",
+  "from": "itunes",
+  "dance": [],
+  "itunes": "2026-12-21"
+ },
  "tank and the bangas": {
   "mbid": "8fc9137a-742f-42bd-988f-1794673c28ea",
   "genres": [
@@ -19895,6 +19948,18 @@
   "dance": [],
   "checked": "2026-12-16",
   "from": "musicbrainz"
+ },
+ "whamania": {
+  "mbid": "00118b90-f9e0-431d-b53f-a777ae6c0381",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-21",
+  "itunes": "2026-12-21"
+ },
+ "whamania presents club tropicana": {
+  "genres": [],
+  "checked": "2026-12-21",
+  "itunes": "2026-12-21"
  },
  "whethan": {
   "mbid": "9dbb9d00-e2d3-484d-8049-10e5e125913c",
