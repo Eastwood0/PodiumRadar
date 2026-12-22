@@ -2359,6 +2359,13 @@
   "checked": "2026-11-27",
   "from": "musicbrainz"
  },
+ "blnk": {
+  "mbid": "3b29e453-11e4-45bf-a3e9-4922d257b400",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-22",
+  "itunes": "2026-12-22"
+ },
  "blok3": {
   "mbid": "064814c9-1560-4d45-aaab-1b1f2c3b2b65",
   "genres": [
@@ -2681,6 +2688,11 @@
   "from": "itunes",
   "itunes": "2026-11-27"
  },
+ "brighter days by day": {
+  "genres": [],
+  "checked": "2026-12-22",
+  "itunes": "2026-12-22"
+ },
  "brit floyd": {
   "mbid": "e9e93250-b122-4d4c-b48c-4d4f67a19ba2",
   "genres": [],
@@ -2710,6 +2722,15 @@
   "checked": "2026-12-14",
   "from": "itunes",
   "itunes": "2026-12-14"
+ },
+ "bruce brothers": {
+  "genres": [
+   "Rock"
+  ],
+  "checked": "2026-12-22",
+  "from": "itunes",
+  "dance": [],
+  "itunes": "2026-12-22"
  },
  "bruce dickinson": {
   "mbid": "50698127-f6f4-4c0c-8010-db98c21100e1",
@@ -6040,6 +6061,16 @@
   "dance": [],
   "checked": "2026-11-26"
  },
+ "eva vrijdag": {
+  "mbid": "ab916270-0c25-4520-b586-128ac00e6664",
+  "genres": [
+   "Dance & DJ"
+  ],
+  "dance": [],
+  "checked": "2026-12-22",
+  "from": "itunes",
+  "itunes": "2026-12-22"
+ },
  "evanora unlimited": {
   "mbid": "cc76256b-7571-46aa-90bc-a2e7e45db857",
   "genres": [
@@ -6823,6 +6854,15 @@
   "genres": [],
   "checked": "2026-11-26",
   "itunes": "2026-11-27"
+ },
+ "geesix": {
+  "genres": [
+   "Hiphop & R&B"
+  ],
+  "checked": "2026-12-22",
+  "from": "itunes",
+  "dance": [],
+  "itunes": "2026-12-22"
  },
  "gegen": {
   "mbid": "ac6ee694-5f12-44d4-82c7-b8088f7b6661",
@@ -8370,6 +8410,11 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "interactive rave": {
+  "genres": [],
+  "checked": "2026-12-22",
+  "itunes": "2026-12-22"
+ },
  "intercell": {
   "genres": [],
   "checked": "2026-11-26",
@@ -8727,6 +8772,13 @@
   "checked": "2026-11-27",
   "from": "itunes",
   "itunes": "2026-11-27"
+ },
+ "jalo": {
+  "mbid": "2314ca91-a8a7-4476-989d-21de2a2769a3",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-22",
+  "itunes": "2026-12-22"
  },
  "james blunt": {
   "mbid": "ebee61b4-bbdd-4087-9bcb-d5aa099088ec",
@@ -11326,6 +11378,16 @@
   "from": "musicbrainz",
   "itunes": "2026-11-27"
  },
+ "mad dogs and englishmen": {
+  "mbid": "f5f60a33-10cb-411a-9617-105131922459",
+  "genres": [
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-12-22",
+  "from": "itunes",
+  "itunes": "2026-12-22"
+ },
  "madra salach": {
   "mbid": "83d40c8f-6940-4510-864e-6126644a44f3",
   "genres": [
@@ -12640,6 +12702,11 @@
   "genres": [],
   "checked": "2026-12-07",
   "itunes": "2026-12-07"
+ },
+ "music saves ukraine": {
+  "genres": [],
+  "checked": "2026-12-22",
+  "itunes": "2026-12-22"
  },
  "music that changed the world 2 cancelled": {
   "genres": [],
@@ -16987,6 +17054,15 @@
   "dance": [],
   "checked": "2026-12-19",
   "itunes": "2026-12-19"
+ },
+ "spock s beard": {
+  "mbid": "9e57e406-4fb1-40d0-bcd2-2aa1d6390c1d",
+  "genres": [
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-12-22",
+  "from": "musicbrainz"
  },
  "spoorbijster": {
   "genres": [],

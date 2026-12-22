@@ -1,13 +1,7 @@
 # Categorie: twijfelgevallen
 
-Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-21).
+Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-22).
 Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-correcties.yml`.
-
-## ziggodome.nl (3)
-
-- Editors
-- Electric Callboy
-- Powerwolf
 
 ## afaslive.nl (67)
 
@@ -193,13 +187,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Zoë Livay
 - Zumme Zinge?!
 
-## effenaar.nl (4)
-
-- Bar Hollandia: Mart Hoogkamer, Django Wagner & meer
-- Heideroosjes
-- TRAITRS + Cold Union
-- Yves Berendse
-
 ## uitagendautrecht.nl (9)
 
 - 40UP Big Bang
@@ -212,7 +199,11 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - VroegZat
 - Y2Kerst
 
-## iamsterdam.com (414)
+## melkweg.nl (1)
+
+- SAWA SAWA – The night belongs to all of us
+
+## iamsterdam.com (413)
 
 - 10! WIE NIET WEG IS, IS GEZIEN! 10 jaar Smartlappen Karaoke in Paradiso!
 - 3OH!3
@@ -246,7 +237,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - BLØF
 - BRONKA RUINING PARADISO
 - Babette Labeij
-- Backstage & Blik Vooruit
 - Banji
 - Basement
 - Bawler + Rover Onslow + Katie Bitchcoin + Glitz
@@ -272,6 +262,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Café 't Mandje - 100 Jaar Queer Amsterdam
 - Camille
 - Cardinal Black
+- Carnaval - Baile da Bossa 2027
 - Charlotte Adigéry & Bolis Pupul - Mainland Madinina
 - Charlotte Cardin
 - Chase Matthew
@@ -306,6 +297,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Dekker
 - Delta Goodrem
 - Deryck Whibley (Sum 41)
+- Diaspora Resonances
 - Die Spitz
 - Dirty Honey
 - Dirty Three
@@ -452,7 +444,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Midnight Generation
 - Midnight Star
 - Milolaathetlukken
-- Mo & The Habibs
 - Modeselektor
 - Moi Dix Mois
 - Monokate
@@ -476,7 +467,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Ninajirachi
 - No Barrier
 - Northlane
-- Nusantara Beat
 - Ocie Elliott
 - Odetari
 - Omasta
@@ -788,49 +778,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - THESE GO TO ELEVEN
 - WORLD OF DANCE NETHERLANDS - REGIONAL QUALIFIER 2
 
-## patronaat.nl (40)
-
-- Any Given Day
-- As Everything Unfolds
-- Born From Pain + Curselifter + Inherited
-- Complexity Presents: Dragged Into Sunlight + Mizmor + This Gift is a Curse
-- Complexity Presents: Trhä
-- De Grote Kerst Sing-a-Long Show
-- Disco Del Mundo
-- Dream State
-- Fallujah
-- Geannuleerd: KMFDM
-- Genesis Project – Philled with Collins
-- Hagane
-- King Buffalo + Spirit Mother
-- Luicidal + Grindpad
-- Mikki & Matt Hill All Night
-- Moonspell + Iotunn + TodoMal
-- NO BARRIER
-- Netherwilds
-- Nieuwjaarsgala
-- Nordjevel + Svarttjern + Malphas + Unviar
-- Orden Ogan + Ensiferum + Angus McSix
-- Patronaatje tot t’ Gaatje
-- RAA Finale
-- RAA Night
-- RAA Voorronde 2
-- RAA Voorronde 3
-- REZN + Coltaine
-- Rob Lamberti presents A Celebration of George Michael • PHIL
-- Show Me The Body + Torena
-- SiM + The Haunt
-- Sivert Høyem + support
-- SpoorBijster
-- State Power + Ker Ker
-- StonerGrungeFest met 22AD, Baardvader, Sustain
-- Sunday Sessions Memories of Earth & Fire
-- Sunday Sessions The Billy Joel Experience
-- Sunday sessions Supertribute
-- The Tool Experience (previously The Perfect Tool)
-- Turmion Kätilöt + STAM1NA
-- Wolfheart + In Mourning + Horizon Ignited
-
 ## klokgebouw.nl (6)
 
 - Artsy & Craftsy Market by Abunai
@@ -885,13 +832,14 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - X-Factor Hardcore Classics
 - ’t Hollandse Roosje
 
-## debosuil.nl (5)
+## debosuil.nl (6)
 
 - KLONE
 - Keycult
 - Let’s Mingle & Dance
 - Oud & Nieuw 2026
 - Pumpelroze 2027
+- Spock's Beard
 
 ## mezz.nl (8)
 
@@ -909,15 +857,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Thomas van Luyn
 - Vrije Keuze Abonnement
 
-## kattendans.nl (6)
-
-- Bands & Slagwerkgroep Echo der Kempen
-- De Grote Jaren 80 Show
-- Hartstocht
-- Meester Mark
-- Toneelvereniging ’t Abele Spel
-- WensMuziek
-
 ## munttheater.nl (8)
 
 - Achter de schermen van het Munttheater: Theatrale Familierondleiding
@@ -929,28 +868,19 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Zegevieren met Manieren: Jan Jaap van Weering
 - the Ray-Stabbing Singers: Draadloos
 
-## maaspoort.nl (4)
+## maaspoort.nl (5)
 
 - Kunstbende Limburg Voorronde: Kunstbende Limburg
+- Open Space: RESONANZ in BACKSTAGE
 - S.O.B. Seniorenzitting Jocus: Stichting S.O.B. Venlo en Jocus
 - The Living Room Workshops: By House of Vineyard + House of Confetti
 - Travel Through Time: Moord in Maaspoort
 
-## plt.nl (8)
-
-- Bachs Weihnachtsoratorium: Heerlense Oratoriumvereniging
-- De Paul achter McCartney
-- De Sjatkis: Leedjes en leidjes oet os sjtad
-- Het Parkstad Limburg Sterreheim Buuttegala
-- Het Sittards KampsVanBaar Buuttegala
-- Het StreekTheater: Pension Siestermans
-- Internationale Vrouwendag Limburg 2027
-- Knipa meets Ploum
-
-## theaterroermond.nl (6)
+## theaterroermond.nl (7)
 
 - Johnny de Mol
 - Lachenderwies
+- Limburgse Buuttekampioensjappe 2027
 - Mariska Bauer
 - Rob Kemps
 - SJANS!
@@ -969,7 +899,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Rob Kemps: Laat me niet alleen
 - Ruben Terlou & Jelle Brandt Corstius: Op reis door een nieuwe wereld
 
-## stadsschouwburg-utrecht.nl (16)
+## stadsschouwburg-utrecht.nl (15)
 
 - Berit Companjen, Fimme Bakker, Bob Koomen e.a.: Lachen met Volle Mond #3
 - Editie Blauw: Wijn & Spijs – Geuren en kleuren
@@ -980,7 +910,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Gershwin Bonevacia: BLAUWZWART
 - Innovation:Lab e.a.: CTRL ALT PLAY
 - Innovation:Lab e.a.: CTRL ALT PLAY - PROgram
-- L3B.AGENCY: L3B.BOOST & BITES: LOCK IN SEASON
 - Maxime Vandommele & wisselende makers: De Werkplaats #4
 - Talent van het moment: The Future is Now #28
 - Terug naar de toekomst: Voorproevers #2
@@ -1159,13 +1088,73 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 
 - Class of 2027
 
-## dynamo-eindhoven.nl (5)
+## visitgroningen.nl (65)
 
-- BIOTOOP
-- HARMONIUM
-- HOME GROWN SESSIONS #33
-- ON THE BLOCK
-- SOLUNAR INVITES SUNTRIP RECORDS
+- (GEANNULEERD) Johnny de Mol - Goed dat jij bestaat!
+- 3JS – 20 jaar 3JS
+- ABBA The Music – From Waterloo to Dancing Queen
+- Alice Cooper
+- ArtOranje 2027
+- Autosalon van het Noorden 2027
+- Bee Gees by Maincourse - You should Be Dancing
+- Carmina Burana
+- Chanson - Hommage aan het Franse levenslied
+- Charly Luske - The Story of George Michael
+- Christel de Laat - Kende da!? (UITVERKOCHT)
+- Cliff & The Shadows Tributeband
+- Country Time!
+- Daddy Cool turns 50
+- Darkride - 75-jarig jubileum van de Efteling
+- De Bevers – De Bevers zijn er bijna!
+- De Circusbroers
+- De Grote Dino Show
+- De Kleine Prins
+- Donar Groningen –  Okapi Aalst 2027
+- Donar Groningen – CB Liege 2027
+- Donar Groningen – Coretec Oostende 2027
+- Donar Groningen – HKK Zrinjski 1992 2027
+- Donar Groningen – House of Talents Spurs Kortrijk 2027
+- Donar Groningen – Spartak Pleven 2027
+- Donar Groningen – Windrose Giants Antwerp 2027
+- Donna's Hot Stuff
+- Dé Groninger Ondernemersavond
+- Efteling vertelt... Baron 1898
+- Esther van der Voort - Mama is Boos
+- Esther van der Voort - Mama is boos
+- Eye of Melian - Forest of Forgetting
+- FEM.Event 2027
+- Girls on Fire 3
+- Hollandse Toppers
+- Ilse DeLange
+- Indicator 2027
+- Jay Francis - Tunnelvisie
+- Judas Priest
+- Juf Roos gaat op vakantie
+- Laat me
+- Marco Schuitmaker - Recht uit het hart
+- Martiniplaza Connect
+- Master of film music - Ennio Morricone
+- Matthijn Buwalda - De rest mag je hebben
+- Mees Kees - De Husselrace
+- Motel Westcoast 20 Years!
+- Nienke Plas – Appeltje Eitje
+- Oliver en het avontuur van de straatkinderen
+- Paraview 2027
+- Pink Floyd Project - 50 years of Animals & In The Flesh 1977
+- Rock Sympho Show – Time Machine 2027
+- Route du Soleil
+- SDM EINDSHOWS 2026
+- Stoffenspektakel 2027
+- TAFKAL - MOST WANTED (2027)
+- TROUWAMBTENAAR JEROEN SMITS - VAN STRAAT NAAR TOGA
+- Take It To The Limit - A celebration of the Eagles
+- The Best of Simon & Garfunkel
+- The NextStreetboys
+- Tineke Schouten – Femme Vitaal
+- Titus & Fien De Revue - Vooruit, nog één keertje dan
+- Van der Laan & Woe – Dinsdagmiddag
+- Vlieg Met Me Mee
+- ‘Maris, Wat Eten We Vandaag’  - Mariska Bauer
 
 ## visitmaastricht.com (4)
 
@@ -1182,12 +1171,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 ## lotto-arena.be (1)
 
 - Natalia
-
-## ing.arena.brussels (3)
-
-- DE MIA’S 2026
-- MANIFEST
-- TAYC
 
 ## rheinenergiestadion.de (5)
 
