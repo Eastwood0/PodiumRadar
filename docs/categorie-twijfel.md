@@ -1,7 +1,13 @@
 # Categorie: twijfelgevallen
 
-Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-22).
+Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-23).
 Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-correcties.yml`.
+
+## ziggodome.nl (3)
+
+- Editors
+- Electric Callboy
+- Powerwolf
 
 ## afaslive.nl (67)
 
@@ -81,7 +87,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 
 - Oranje Fonds 25 jaar
 
-## 013.nl (103)
+## 013.nl (106)
 
 - 16 Horsepower
 - 40UP - Big Bang
@@ -95,6 +101,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Avi
 - Avralize
 - BLØF
+- Backstage Pass
 - Bee Gees by MainCourse
 - Bente
 - Bettie Serveert
@@ -156,6 +163,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Schrobben &  Slopen
 - Sivert Høyem
 - Sleeping With Sirens
+- Snelle
 - Spirit Possession
 - Spite + Emmure
 - Stratovarius + Fabio Lione's Dawn of Victory
@@ -174,6 +182,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Tiny Housesessions
 - Tommy Tilburg
 - TopPop Yeah!
+- Tunesday
 - Turnover
 - Uncle Acid And the Deadbeats
 - Up Close with D-Block & S-te-Fan
@@ -199,11 +208,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - VroegZat
 - Y2Kerst
 
-## melkweg.nl (1)
-
-- SAWA SAWA – The night belongs to all of us
-
-## iamsterdam.com (413)
+## iamsterdam.com (414)
 
 - 10! WIE NIET WEG IS, IS GEZIEN! 10 jaar Smartlappen Karaoke in Paradiso!
 - 3OH!3
@@ -283,7 +288,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Curated by Ivy Lab
 - Cybersex presents:
 - DIKKE
-- DIP: Dark Music for Happy People
 - DJ_DAVE
 - DRAMA
 - Dagny
@@ -466,6 +470,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Night Lovell
 - Ninajirachi
 - No Barrier
+- No Barrier: Goes Pop Punk
 - Northlane
 - Ocie Elliott
 - Odetari
@@ -510,6 +515,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Rodrigo y Gabriela
 - Rolf Sanchez
 - Rosie Stuart
+- SAWA SAWA – The night belongs to all of us
 - SDF presents Super-Sonic Jam
 - SOAK
 - STEVE
@@ -647,7 +653,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Ziggy Alberts
 - sor
 
-## paard.nl (110)
+## paard.nl (111)
 
 - 40UP
 - 80S VERANTWOORD
@@ -669,6 +675,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - DAVINA MICHELLE
 - DRAUGVEIL
 - DULFER TOTAL RESPONSE!
+- EMO NIGHT MAINLAND
 - ERWIN NYHOFF & THE PRODIGAL SONS
 - EXTINCE
 - FATOUMATA DIAWARA
@@ -718,7 +725,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - PAULA COLE
 - PERSONAL TRAINER
 - PHILINE
-- PIETERNEL
+- PIETERNEL [CANCELLED]
 - Paardcafé: Aller Luids het nieuwe jaar in.
 - Paardcafé: CF98 + Coral Springs
 - Paardcafé: Een Fabelachtige kerst
@@ -778,6 +785,49 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - THESE GO TO ELEVEN
 - WORLD OF DANCE NETHERLANDS - REGIONAL QUALIFIER 2
 
+## patronaat.nl (40)
+
+- Any Given Day
+- As Everything Unfolds
+- Born From Pain + Curselifter + Inherited
+- Complexity Presents: Dragged Into Sunlight + Mizmor + This Gift is a Curse
+- Complexity Presents: Trhä
+- De Grote Kerst Sing-a-Long Show
+- Disco Del Mundo
+- Dream State
+- Fallujah
+- Geannuleerd: KMFDM
+- Genesis Project – Philled with Collins
+- Hagane
+- King Buffalo + Spirit Mother
+- Luicidal + Grindpad
+- Mikki & Matt Hill All Night
+- Moonspell + Iotunn + TodoMal
+- NO BARRIER
+- Netherwilds
+- Nieuwjaarsgala
+- Nordjevel + Svarttjern + Malphas + Unviar
+- Orden Ogan + Ensiferum + Angus McSix
+- Patronaatje tot t’ Gaatje
+- RAA Finale
+- RAA Night
+- RAA Voorronde 2
+- RAA Voorronde 3
+- REZN + Coltaine
+- Rob Lamberti presents A Celebration of George Michael • PHIL
+- Show Me The Body + Torena
+- SiM + The Haunt
+- Sivert Høyem
+- SpoorBijster
+- State Power + Ker Ker
+- StonerGrungeFest met 22AD, Baardvader, Sustain
+- Sunday Sessions Memories of Earth & Fire
+- Sunday Sessions The Billy Joel Experience
+- Sunday sessions Supertribute
+- The Tool Experience (previously The Perfect Tool)
+- Turmion Kätilöt + STAM1NA
+- Wolfheart + In Mourning + Horizon Ignited
+
 ## klokgebouw.nl (6)
 
 - Artsy & Craftsy Market by Abunai
@@ -787,17 +837,18 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Hit The City
 - Motel a Miio pop-up
 
-## grenswerk.nl (2)
+## grenswerk.nl (1)
 
-- Voorleesroute
 - Wim Naus en Lottie Boermans
 
-## doornroosje.nl (37)
+## doornroosje.nl (39)
 
 - 40UP
 - CAKE
 - Chef’Special
 - Clan of Xymox
+- Clean Pete’s Kerstshow
+- Clean Pete’s Matinee
 - Davina Michelle
 - De Jukebox
 - De Staat
@@ -857,6 +908,15 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Thomas van Luyn
 - Vrije Keuze Abonnement
 
+## kattendans.nl (6)
+
+- Bands & Slagwerkgroep Echo der Kempen
+- De Grote Jaren 80 Show
+- Hartstocht
+- Meester Mark
+- Toneelvereniging ’t Abele Spel
+- WensMuziek
+
 ## munttheater.nl (8)
 
 - Achter de schermen van het Munttheater: Theatrale Familierondleiding
@@ -868,13 +928,24 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Zegevieren met Manieren: Jan Jaap van Weering
 - the Ray-Stabbing Singers: Draadloos
 
-## maaspoort.nl (5)
+## maaspoort.nl (4)
 
 - Kunstbende Limburg Voorronde: Kunstbende Limburg
 - Open Space: RESONANZ in BACKSTAGE
 - S.O.B. Seniorenzitting Jocus: Stichting S.O.B. Venlo en Jocus
-- The Living Room Workshops: By House of Vineyard + House of Confetti
 - Travel Through Time: Moord in Maaspoort
+
+## plt.nl (9)
+
+- De Paul achter McCartney
+- De Sjatkis: Leedjes en leidjes oet os sjtad
+- Het Parkstad Limburg Sterreheim Buuttegala
+- Het Sittards KampsVanBaar Buuttegala
+- Het StreekTheater: Pension Siestermans
+- Internationale Vrouwendag Limburg 2027
+- Joelfeest - Time of our lives: 60e editie
+- Knipa meets Ploum
+- Seniorenzitting 2027: Op ooze wal zo sjik, waat ein sirk!
 
 ## theaterroermond.nl (7)
 
@@ -1075,7 +1146,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - het zuid land: Lucky Blue
 - laGeste | Stereo48: Badke(remix)
 
-## musisenstadstheater.nl (6)
+## musisenstadstheater.nl (8)
 
 - Hommage aan Ramses Shaffy & Liesbeth List: Laat me
 - Johan Luijmes, orgel: Eusebius - Tweede Kerstdag 2026
@@ -1083,10 +1154,20 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Lente!: Pianoduo Scholtes & Janssens
 - Melancholia: Fee Suzanne de Ruiter
 - Mimetheatergroep Bambie: Bambie speelt Bambi
+- Musis Musicaltour 2027
+- Prisiri: Keti Koti 2027
 
 ## ekko.nl (1)
 
 - Class of 2027
+
+## dynamo-eindhoven.nl (5)
+
+- BIOTOOP
+- HARMONIUM
+- HOME GROWN SESSIONS #33
+- ON THE BLOCK
+- SOLUNAR INVITES SUNTRIP RECORDS
 
 ## visitgroningen.nl (65)
 
@@ -1172,11 +1253,17 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 
 - Natalia
 
+## ing.arena.brussels (3)
+
+- DE MIA’S 2026
+- MANIFEST
+- TAYC
+
 ## rheinenergiestadion.de (5)
 
 - Kraftklub
 - LOSS MER WEIHNACHTSLEEDER SINGE 2026
-- LOSS MER WEIHNACHTSLEEDER SINGE 2026 - Zusatzshow
+- LOSS MER WEIHNACHTSLEEDER SINGE 2027
 - Querbeat
 - Scooter
 

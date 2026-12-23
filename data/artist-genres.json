@@ -1129,6 +1129,17 @@
   "checked": "2026-11-27",
   "from": "musicbrainz"
  },
+ "antigone": {
+  "mbid": "5e7e7b5d-8783-4ac3-b194-ca28f3758265",
+  "genres": [
+   "Dance & DJ"
+  ],
+  "dance": [
+   "Techno"
+  ],
+  "checked": "2026-12-23",
+  "from": "musicbrainz"
+ },
  "anton de bruin": {
   "mbid": "d0782a0e-f8d5-46c3-97bd-f0d4638741fb",
   "genres": [
@@ -3059,6 +3070,11 @@
   "checked": "2026-11-27",
   "from": "musicbrainz"
  },
+ "carnaval baile da bossa": {
+  "genres": [],
+  "checked": "2026-12-23",
+  "itunes": "2026-12-23"
+ },
  "carolina deslandes": {
   "mbid": "5e6e6791-0a88-44a5-8264-c6a2277f41e3",
   "genres": [
@@ -3525,6 +3541,11 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "clean pete s matinee": {
+  "genres": [],
+  "checked": "2026-12-23",
+  "itunes": "2026-12-23"
+ },
  "cleopatrick": {
   "mbid": "69c8cacb-12a6-4cee-9221-02eb3c396c04",
   "genres": [
@@ -3542,6 +3563,11 @@
   "dance": [],
   "checked": "2026-12-17",
   "from": "musicbrainz"
+ },
+ "click speeddate": {
+  "genres": [],
+  "checked": "2026-12-23",
+  "itunes": "2026-12-23"
  },
  "cliff and the shadows": {
   "genres": [],
@@ -3586,6 +3612,11 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "club 3voor12 limburg": {
+  "genres": [],
+  "checked": "2026-12-23",
+  "itunes": "2026-12-23"
  },
  "club calimari": {
   "genres": [
@@ -4758,6 +4789,11 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "diaspora resonances": {
+  "genres": [],
+  "checked": "2026-12-23",
+  "itunes": "2026-12-23"
  },
  "dick brave": {
   "mbid": "45584b8a-7613-465d-bd93-c10cc66d3d24",
@@ -6627,6 +6663,11 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "freddi": {
+  "genres": [],
+  "checked": "2026-12-23",
+  "itunes": "2026-12-23"
  },
  "freddi invites": {
   "genres": [],
@@ -9156,6 +9197,11 @@
   "from": "itunes",
   "itunes": "2026-11-27"
  },
+ "joelfeest time of our lives": {
+  "genres": [],
+  "checked": "2026-12-23",
+  "itunes": "2026-12-23"
+ },
  "joep van deudekom en rob urgert": {
   "genres": [],
   "checked": "2026-11-27",
@@ -11041,6 +11087,16 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "lordi": {
+  "mbid": "b5b4ba6e-6e34-4669-a33b-0d813b4c3d83",
+  "genres": [
+   "Rock",
+   "Metal & punk"
+  ],
+  "dance": [],
+  "checked": "2026-12-23",
+  "from": "musicbrainz"
  },
  "loreen": {
   "mbid": "1e234774-8e37-4378-b01d-b7dd6ced769c",
@@ -13477,6 +13533,11 @@
   "checked": "2026-12-10",
   "itunes": "2026-12-10"
  },
+ "nye philou louzolo and david vunk": {
+  "genres": [],
+  "checked": "2026-12-23",
+  "itunes": "2026-12-23"
+ },
  "nye philou louzolo and more": {
   "genres": [],
   "checked": "2026-12-03",
@@ -13602,6 +13663,11 @@
   "genres": [],
   "checked": "2026-11-26",
   "itunes": "2026-11-27"
+ },
+ "ola brazil carnaval": {
+  "genres": [],
+  "checked": "2026-12-23",
+  "itunes": "2026-12-23"
  },
  "ole auf schalke 2027 veltins arena": {
   "genres": [],
@@ -13740,6 +13806,13 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "open space": {
+  "mbid": "0a70be00-1bfe-4577-a10f-e9481cedd0bd",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-23",
+  "itunes": "2026-12-23"
  },
  "opening feeling curious boi akih with special guest eman subandi": {
   "genres": [],
@@ -14489,6 +14562,11 @@
   "checked": "2026-11-27",
   "from": "itunes",
   "itunes": "2026-11-27"
+ },
+ "pieternel cancelled": {
+  "genres": [],
+  "checked": "2026-12-23",
+  "itunes": "2026-12-23"
  },
  "pillowcase vol 5": {
   "genres": [],
@@ -16740,6 +16818,13 @@
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
  },
+ "snelle": {
+  "mbid": "40c3fcec-e066-4433-a057-20f6ab7115c0",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-23",
+  "itunes": "2026-12-23"
+ },
  "sniester": {
   "genres": [],
   "checked": "2026-11-27",
@@ -18985,6 +19070,18 @@
   "genres": [],
   "checked": "2026-12-19",
   "itunes": "2026-12-19"
+ },
+ "tigerhead": {
+  "mbid": "b12bc716-db07-488c-bbeb-927ceceed7e7",
+  "genres": [
+   "Dance & DJ"
+  ],
+  "dance": [
+   "Techno"
+  ],
+  "checked": "2026-12-23",
+  "from": "itunes",
+  "itunes": "2026-12-23"
  },
  "tijdmachine tour": {
   "genres": [],
