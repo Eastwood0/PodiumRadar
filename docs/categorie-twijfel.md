@@ -1,6 +1,6 @@
 # Categorie: twijfelgevallen
 
-Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-23).
+Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-24).
 Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-correcties.yml`.
 
 ## ziggodome.nl (3)
@@ -87,7 +87,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 
 - Oranje Fonds 25 jaar
 
-## 013.nl (106)
+## 013.nl (107)
 
 - 16 Horsepower
 - 40UP - Big Bang
@@ -111,8 +111,8 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Cannibal Corpse
 - Carnaval Countdown
 - Chef'Special
+- Clean Pete's Kerstshow
 - Clouseau
-- Cul's Cult
 - DRAGONFORCE
 - De Feestfabriek
 - De Jukebox
@@ -164,6 +164,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Sivert Høyem
 - Sleeping With Sirens
 - Snelle
+- Spanish Heat
 - Spirit Possession
 - Spite + Emmure
 - Stratovarius + Fabio Lione's Dawn of Victory
@@ -196,19 +197,29 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Zoë Livay
 - Zumme Zinge?!
 
-## uitagendautrecht.nl (9)
+## uitagendautrecht.nl (19)
 
 - 40UP Big Bang
+- 90’S NOW
 - Back To The Disco met Gerard Ekdom
+- Blackout
+- Buikdans / Raqs Sharqi
 - De Microclub
 - Discozwemmen
 - Fiesta Macumba XL
 - Ghosttown
+- Hush
+- MOTIV
+- Mama Africa
+- Nataraj
+- Only 10s
+- Pop-O-Matic
 - SUPERSTRINGS & FRIENDS
-- VroegZat
+- Salsa on Tuesday
+- Thank you, Grace
 - Y2Kerst
 
-## iamsterdam.com (414)
+## iamsterdam.com (413)
 
 - 10! WIE NIET WEG IS, IS GEZIEN! 10 jaar Smartlappen Karaoke in Paradiso!
 - 3OH!3
@@ -229,7 +240,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Amble
 - Amsterdam BeatClub Stardust NYE
 - Amsterdam Calling 2027
-- Amsterdamse Kerst
 - Angus & Julia Stone
 - Anna Tsuchiya
 - Anton de Bruin
@@ -332,6 +342,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - FPQXL Valentine Special
 - Fat Dog
 - Fata Morgana
+- Fiesta Macumba
 - Fimiguerrero
 - Florence Road
 - Florrie
@@ -458,7 +469,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Moyka
 - Mr Cutts
 - Mula
-- My Baby
 - NTO
 - Nao Yoshioka
 - Nederlands Blazers Ensemble- Raga & Rasa - van guru tot shishya
@@ -767,9 +777,8 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - WRITERS UNLIMITED X MENSEN ZEGGEN DINGEN
 - YVES BERENDSE
 
-## hedon-zwolle.nl (15)
+## hedon-zwolle.nl (14)
 
-- 40UP
 - CHEF'SPECIAL
 - FOUTE FEESTJE MET Q MUSIC
 - HEDON ACADEMY: ACHTER DE SCHERMEN VAN EEN ARTIESTENMANAGER
@@ -873,10 +882,10 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Septicflesh + Old Man's Child
 - Sex Mask
 - Smells Like 80s
-- Stippenlift
 - Striptopia
 - Terug in de Tijd
 - The Blend
+- Triggerfinger
 - Via Electronica
 - VroegZat
 - Wende
@@ -892,7 +901,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Pumpelroze 2027
 - Spock's Beard
 
-## mezz.nl (8)
+## mezz.nl (9)
 
 - Aphotik Approach
 - Bonte familiedag
@@ -901,6 +910,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Kielekabaal
 - Psynapse
 - Stuiterbal
+- TRIBE
 - The Dutch Queen
 
 ## spotgroningen.nl (2)
@@ -917,7 +927,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Toneelvereniging ’t Abele Spel
 - WensMuziek
 
-## munttheater.nl (8)
+## munttheater.nl (9)
 
 - Achter de schermen van het Munttheater: Theatrale Familierondleiding
 - Iris Feijen: Pilates op de Planken
@@ -925,6 +935,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Rogstaekers Boonte Aovendj
 - Rogstaekers Boonte Femiliê Middig
 - Stichting Rogstad: Code Napoleon
+- Toneelvereniging Mengelmoes: Un kukske van eige deig
 - Zegevieren met Manieren: Jan Jaap van Weering
 - the Ray-Stabbing Singers: Draadloos
 
@@ -988,7 +999,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Utrechts Sprookjestheater: De Gelaarsde Kat
 - Verkennen Mars: Voorproevers #3
 
-## schouwburgconcertzaaltilburg.nl (155)
+## schouwburgconcertzaaltilburg.nl (154)
 
 - 20 jaar 3JS
 - 40 jaar Rowwen Hèze: Rhobijn
@@ -1091,7 +1102,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Nabil: Daar is hij weer!
 - Nederlands Blazers Ensemble: Rasa & Raga
 - New European Ensemble & Elaine Mitchener: Mavericks 3: Visions
-- Next to Normal: Willemijn Verkaik, Edwin Jonker e.a.
 - Nhung Dam: Legende van de witte slang
 - Niek Barendsen & Michiel Nooter: Vrienden van Dorothy
 - Nora: Waldemar Torenstra, Judith Noyons e.a.
@@ -1237,12 +1247,11 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Vlieg Met Me Mee
 - ‘Maris, Wat Eten We Vandaag’  - Mariska Bauer
 
-## visitmaastricht.com (4)
+## visitmaastricht.com (3)
 
 - De Bevers Zijn Er Bijna!
 - Introdans - Swan Lake
 - Revue aon de Maos
-- Sherlock Holmes
 
 ## explorebreda.com (Chassé) (2)
 
@@ -1259,10 +1268,9 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - MANIFEST
 - TAYC
 
-## rheinenergiestadion.de (5)
+## rheinenergiestadion.de (4)
 
 - Kraftklub
-- LOSS MER WEIHNACHTSLEEDER SINGE 2026
 - LOSS MER WEIHNACHTSLEEDER SINGE 2027
 - Querbeat
 - Scooter
@@ -1275,10 +1283,9 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 
 - Olé auf Schalke 2027 - VELTINS-Arena
 
-## rudolf-weber-arena.de (31)
+## rudolf-weber-arena.de (30)
 
 - ABBAMANIA
-- Amr Diab
 - Andrea Berg
 - André Rieu
 - BBC Unser Blauer Planet III
