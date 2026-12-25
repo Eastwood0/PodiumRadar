@@ -1,6 +1,6 @@
 # Categorie: twijfelgevallen
 
-Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-24).
+Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-25).
 Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-correcties.yml`.
 
 ## ziggodome.nl (3)
@@ -197,7 +197,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Zoë Livay
 - Zumme Zinge?!
 
-## uitagendautrecht.nl (19)
+## uitagendautrecht.nl (18)
 
 - 40UP Big Bang
 - 90’S NOW
@@ -205,7 +205,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Blackout
 - Buikdans / Raqs Sharqi
 - De Microclub
-- Discozwemmen
 - Fiesta Macumba XL
 - Ghosttown
 - Hush
@@ -304,7 +303,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Daine
 - Damani
 - Daughtry
-- De Grote Zeppos Kerstshow
 - Dea Matrona
 - Dear Silas
 - Declan J Donovan
@@ -484,6 +482,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Northlane
 - Ocie Elliott
 - Odetari
+- Olá Brazil! Carnaval
 - Omasta
 - Original Koffee
 - Orishas
@@ -742,7 +741,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Paardcafé: Fabel
 - Paardcafé: MASSA albumrelase
 - Paardcafé: Magazines
-- Paardcafé: Mic Drop (kerst editie)
 - Paardcafé: Mies Luid
 - Paardcafé: Old Man’s Riot & Bayline
 - Paardcafé: Pink Veloursss
@@ -771,6 +769,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - THE SLOW SHOW
 - THE VERNON SPRING
 - THEE MARLOES
+- VROEGZAT XL
 - WENDE
 - WINONA RIDERS
 - WODAN BOYS IN AMARE
@@ -794,14 +793,13 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - THESE GO TO ELEVEN
 - WORLD OF DANCE NETHERLANDS - REGIONAL QUALIFIER 2
 
-## patronaat.nl (40)
+## patronaat.nl (39)
 
 - Any Given Day
 - As Everything Unfolds
 - Born From Pain + Curselifter + Inherited
 - Complexity Presents: Dragged Into Sunlight + Mizmor + This Gift is a Curse
 - Complexity Presents: Trhä
-- De Grote Kerst Sing-a-Long Show
 - Disco Del Mundo
 - Dream State
 - Fallujah

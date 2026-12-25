@@ -2852,6 +2852,11 @@
   "from": "itunes",
   "itunes": "2026-12-16"
  },
+ "buikdans raqs sharqi": {
+  "genres": [],
+  "checked": "2026-12-25",
+  "itunes": "2026-12-25"
+ },
  "bullet for my valentine": {
   "mbid": "d530dbf9-69b1-404f-98f2-0431104f5a1e",
   "genres": [
@@ -9176,6 +9181,18 @@
   "genres": [],
   "checked": "2026-11-27"
  },
+ "jhobei": {
+  "mbid": "42fd1002-0769-423c-bf56-c1a8275b35cd",
+  "genres": [
+   "Dance & DJ"
+  ],
+  "dance": [
+   "House"
+  ],
+  "checked": "2026-12-25",
+  "from": "itunes",
+  "itunes": "2026-12-25"
+ },
  "jim gardner": {
   "mbid": "701fda53-554e-4ac6-be25-9971818e9a07",
   "genres": [
@@ -14508,6 +14525,13 @@
   "from": "itunes",
   "itunes": "2026-11-27"
  },
+ "pauly": {
+  "mbid": "36ce581c-9aba-491b-9ced-fdfb8dfec937",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-25",
+  "itunes": "2026-12-25"
+ },
  "pax romana": {
   "mbid": "15c8980c-5c9e-4f64-894b-c5e9a3938d57",
   "genres": [
@@ -16618,6 +16642,15 @@
   "checked": "2026-12-16",
   "from": "itunes",
   "itunes": "2026-12-16"
+ },
+ "shanne": {
+  "genres": [
+   "Pop"
+  ],
+  "checked": "2026-12-25",
+  "from": "itunes",
+  "dance": [],
+  "itunes": "2026-12-25"
  },
  "shannen sp": {
   "mbid": "3d648912-6b41-4fc2-8da6-635fbe4acb15",
@@ -19313,6 +19346,15 @@
  "thunderdome 2026": {
   "genres": [],
   "checked": "2026-11-26"
+ },
+ "thundermother": {
+  "mbid": "b8ef3584-ccc5-4797-8281-c68afd09df3c",
+  "genres": [
+   "Rock"
+  ],
+  "dance": [],
+  "checked": "2026-12-25",
+  "from": "musicbrainz"
  },
  "tia gordon": {
   "mbid": "4a8e31da-9857-4148-8a8d-0b51932dfb01",
