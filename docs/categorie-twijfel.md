@@ -1,6 +1,6 @@
 # Categorie: twijfelgevallen
 
-Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-25).
+Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-26).
 Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-correcties.yml`.
 
 ## ziggodome.nl (3)
@@ -979,7 +979,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Rob Kemps: Laat me niet alleen
 - Ruben Terlou & Jelle Brandt Corstius: Op reis door een nieuwe wereld
 
-## stadsschouwburg-utrecht.nl (15)
+## stadsschouwburg-utrecht.nl (18)
 
 - Berit Companjen, Fimme Bakker, Bob Koomen e.a.: Lachen met Volle Mond #3
 - Editie Blauw: Wijn & Spijs – Geuren en kleuren
@@ -991,6 +991,9 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Innovation:Lab e.a.: CTRL ALT PLAY
 - Innovation:Lab e.a.: CTRL ALT PLAY - PROgram
 - Maxime Vandommele & wisselende makers: De Werkplaats #4
+- Maxime Vandommele & wisselende makers: De Werkplaats #5
+- Maxime Vandommele & wisselende makers: De Werkplaats #6
+- Maxime Vandommele & wisselende makers: De Werkplaats #7
 - Talent van het moment: The Future is Now #28
 - Terug naar de toekomst: Voorproevers #2
 - Utrecht4GlobalGoals en Stadsschouwburg Utrecht: U-café #3: Woning gezocht
