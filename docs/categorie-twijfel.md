@@ -1,6 +1,6 @@
 # Categorie: twijfelgevallen
 
-Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-26).
+Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-27).
 Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-correcties.yml`.
 
 ## ziggodome.nl (3)
@@ -197,7 +197,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Zoë Livay
 - Zumme Zinge?!
 
-## uitagendautrecht.nl (18)
+## uitagendautrecht.nl (17)
 
 - 40UP Big Bang
 - 90’S NOW
@@ -216,9 +216,8 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - SUPERSTRINGS & FRIENDS
 - Salsa on Tuesday
 - Thank you, Grace
-- Y2Kerst
 
-## iamsterdam.com (413)
+## iamsterdam.com (412)
 
 - 10! WIE NIET WEG IS, IS GEZIEN! 10 jaar Smartlappen Karaoke in Paradiso!
 - 3OH!3
@@ -359,7 +358,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - HENGE
 - Haiden Henderson
 - Hang Massive
-- Hang Youth - Hardkoor Nachtmis
 - Harry Femer
 - Hart Verloren
 - Hazlett
@@ -662,7 +660,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Ziggy Alberts
 - sor
 
-## paard.nl (111)
+## paard.nl (110)
 
 - 40UP
 - 80S VERANTWOORD
@@ -737,7 +735,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - PIETERNEL [CANCELLED]
 - Paardcafé: Aller Luids het nieuwe jaar in.
 - Paardcafé: CF98 + Coral Springs
-- Paardcafé: Een Fabelachtige kerst
 - Paardcafé: Fabel
 - Paardcafé: MASSA albumrelase
 - Paardcafé: Magazines
@@ -1157,10 +1154,9 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - het zuid land: Lucky Blue
 - laGeste | Stereo48: Badke(remix)
 
-## musisenstadstheater.nl (8)
+## musisenstadstheater.nl (7)
 
 - Hommage aan Ramses Shaffy & Liesbeth List: Laat me
-- Johan Luijmes, orgel: Eusebius - Tweede Kerstdag 2026
 - Johan Luijmes, orgel: Eusebius - Tweede Paasdag 2027
 - Lente!: Pianoduo Scholtes & Janssens
 - Melancholia: Fee Suzanne de Ruiter
