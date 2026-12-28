@@ -1,6 +1,6 @@
 # Categorie: twijfelgevallen
 
-Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-27).
+Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-28).
 Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-correcties.yml`.
 
 ## ziggodome.nl (3)
@@ -79,15 +79,11 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Trivium & In Flames
 - Weezer
 
-## uitagendarotterdam.nl (1)
-
-- Christmas Leftovers Diner
-
 ## gelredome.nl (1)
 
 - Oranje Fonds 25 jaar
 
-## 013.nl (107)
+## 013.nl (105)
 
 - 16 Horsepower
 - 40UP - Big Bang
@@ -114,7 +110,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Clean Pete's Kerstshow
 - Clouseau
 - DRAGONFORCE
-- De Feestfabriek
 - De Jukebox
 - Delain
 - Dotan
@@ -186,7 +181,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Tunesday
 - Turnover
 - Uncle Acid And the Deadbeats
-- Up Close with D-Block & S-te-Fan
 - Van Dik Hout
 - Veulpoepers
 - Vroeg Pieken
@@ -197,7 +191,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Zoë Livay
 - Zumme Zinge?!
 
-## uitagendautrecht.nl (17)
+## uitagendautrecht.nl (18)
 
 - 40UP Big Bang
 - 90’S NOW
@@ -216,8 +210,9 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - SUPERSTRINGS & FRIENDS
 - Salsa on Tuesday
 - Thank you, Grace
+- VroegZat
 
-## iamsterdam.com (412)
+## iamsterdam.com (411)
 
 - 10! WIE NIET WEG IS, IS GEZIEN! 10 jaar Smartlappen Karaoke in Paradiso!
 - 3OH!3
@@ -314,7 +309,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Dirty Three
 - Disco Snolly
 - Distant
-- Dollyfesto
 - Dotan
 - Dubioza Kolektiv
 - Duman
@@ -393,7 +387,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Jersey
 - Jett Rebel
 - Job Dutchtuber & Billy The Kit
-- John Illsley (of Dire Straits)
 - John Vincent III
 - Johnny & The Dinosaurs
 - Joker Out
@@ -433,6 +426,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Lee Fields
 - Leo Middea
 - Liam St. John
+- Liever Lesbies
 - London Calling
 - Longo Longo
 - Loreen
@@ -545,7 +539,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Slow Fiction
 - Smells Like Nirvana
 - Snayx
-- Sofia Camara
 - Sofy
 - Solemn Brigham
 - Sophie Straat's Protestfest 5
@@ -598,6 +591,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Tröckener Kecks
 - Tyler Braden
 - Valley
+- Van Dik Hout
 - Vessbroz presents: NOWRUZ – A New Beginning
 - Vikkstar
 - Vive La Fête
@@ -660,7 +654,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Ziggy Alberts
 - sor
 
-## paard.nl (110)
+## paard.nl (108)
 
 - 40UP
 - 80S VERANTWOORD
@@ -695,8 +689,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - HET GOEDE DOEL®
 - HIGH FADE
 - HOUSEQUAKE
-- INDOROCK & MORE 2026 met MARLON PICHEL
-- JAMES BROWN EXPERIENCE
 - JAN AKKERMAN 80
 - JET VAN DER STEEN
 - JETT REBEL
@@ -997,7 +989,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Utrechts Sprookjestheater: De Gelaarsde Kat
 - Verkennen Mars: Voorproevers #3
 
-## schouwburgconcertzaaltilburg.nl (154)
+## schouwburgconcertzaaltilburg.nl (153)
 
 - 20 jaar 3JS
 - 40 jaar Rowwen Hèze: Rhobijn
@@ -1021,7 +1013,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Cappella Amsterdam & Lavinia Meijer: Philip Glass wordt 90!
 - Charly Luske: The Story of George Michael
 - Clean Pete: Klassieke Revue
-- Collectief BLAUWDRUK: LAATSTE KAARTEN
 - Comedytunes: Comedynight in de Studio
 - Conny Janssen Danst: BEHIND THE WALL
 - DE BESTORMING: Willem Voogd, Marisa van Eyle & Kharim Amier
@@ -1244,10 +1235,9 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Vlieg Met Me Mee
 - ‘Maris, Wat Eten We Vandaag’  - Mariska Bauer
 
-## visitmaastricht.com (3)
+## visitmaastricht.com (2)
 
 - De Bevers Zijn Er Bijna!
-- Introdans - Swan Lake
 - Revue aon de Maos
 
 ## explorebreda.com (Chassé) (2)
@@ -1265,10 +1255,11 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - MANIFEST
 - TAYC
 
-## rheinenergiestadion.de (4)
+## rheinenergiestadion.de (5)
 
 - Kraftklub
 - LOSS MER WEIHNACHTSLEEDER SINGE 2027
+- LOSS MER WEIHNACHTSLEEDER SINGE 2027 - Zusatzshow
 - Querbeat
 - Scooter
 
@@ -1279,39 +1270,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 ## veltins-arena.de (1)
 
 - Olé auf Schalke 2027 - VELTINS-Arena
-
-## rudolf-weber-arena.de (30)
-
-- ABBAMANIA
-- Andrea Berg
-- André Rieu
-- BBC Unser Blauer Planet III
-- Chris Norman
-- Die Fantastischen Vier
-- Die Prinzen
-- Die Schlagernacht des Jahres 2027
-- Dieter Bohlen
-- EMMVEE
-- Inselfieber
-- Joe Bonamassa
-- Jörg Bausch
-- Kontra K
-- Maffay + Oerding
-- Manowar
-- Mia Julia
-- Night of the Proms
-- Nights on Broadway
-- Roland Kaiser
-- Ronan Keating
-- Samra & Capital Bra
-- Shreya Ghoshal
-- Sido
-- TYGA
-- The Australian Pink Floyd Show
-- The World of Hans Zimmer
-- Thompson
-- Till Lindemann
-- ZAH1DE
 
 ## grugahalle.de (7)
 
