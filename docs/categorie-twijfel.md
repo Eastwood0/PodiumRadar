@@ -1,6 +1,6 @@
 # Categorie: twijfelgevallen
 
-Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-28).
+Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-29).
 Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-correcties.yml`.
 
 ## ziggodome.nl (3)
@@ -83,7 +83,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 
 - Oranje Fonds 25 jaar
 
-## 013.nl (105)
+## 013.nl (104)
 
 - 16 Horsepower
 - 40UP - Big Bang
@@ -139,7 +139,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Kyle Gordon
 - Last Hounds
 - Level 42
-- Morrissey
 - Mula
 - NO BARRIER
 - Only 10s
@@ -191,9 +190,8 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Zoë Livay
 - Zumme Zinge?!
 
-## uitagendautrecht.nl (18)
+## uitagendautrecht.nl (17)
 
-- 40UP Big Bang
 - 90’S NOW
 - Back To The Disco met Gerard Ekdom
 - Blackout
@@ -212,7 +210,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Thank you, Grace
 - VroegZat
 
-## iamsterdam.com (411)
+## iamsterdam.com (408)
 
 - 10! WIE NIET WEG IS, IS GEZIEN! 10 jaar Smartlappen Karaoke in Paradiso!
 - 3OH!3
@@ -357,9 +355,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Hazlett
 - Heather Nova
 - Helena Casella
-- Het Amsterdams Ballongezelschap
 - Highguest
-- Hiphop Forever 2027
 - Holly Humberstone
 - HolyBrune
 - Homohop
@@ -565,7 +561,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Taj Farrant
 - Talco
 - TeddyBear
-- The Buoys
 - The Chats
 - The Horse Company
 - The Last Internationale
@@ -654,9 +649,8 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Ziggy Alberts
 - sor
 
-## paard.nl (108)
+## paard.nl (107)
 
-- 40UP
 - 80S VERANTWOORD
 - ABSYNTHE MINDED
 - AMIMEA
@@ -782,7 +776,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - THESE GO TO ELEVEN
 - WORLD OF DANCE NETHERLANDS - REGIONAL QUALIFIER 2
 
-## patronaat.nl (39)
+## patronaat.nl (40)
 
 - Any Given Day
 - As Everything Unfolds
@@ -797,6 +791,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Hagane
 - King Buffalo + Spirit Mother
 - Luicidal + Grindpad
+- M.O.B. presents: Mitraille + Mikki Wood + Third Ego
 - Mikki & Matt Hill All Night
 - Moonspell + Iotunn + TodoMal
 - NO BARRIER
@@ -1240,9 +1235,8 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - De Bevers Zijn Er Bijna!
 - Revue aon de Maos
 
-## explorebreda.com (Chassé) (2)
+## explorebreda.com (Chassé) (1)
 
-- Mus & Kapitein Kwaadbaard en De 5 Slangen
 - Ruth Jacott - De tijd van mijn leven
 
 ## lotto-arena.be (1)
@@ -1270,6 +1264,39 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 ## veltins-arena.de (1)
 
 - Olé auf Schalke 2027 - VELTINS-Arena
+
+## rudolf-weber-arena.de (30)
+
+- ABBAMANIA
+- Andrea Berg
+- André Rieu
+- BBC Unser Blauer Planet III
+- Chris Norman
+- Die Fantastischen Vier
+- Die Prinzen
+- Die Schlagernacht des Jahres 2027
+- Dieter Bohlen
+- EMMVEE
+- Inselfieber
+- Joe Bonamassa
+- Jörg Bausch
+- Kontra K
+- Maffay + Oerding
+- Manowar
+- Mia Julia
+- Night of the Proms
+- Nights on Broadway
+- Roland Kaiser
+- Ronan Keating
+- Samra & Capital Bra
+- Shreya Ghoshal
+- Sido
+- TYGA
+- The Australian Pink Floyd Show
+- The World of Hans Zimmer
+- Thompson
+- Till Lindemann
+- ZAH1DE
 
 ## grugahalle.de (7)
 
