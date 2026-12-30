@@ -1,6 +1,6 @@
 # Categorie: twijfelgevallen
 
-Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-29).
+Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-30).
 Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-correcties.yml`.
 
 ## ziggodome.nl (3)
@@ -83,10 +83,9 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 
 - Oranje Fonds 25 jaar
 
-## 013.nl (104)
+## 013.nl (103)
 
 - 16 Horsepower
-- 40UP - Big Bang
 - 4AM.
 - ABBA Gold
 - Adrian Vandenberg, 50 years of Rock!
@@ -190,7 +189,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Zoë Livay
 - Zumme Zinge?!
 
-## uitagendautrecht.nl (17)
+## uitagendautrecht.nl (16)
 
 - 90’S NOW
 - Back To The Disco met Gerard Ekdom
@@ -205,12 +204,11 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Nataraj
 - Only 10s
 - Pop-O-Matic
-- SUPERSTRINGS & FRIENDS
 - Salsa on Tuesday
 - Thank you, Grace
 - VroegZat
 
-## iamsterdam.com (408)
+## iamsterdam.com (406)
 
 - 10! WIE NIET WEG IS, IS GEZIEN! 10 jaar Smartlappen Karaoke in Paradiso!
 - 3OH!3
@@ -283,6 +281,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Cloē Hubbard
 - Community Awards
 - Confess
+- Confess - DIP Nacht
 - Cowboy Hunters
 - Cucamaras
 - Cunninlynguists
@@ -435,8 +434,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - MICO
 - Madra Salach
 - Mannarino
-- Maria Iskariot, Kaat van Stralen en Grote Geelstaart
-- Maria Iskariot, Kaat van Stralen en anderen
 - Marianne Beaulieu
 - Marlon Pichel’s Grand Soul Revue
 - Mass Of The Fermenting Dregs
@@ -511,7 +508,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Robert Finley
 - Rodrigo y Gabriela
 - Rolf Sanchez
-- Rosie Stuart
 - SAWA SAWA – The night belongs to all of us
 - SDF presents Super-Sonic Jam
 - SOAK
@@ -883,7 +879,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Pumpelroze 2027
 - Spock's Beard
 
-## mezz.nl (9)
+## mezz.nl (8)
 
 - Aphotik Approach
 - Bonte familiedag
@@ -893,7 +889,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Psynapse
 - Stuiterbal
 - TRIBE
-- The Dutch Queen
 
 ## spotgroningen.nl (2)
 
@@ -984,7 +979,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Utrechts Sprookjestheater: De Gelaarsde Kat
 - Verkennen Mars: Voorproevers #3
 
-## schouwburgconcertzaaltilburg.nl (153)
+## schouwburgconcertzaaltilburg.nl (152)
 
 - 20 jaar 3JS
 - 40 jaar Rowwen Hèze: Rhobijn
@@ -1131,7 +1126,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Via Rudolphi Producties | Collectief T&T: De Belangelozen
 - Vier 32 jaar dans: bij JA!Academy
 - WArd/waRD | Ann Van den Broek: Facing Transitions
-- We Lusse Ze Gruun!: Frank van Pamelen e.a.
 - Wina Ricardo: Wina's Wereld
 - Wishful Singing: Metropolis
 - Yentl en de Boer: De Dagen
