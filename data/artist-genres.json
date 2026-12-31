@@ -1475,6 +1475,11 @@
   "genres": [],
   "checked": "2026-11-26"
  },
+ "azubi meetup handwerk": {
+  "genres": [],
+  "checked": "2026-12-31",
+  "itunes": "2026-12-31"
+ },
  "azzurro": {
   "mbid": "1e7651af-6be2-4a01-b855-2c96cbd7868f",
   "genres": [],
@@ -16241,6 +16246,13 @@
   ],
   "checked": "2026-12-16",
   "from": "musicbrainz"
+ },
+ "sala": {
+  "mbid": "266fb926-bee5-44b7-a900-eac0ae3128a0",
+  "genres": [],
+  "dance": [],
+  "checked": "2026-12-31",
+  "itunes": "2026-12-31"
  },
  "salvador sobral": {
   "mbid": "ad226273-7870-47d6-a8d0-903ddba3853d",

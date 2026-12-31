@@ -1,6 +1,6 @@
 # Categorie: twijfelgevallen
 
-Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-30).
+Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-31).
 Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-correcties.yml`.
 
 ## ziggodome.nl (3)
@@ -83,7 +83,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 
 - Oranje Fonds 25 jaar
 
-## 013.nl (103)
+## 013.nl (101)
 
 - 16 Horsepower
 - 4AM.
@@ -115,7 +115,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Draugveil
 - Eddie Jobson
 - Enemy Inside
-- Extince
 - FEUERENGEL
 - Fay & Koosje
 - Floor Jansen
@@ -146,7 +145,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Paradise Lost
 - PeelingFlesh
 - Pierce The Veil
-- Plan de Champagne
 - REACTiVATE 2027
 - RESET 2027
 - Rhapsody of Fire + Serious Black
@@ -189,14 +187,13 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Zoë Livay
 - Zumme Zinge?!
 
-## uitagendautrecht.nl (16)
+## uitagendautrecht.nl (15)
 
 - 90’S NOW
 - Back To The Disco met Gerard Ekdom
 - Blackout
 - Buikdans / Raqs Sharqi
 - De Microclub
-- Fiesta Macumba XL
 - Ghosttown
 - Hush
 - MOTIV
@@ -787,7 +784,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Hagane
 - King Buffalo + Spirit Mother
 - Luicidal + Grindpad
-- M.O.B. presents: Mitraille + Mikki Wood + Third Ego
+- MOB presents: Mitraille + Mikki Wood + Third Ego
 - Mikki & Matt Hill All Night
 - Moonspell + Iotunn + TodoMal
 - NO BARRIER
@@ -824,13 +821,13 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Hit The City
 - Motel a Miio pop-up
 
-## grenswerk.nl (1)
+## grenswerk.nl (2)
 
+- Karaoke Night
 - Wim Naus en Lottie Boermans
 
-## doornroosje.nl (39)
+## doornroosje.nl (37)
 
-- 40UP
 - CAKE
 - Chef’Special
 - Clan of Xymox
@@ -852,7 +849,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Kovacs
 - Neurosis
 - New Cool Collective
-- Parasol NYE
 - Planet Rose
 - Pussy Riot: Riot Days
 - REZN
@@ -1242,6 +1238,10 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - DE MIA’S 2026
 - MANIFEST
 - TAYC
+
+## lanxess-arena.de (1)
+
+- AZUBI MEETUP HANDWERK 2027
 
 ## rheinenergiestadion.de (5)
 
