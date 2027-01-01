@@ -1,6 +1,6 @@
 # Categorie: twijfelgevallen
 
-Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2026-12-31).
+Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2027-01-01).
 Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-correcties.yml`.
 
 ## ziggodome.nl (3)
@@ -205,7 +205,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Thank you, Grace
 - VroegZat
 
-## iamsterdam.com (406)
+## iamsterdam.com (404)
 
 - 10! WIE NIET WEG IS, IS GEZIEN! 10 jaar Smartlappen Karaoke in Paradiso!
 - 3OH!3
@@ -224,7 +224,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Allie Sherlock
 - Aloboi
 - Amble
-- Amsterdam BeatClub Stardust NYE
 - Amsterdam Calling 2027
 - Angus & Julia Stone
 - Anna Tsuchiya
@@ -317,7 +316,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Emei
 - Emeli Sandé
 - Emeli Sandé - Melkweg
-- Encore New Years Eve 2026
 - Eosine
 - Equalz
 - Eve
@@ -441,6 +439,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Milolaathetlukken
 - Modeselektor
 - Moi Dix Mois
+- Monetochka
 - Monokate
 - Mood Bored
 - Morat
@@ -586,7 +585,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - VroegZat
 - Wage War
 - Wanda
-- WaveCave
 - We Love 00s
 - Wende
 - Westside Cowboy
@@ -642,7 +640,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Ziggy Alberts
 - sor
 
-## paard.nl (107)
+## paard.nl (106)
 
 - 80S VERANTWOORD
 - ABSYNTHE MINDED
@@ -703,7 +701,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - NEW WAVE CITY
 - NO BARRIER
 - NUBIYAN TWIST
-- NYE REFLECTIONS 31/12
 - NÜRNBERG
 - OH VOYAGE
 - PAARD VAN STAL
@@ -769,7 +766,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - THESE GO TO ELEVEN
 - WORLD OF DANCE NETHERLANDS - REGIONAL QUALIFIER 2
 
-## patronaat.nl (40)
+## patronaat.nl (39)
 
 - Any Given Day
 - As Everything Unfolds
@@ -792,7 +789,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Nieuwjaarsgala
 - Nordjevel + Svarttjern + Malphas + Unviar
 - Orden Ogan + Ensiferum + Angus McSix
-- Patronaatje tot t’ Gaatje
 - RAA Finale
 - RAA Night
 - RAA Voorronde 2
@@ -826,7 +822,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Karaoke Night
 - Wim Naus en Lottie Boermans
 
-## doornroosje.nl (37)
+## doornroosje.nl (36)
 
 - CAKE
 - Chef’Special
@@ -842,7 +838,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Fiesta Macumba
 - Frans Kalf
 - Froday
-- Groeten uit Zingelong
 - HEADS WILL ROLL XL
 - Heideroosjes
 - Het Nest 10 jaar
@@ -866,12 +861,11 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - X-Factor Hardcore Classics
 - ’t Hollandse Roosje
 
-## debosuil.nl (6)
+## debosuil.nl (5)
 
 - KLONE
 - Keycult
 - Let’s Mingle & Dance
-- Oud & Nieuw 2026
 - Pumpelroze 2027
 - Spock's Beard
 
@@ -886,8 +880,9 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Stuiterbal
 - TRIBE
 
-## spotgroningen.nl (2)
+## spotgroningen.nl (3)
 
+- DvhN 25 jaar
 - Thomas van Luyn
 - Vrije Keuze Abonnement
 
@@ -1143,14 +1138,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 ## ekko.nl (1)
 
 - Class of 2027
-
-## dynamo-eindhoven.nl (5)
-
-- BIOTOOP
-- HARMONIUM
-- HOME GROWN SESSIONS #33
-- ON THE BLOCK
-- SOLUNAR INVITES SUNTRIP RECORDS
 
 ## visitgroningen.nl (65)
 
