@@ -1,14 +1,14 @@
 # Dekking per venue
 
-Gegenereerd door `npm run coverage` uit `data/events.json` (2027-01-01T12:53:58.931Z).
+Gegenereerd door `npm run coverage` uit `data/events.json` (2027-01-02T11:33:55.898Z).
 
-**68 van 77 venues** hebben data, samen 6290 events (3598 muziek).
+**68 van 77 venues** hebben data, samen 6279 events (3590 muziek).
 
 | Venue | Land | Events | Muziek | Tot | Bron | Nog te doen |
 |---|---|---|---|---|---|---|
 | Ziggo Dome | NL | 123 | 101 | 2027-12-19 | ziggodome.nl ✅ |  |
 | Johan Cruijff ArenA | NL | 23 | 13 | 2027-07-17 | johancruijffarena.nl ✅ |  |
-| AFAS Live | NL | 102 | 91 | 2027-12-29 | afaslive.nl ✅ |  |
+| AFAS Live | NL | 101 | 90 | 2027-12-29 | afaslive.nl ✅ |  |
 | Rotterdam Ahoy | NL | 110 | 73 | 2027-12-12 | uitagendarotterdam.nl ✅ |  |
 | De Kuip | NL | 0 | 0 | — | uitagendarotterdam.nl ✅ |  |
 | GelreDome | NL | 20 | 7 | 2027-07-28 | gelredome.nl ✅ |  |
@@ -24,18 +24,18 @@ Gegenereerd door `npm run coverage` uit `data/events.json` (2027-01-01T12:53:58.
 | Grenswerk | NL | 71 | 69 | 2027-12-30 | grenswerk.nl ✅ |  |
 | Muziekgieterij | NL | 102 | 102 | 2027-12-18 | muziekgieterij.nl ✅ |  |
 | Nieuwe Nor | NL | 0 | 0 | — | — | De site weigert automatische bezoekers (403); niet omzeilen (B23). |
-| Paradiso | NL | 233 | 230 | 2027-12-24 | iamsterdam.com ✅ |  |
+| Paradiso | NL | 234 | 231 | 2027-12-24 | iamsterdam.com ✅ |  |
 | Melkweg | NL | 259 | 244 | 2027-12-09 | melkweg.nl ❌, iamsterdam.com ✅ |  |
-| MartiniPlaza | NL | 147 | 87 | 2027-12-12 | visitgroningen.nl ✅ |  |
+| MartiniPlaza | NL | 146 | 87 | 2027-12-12 | visitgroningen.nl ✅ |  |
 | De Oosterpoort | NL | 231 | 196 | 2027-12-30 | spotgroningen.nl ✅ |  |
 | Stadsschouwburg Groningen | NL | 126 | 12 | 2027-10-14 | spotgroningen.nl ✅ |  |
 | Doornroosje | NL | 164 | 153 | 2027-12-19 | doornroosje.nl ✅ |  |
 | Paard | NL | 122 | 122 | 2027-12-04 | paard.nl ✅ |  |
 | Hedon | NL | 104 | 100 | 2027-11-07 | hedon-zwolle.nl ✅ |  |
 | Mezz | NL | 132 | 129 | 2027-12-30 | mezz.nl ✅ |  |
-| Patronaat | NL | 150 | 149 | 2027-12-03 | patronaat.nl ✅ |  |
+| Patronaat | NL | 149 | 148 | 2027-12-03 | patronaat.nl ✅ |  |
 | De Kattendans | NL | 93 | 24 | 2027-11-26 | kattendans.nl ✅ |  |
-| Munttheater | NL | 111 | 34 | 2027-12-12 | munttheater.nl ✅ |  |
+| Munttheater | NL | 111 | 34 | 2027-12-12 | munttheater.nl ❌ |  |
 | Maaspoort | NL | 188 | 44 | 2027-12-16 | maaspoort.nl ✅ |  |
 | Theater Heerlen | NL | 319 | 93 | 2027-12-08 | plt.nl ✅ |  |
 | Theater Kerkrade | NL | 77 | 29 | 2027-11-13 | plt.nl ✅ |  |
@@ -43,28 +43,28 @@ Gegenereerd door `npm run coverage` uit `data/events.json` (2027-01-01T12:53:58.
 | De Oranjerie | NL | 84 | 33 | 2027-10-03 | theaterroermond.nl ✅ |  |
 | Parktheater | NL | 0 | 0 | — | — | De site stuurt automatische bezoekers naar een controlescherm (BunnyCDN); niet omzeilen (B23). Andere bron wordt gezocht. |
 | Theater aan het Vrijthof | NL | 9 | 0 | 2027-01-26 | visitmaastricht.com ✅ |  |
-| Carré | NL | 173 | 43 | 2027-12-01 | carre.nl ✅ |  |
-| DeLaMar | NL | 293 | 13 | 2027-10-24 | delamar.nl ✅ |  |
+| Carré | NL | 171 | 43 | 2027-12-01 | carre.nl ✅ |  |
+| DeLaMar | NL | 294 | 13 | 2027-10-24 | delamar.nl ✅ |  |
 | Stadsschouwburg Utrecht | NL | 352 | 11 | 2027-11-17 | stadsschouwburg-utrecht.nl ✅ |  |
 | Schouwburg & Concertzaal Tilburg | NL | 300 | 86 | 2027-12-18 | schouwburgconcertzaaltilburg.nl ✅ |  |
 | Musis & Stadstheater | NL | 228 | 116 | 2027-12-06 | musisenstadstheater.nl ✅ |  |
-| Theater Rotterdam | NL | 124 | 1 | 2027-10-31 | uitagendarotterdam.nl ✅ |  |
+| Theater Rotterdam | NL | 123 | 1 | 2027-10-31 | uitagendarotterdam.nl ✅ |  |
 | Chassé Theater | NL | 16 | 3 | 2027-03-19 | explorebreda.com (Chassé) ✅ |  |
 | Gashouder | NL | 31 | 30 | 2027-11-05 | gashouder.nl ✅ |  |
-| Klokgebouw | NL | 49 | 29 | 2027-12-31 | klokgebouw.nl ✅ |  |
+| Klokgebouw | NL | 48 | 28 | 2027-08-29 | klokgebouw.nl ✅ |  |
 | Maassilo | NL | 2 | 1 | 2027-03-13 | uitagendarotterdam.nl ✅ |  |
 | Warehouse Elementenstraat | NL | 0 | 0 | — | — | Geen eigen agenda: de zaal wordt verhuurd aan organisatoren; komt via Ticketmaster. |
 | Complex | NL | 20 | 20 | 2027-07-25 | complexmaastricht.nl ✅ |  |
-| Lofi | NL | 22 | 22 | 2027-04-23 | lofi.amsterdam ✅ |  |
+| Lofi | NL | 21 | 21 | 2027-04-23 | lofi.amsterdam ✅ |  |
 | Garage Noord | NL | 10 | 10 | 2027-02-13 | garagenoord (WeTicket) ✅ |  |
-| BASIS | NL | 26 | 26 | 2027-04-16 | clubbasis.nl ❌ |  |
-| RADION | NL | 14 | 14 | 2027-04-03 | radion.amsterdam ✅ |  |
-| Shelter | NL | 15 | 15 | 2027-02-20 | shelteramsterdam.nl ✅ |  |
-| Thuishaven | NL | 17 | 17 | 2027-03-28 | thuishaven.nl ✅ |  |
+| BASIS | NL | 25 | 25 | 2027-04-16 | clubbasis.nl ❌ |  |
+| RADION | NL | 13 | 13 | 2027-04-03 | radion.amsterdam ✅ |  |
+| Shelter | NL | 14 | 14 | 2027-02-20 | shelteramsterdam.nl ✅ |  |
+| Thuishaven | NL | 16 | 16 | 2027-03-28 | thuishaven.nl ✅ |  |
 | EKKO | NL | 45 | 44 | 2027-12-17 | ekko.nl ✅ |  |
-| Dynamo | NL | 31 | 24 | 2027-10-15 | dynamo-eindhoven.nl ⚠️ storing |  |
-| Annabel | NL | 19 | 19 | 2027-12-31 | annabel.nu ✅ |  |
-| TOFFLER | NL | 8 | 8 | 2027-01-29 | toffler.nl ✅ |  |
+| Dynamo | NL | 31 | 24 | 2027-10-15 | dynamo-eindhoven.nl ✅ |  |
+| Annabel | NL | 18 | 18 | 2027-05-22 | annabel.nu ✅ |  |
+| TOFFLER | NL | 8 | 8 | 2027-01-30 | toffler.nl ✅ |  |
 | AFAS Dome | BE | 52 | 32 | 2027-12-04 | afas-dome.be ✅ |  |
 | Lotto Arena | BE | 57 | 18 | 2027-12-28 | lotto-arena.be ✅ |  |
 | Vorst Nationaal | BE | 52 | 45 | 2027-12-11 | vorst-nationaal.be ✅ |  |

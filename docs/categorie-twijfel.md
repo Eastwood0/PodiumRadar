@@ -1,6 +1,6 @@
 # Categorie: twijfelgevallen
 
-Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2027-01-01).
+Events die als muziek getoond worden zonder dat de zaal of de titel dat bevestigt (2027-01-02).
 Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-correcties.yml`.
 
 ## ziggodome.nl (3)
@@ -9,7 +9,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Electric Callboy
 - Powerwolf
 
-## afaslive.nl (67)
+## afaslive.nl (66)
 
 - 20 JAAR 3JS
 - All Time Low
@@ -70,7 +70,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Skryptonite
 - Staind
 - Take That
-- Teletech New Years
 - The Gathering
 - Thirty Seconds to Mars
 - Thomas Bergersen
@@ -205,7 +204,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Thank you, Grace
 - VroegZat
 
-## iamsterdam.com (404)
+## iamsterdam.com (405)
 
 - 10! WIE NIET WEG IS, IS GEZIEN! 10 jaar Smartlappen Karaoke in Paradiso!
 - 3OH!3
@@ -429,6 +428,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - MICO
 - Madra Salach
 - Mannarino
+- Manoeuvre: 35 Years Fabulous
 - Marianne Beaulieu
 - Marlon Pichel’s Grand Soul Revue
 - Mass Of The Fermenting Dregs
@@ -766,7 +766,7 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - THESE GO TO ELEVEN
 - WORLD OF DANCE NETHERLANDS - REGIONAL QUALIFIER 2
 
-## patronaat.nl (39)
+## patronaat.nl (38)
 
 - Any Given Day
 - As Everything Unfolds
@@ -786,7 +786,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Moonspell + Iotunn + TodoMal
 - NO BARRIER
 - Netherwilds
-- Nieuwjaarsgala
 - Nordjevel + Svarttjern + Malphas + Unviar
 - Orden Ogan + Ensiferum + Angus McSix
 - RAA Finale
@@ -894,18 +893,6 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 - Meester Mark
 - Toneelvereniging ’t Abele Spel
 - WensMuziek
-
-## munttheater.nl (9)
-
-- Achter de schermen van het Munttheater: Theatrale Familierondleiding
-- Iris Feijen: Pilates op de Planken
-- LVO weert: Muziekgala
-- Rogstaekers Boonte Aovendj
-- Rogstaekers Boonte Femiliê Middig
-- Stichting Rogstad: Code Napoleon
-- Toneelvereniging Mengelmoes: Un kukske van eige deig
-- Zegevieren met Manieren: Jan Jaap van Weering
-- the Ray-Stabbing Singers: Draadloos
 
 ## maaspoort.nl (4)
 
@@ -1138,6 +1125,14 @@ Staat hier comedy, sport of een show tussen: zet de naam in `config/categorie-co
 ## ekko.nl (1)
 
 - Class of 2027
+
+## dynamo-eindhoven.nl (5)
+
+- BIOTOOP
+- HARMONIUM
+- HOME GROWN SESSIONS #33
+- ON THE BLOCK
+- SOLUNAR INVITES SUNTRIP RECORDS
 
 ## visitgroningen.nl (65)
 

@@ -4244,6 +4244,11 @@
   "from": "itunes",
   "itunes": "2026-12-17"
  },
+ "danny snowden simon kidzoo semmi amdouni mick jansen b2b buck jansen": {
+  "genres": [],
+  "checked": "2027-01-02",
+  "itunes": "2027-01-02"
+ },
  "danny vera": {
   "mbid": "6d4e7e55-4bc3-43d5-aeb5-64d3c4e43623",
   "genres": [],
@@ -11780,6 +11785,16 @@
   "dance": [],
   "itunes": "2026-11-27"
  },
+ "manoeuvre": {
+  "mbid": "50135c69-e5c2-45ee-9991-5609a0e43bf2",
+  "genres": [
+   "Folk & singer-songwriter"
+  ],
+  "dance": [],
+  "checked": "2027-01-02",
+  "from": "itunes",
+  "itunes": "2027-01-02"
+ },
  "manowar": {
   "mbid": "00eeed6b-5897-4359-8347-b8cd28375331",
   "genres": [
@@ -12679,6 +12694,11 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "monetochka": {
+  "genres": [],
+  "checked": "2027-01-02",
+  "itunes": "2027-01-02"
  },
  "mono": {
   "mbid": "ffe02aed-ef7e-4736-a186-c2f1dd55ce8d",
@@ -15399,6 +15419,11 @@
   "genres": [],
   "checked": "2026-11-27",
   "itunes": "2026-11-27"
+ },
+ "radion invites non series quince": {
+  "genres": [],
+  "checked": "2027-01-02",
+  "itunes": "2027-01-02"
  },
  "radion invites spandau20": {
   "genres": [],
